@@ -47,3 +47,4 @@
     * GraphQL
   * Linguistic
     * [Grammar](Grammar)
+    * Semantics
