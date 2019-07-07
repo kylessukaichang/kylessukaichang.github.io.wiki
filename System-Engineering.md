@@ -1,7 +1,7 @@
 ### Terminology
 [Systems Approach](Systems-Approach)  
  
-  
+ 
  
 ### Books
 [Systems Engineering: Principles and Practice, 1st Edition(2008-04-21), Kindle Edition](https://www.amazon.com/Systems-Engineering-Principles-Practice-Management-ebook-dp-B00IHDTJQS/dp/B00IHDTJQS/ref=mt_kindle?_encoding=UTF8&me=&qid=)  
