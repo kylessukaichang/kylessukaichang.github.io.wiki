@@ -8,7 +8,7 @@
     * JavaScript
     * Perl/Python/Ruby
   * Database System
-    * [Oracle](https://github.com/kylessukaichang/Oracle)
+    * [Oracle](https://github.com/kylessukaichang/Oracle/wiki)
     * SQL Server
     * MySQL
     * MongoDB
