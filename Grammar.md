@@ -1,2 +1,3 @@
 [Oxford Modern English Grammar 1st Edition, [Kindle Edition]](https://www.amazon.com/Oxford-Modern-English-Grammar-Aarts-ebook-dp-B009HQA5Q2/dp/B009HQA5Q2/ref=mt_kindle?_encoding=UTF8&me=&qid=)  
 [The Cambridge Grammar of the English Language [Kindle Edition]](https://www.amazon.com/Cambridge-Grammar-English-Language-ebook-dp-B01LZ8VV6N/dp/B01LZ8VV6N/ref=mt_kindle?_encoding=UTF8&me=&qid=)  
+[The Sense of Style: The Thinking Person's Guide to Writing in the 21st Century [Kindle Edition]](https://www.amazon.com/Sense-Style-Thinking-Persons-Writing-ebook-dp-B00INIYG74/dp/B00INIYG74/ref=mt_kindle?_encoding=UTF8&me=&qid=)
