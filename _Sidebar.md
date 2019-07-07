@@ -2,8 +2,12 @@
   * Programming Language
     * Julia
     * Gen
+    * C#
+    * C/C++
   * Database System
     * Oracle
+    * SQL Server
+    * MySQL
     * MongoDB
     * Xindice
     * Redis
