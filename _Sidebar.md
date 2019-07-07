@@ -2,8 +2,11 @@
   * Programming Language
     * Julia
     * Gen
+    * R
     * C#
     * C/C++
+    * JavaScript
+    * Perl/Python/Ruby
   * Database System
     * Oracle
     * SQL Server
