@@ -26,6 +26,9 @@
     * UML
     * XML
     * JSON
+    * HTML5/CSS3
+    * Lambda Expression
+    * Regular Expression
   * Microservice
     * RESTful
     * GraphQL
