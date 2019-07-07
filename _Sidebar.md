@@ -4,6 +4,7 @@
     * [Gen](https://github.com/kylessukaichang/Gen/wiki)
     * R
     * C#
+    * F#
     * C/C++
     * JavaScript
     * Perl/Python/Ruby
