@@ -1,5 +1,5 @@
 * Technique
-  *Programming Language
+  * Programming Language
     * Julia
     * Gen
   * Database System
