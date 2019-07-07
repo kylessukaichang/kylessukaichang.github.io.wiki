@@ -7,11 +7,13 @@
     * MongoDB
     * Redis
 * Methodology
-  * Service Science, Management, and Engineering
-  * Statistics
-  * Operational Research
-  * System Engineering
-  * System Dynamics
+  * Disciplinary
+    * Statistics
+    * Operational Research
+    * System Dynamics
+  * Interdisciplinary
+    * System Engineering
+    * Service Science, Management, and Engineering
 * Tools
   * Notation
     * UML
