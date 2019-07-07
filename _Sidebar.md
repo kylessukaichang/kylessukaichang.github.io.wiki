@@ -6,6 +6,8 @@
     * Oracle
     * MongoDB
     * Redis
+  * Microservice
+    * Azure Service Fabric
 * Methodology
   * Disciplinary
     * Statistics
