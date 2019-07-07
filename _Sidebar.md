@@ -5,6 +5,7 @@
   * Database System
     * Oracle
     * MongoDB
+    * Xindice
     * Redis
   * Microservice
     * Azure Service Fabric
