@@ -30,6 +30,7 @@
     * SME
     * ASQ
     * ISTQB
+    * GARP
     * CFA
     * SOA
 * Tools
