@@ -29,6 +29,8 @@
     * SME
     * ASQ
     * ISTQB
+    * CFA
+    * SOA
 * Tools
   * Notation
     * UML
