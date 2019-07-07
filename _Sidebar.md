@@ -1,7 +1,7 @@
 * Technique
   * Programming Language
-    * Julia
-    * Gen
+    * [Julia](Julia)
+    * [Gen](Gen)
     * R
     * C#
     * C/C++
