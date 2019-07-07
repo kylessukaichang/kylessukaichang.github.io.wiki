@@ -24,8 +24,9 @@
   * Interdisciplinary
     * [System Engineering](System-Engineering)
     * [Service Science, Management, and Engineering](Service-Science,-Management,-and-Engineering)
-  * Certification  
+  * Standard
     * ISO 45001
+  * Certification  
     * SME
     * ASQ
     * ISTQB
