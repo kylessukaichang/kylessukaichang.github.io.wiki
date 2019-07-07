@@ -1,0 +1,1 @@
+[Service Science, Management, and Engineering:: Theory and Applications (Intelligent Systems) 1st Edition (April 17, 2012), Kindle Edition](https://www.amazon.com/Service-Science-Management-Engineering-Applications-ebook-dp-B0083JCHT2/dp/B0083JCHT2/ref=mt_kindle?_encoding=UTF8&me=&qid=)
