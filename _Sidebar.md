@@ -11,6 +11,7 @@
   * Statistics
   * Operational Research
   * System Engineering
+  * System Dynamics
 * Tools
   * UML
   * XML
