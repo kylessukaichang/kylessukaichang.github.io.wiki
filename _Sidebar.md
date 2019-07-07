@@ -1,6 +1,6 @@
 * Technique
   * Programming Language
-    * [Julia](Julia)
+    * [Julia](https://github.com/kylessukaichang/Julia/wiki)
     * [Gen](Gen)
     * R
     * C#
