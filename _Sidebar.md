@@ -1,7 +1,7 @@
 * Programming Language
-** Julia
-** Gen
+  * Julia
+  * Gen
 * Database System
-** Oracle
+  * Oracle
 * Methodology
-** Service Science, Management, and Engineering
+  * Service Science, Management, and Engineering
