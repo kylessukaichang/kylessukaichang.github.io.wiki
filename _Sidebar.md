@@ -20,7 +20,7 @@
   * Disciplinary
     * Statistics
     * Operational Research
-    * System Dynamics(System-Dynamics)
+    * [System Dynamics](System-Dynamics)
   * Interdisciplinary
     * System Engineering
     * Service Science, Management, and Engineering
