@@ -1,0 +1,1 @@
+[Business Dynamics: Systems Thinking and Modeling for a Complex World with CD-ROM](https://www.amazon.com/Business-Dynamics-Systems-Thinking-Modeling/dp/007238915X)      
