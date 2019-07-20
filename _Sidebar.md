@@ -8,9 +8,7 @@
     * [C#/F#](C#/F#)
     * [PHP](PHP)  
     * [Perl](Perl)    
-    * Python
-      * Django  
-        * Django CMS
+    * [Python](Python)
     * Ruby  
       * Ruby on Rails  
         * Redmine
