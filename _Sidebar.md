@@ -9,9 +9,7 @@
     * [PHP](PHP)  
     * [Perl](Perl)    
     * [Python](Python)
-    * Ruby  
-      * Ruby on Rails  
-        * Redmine
+    * [Ruby](Ruby)  
   * Database System
     * [Oracle](https://github.com/kylessukaichang/Oracle/wiki)
     * SQL Server
