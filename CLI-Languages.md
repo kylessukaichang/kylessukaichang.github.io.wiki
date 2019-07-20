@@ -1,5 +1,6 @@
 C#  
-F#  
+F#
+Q#  
 C++/CLI  
 PowerShell  
 * ASP.Net MVC   
