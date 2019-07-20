@@ -3,8 +3,7 @@
     * [Julia](https://github.com/kylessukaichang/Julia/wiki)
     * [Gen](https://github.com/kylessukaichang/Gen/wiki)
     * R
-    * C#
-    * F#
+    * C#/F#
     * C/C++
     * JavaScript
     * Perl/Python/Ruby
