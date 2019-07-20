@@ -19,7 +19,7 @@
     * Redis
   * IDE
     * Visual Studio
-    * Visual Code
+    * Visual Studio Code
   * Microservice
     * Azure Service Fabric
 * Methodology
