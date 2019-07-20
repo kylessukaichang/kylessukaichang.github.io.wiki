@@ -6,9 +6,7 @@
     * JavaScript
     * TypeScript 
     * [C#/F#](C#/F#)
-    * PHP  
-      * Laravel  
-        * October  
+    * [PHP](PHP)  
     * Perl  
       * Catalyst  
     * Python
