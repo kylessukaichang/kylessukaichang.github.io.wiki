@@ -1,6 +1,7 @@
 C#  
 F#  
 Q#  
+[Infer.Net](https://dotnet.github.io/infer/)
 ML.Net  
 C++/CLI  
 PowerShell  
