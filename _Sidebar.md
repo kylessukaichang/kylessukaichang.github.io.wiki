@@ -17,6 +17,9 @@
     * MongoDB
     * Xindice
     * Redis
+  * Framework
+    * Infer.Net
+    * ML.Net
   * IDE
     * Visual Studio
     * Visual Studio Code
