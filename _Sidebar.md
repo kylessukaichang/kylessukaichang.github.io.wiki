@@ -17,6 +17,9 @@
     * MongoDB
     * Xindice
     * Redis
+  * IDE
+    * Visual Studio
+    * Visual Code
   * Microservice
     * Azure Service Fabric
 * Methodology
