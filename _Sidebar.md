@@ -18,8 +18,8 @@
     * Xindice
     * Redis
   * Framework
-    * Infer.Net
-    * ML.Net
+    * [Infer.Net](https://dotnet.github.io/infer/)  
+    * [ML.Net](https://dotnet.microsoft.com/apps/machinelearning-ai/ml-dotnet)
   * IDE
     * Visual Studio
     * Visual Studio Code
