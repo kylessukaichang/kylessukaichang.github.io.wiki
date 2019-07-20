@@ -4,4 +4,6 @@ Q#
 C++/CLI  
 PowerShell  
 * ASP.Net MVC   
-  * Orchard Project 
+  * Orchard Project  
+  
+[Introducing .NET Standard](https://devblogs.microsoft.com/dotnet/introducing-net-standard/)
