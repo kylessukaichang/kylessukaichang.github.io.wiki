@@ -5,9 +5,7 @@
     * C/C++
     * JavaScript
     * TypeScript 
-    * C#/F#
-      * ASP.Net MVC  
-        * Orchard Project  
+    * C#/F#(C#/F#) 
     * PHP  
       * Laravel  
         * October  
