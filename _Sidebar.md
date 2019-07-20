@@ -26,6 +26,8 @@
     * [Service Science, Management, and Engineering](Service-Science,-Management,-and-Engineering)
   * Standard
     * ISO 9001
+    * ISO 14001
+    * ISO 27K
     * ISO 45001
   * Certification  
     * SME
