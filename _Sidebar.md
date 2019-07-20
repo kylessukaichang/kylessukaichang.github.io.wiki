@@ -42,6 +42,8 @@
     * GARP
     * CFA
     * SOA
+    * ISACA
+    * EC-Council
 * Tools
   * Notation
     * UML
