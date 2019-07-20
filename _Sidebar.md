@@ -2,15 +2,21 @@
   * Programming Language
     * [Julia](https://github.com/kylessukaichang/Julia/wiki)/[Gen](https://github.com/kylessukaichang/Gen/wiki)
     * R
-    * C#/F#
     * C/C++
     * JavaScript/TypeScript 
-  * Programming Language/MVC/CMS
-    * CLI Languages/ASP.Net MVC/Orchard Project
-    * PHP/Laravel/October
-    * Perl/Catalyst/
-    * Python/Django/
-    * Ruby/Ruby on Rails/Redmine
+    * C#/F#
+      * ASP.Net MVC  
+        * Orchard Project  
+    * PHP  
+      * Laravel  
+        * October  
+    * Perl  
+      * Catalyst  
+    * Python
+      * Django  
+    * Ruby  
+      * Ruby on Rails  
+        * Redmine
   * Database System
     * [Oracle](https://github.com/kylessukaichang/Oracle/wiki)
     * SQL Server
