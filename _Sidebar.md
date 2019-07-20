@@ -4,8 +4,13 @@
     * R
     * C#/F#
     * C/C++
-    * JavaScript
-    * Perl/Python/Ruby
+    * JavaScript/TypeScript 
+  * Programming Language/MVC/CMS
+    * CLI Languages/ASP.Net MVC/Orchard Project
+    * PHP/Laravel/October
+    * Perl/Catalyst/
+    * Python/Django/
+    * Ruby/Ruby on Rails/Redmine
   * Database System
     * [Oracle](https://github.com/kylessukaichang/Oracle/wiki)
     * SQL Server
