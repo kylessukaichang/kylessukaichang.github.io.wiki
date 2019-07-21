@@ -1,4 +1,6 @@
 * Technique
+  * Computer
+  * OS
   * Office
     * [MS Office](MS-Office)
     * [LibreOffice](LibreOffice)  
