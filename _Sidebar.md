@@ -50,7 +50,7 @@
     * EC-Council
     * SCRUM
     * [PMI](PMI)  
-    * MA Triz
+    * MATriz
 * Tools
   * Notation
     * UML
