@@ -1,4 +1,14 @@
 * Technique
+  * Office
+    * MS Office
+    * [LibreOffice](LibreOffice)  
+  * Database System
+    * [Oracle](https://github.com/kylessukaichang/Oracle/wiki)
+    * SQL Server
+    * MySQL
+    * MongoDB
+    * Xindice
+    * Redis
   * Programming Language
     * [Julia](https://github.com/kylessukaichang/Julia/wiki)/[Gen](https://github.com/kylessukaichang/Gen/wiki)
     * R
@@ -9,13 +19,6 @@
     * [Perl](Perl)    
     * [Python](Python)
     * [Ruby](Ruby)  
-  * Database System
-    * [Oracle](https://github.com/kylessukaichang/Oracle/wiki)
-    * SQL Server
-    * MySQL
-    * MongoDB
-    * Xindice
-    * Redis
   * Framework
     * [Infer.Net](https://dotnet.github.io/infer/)  
     * [ML.Net](https://dotnet.microsoft.com/apps/machinelearning-ai/ml-dotnet)
