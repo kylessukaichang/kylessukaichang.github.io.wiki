@@ -49,7 +49,8 @@
     * ISACA
     * EC-Council
     * SCRUM
-    * [PMI](PMI)
+    * [PMI](PMI)  
+    * Triz
 * Tools
   * Notation
     * UML
