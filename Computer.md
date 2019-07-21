@@ -1,4 +1,4 @@
-* The Morgan Kaufmann Series in Computer Architecture and Design  
+* [The Morgan Kaufmann Series in Computer Architecture and Design](https://www.elsevier.com/books/book-series/the-morgan-kaufmann-series-in-computer-architecture-and-design)  
   * Kindle Edition  
     * Computer Organization and Design **MIPS** Edition: The Hardware/Software Interface  
       * [5th Edition](https://www.amazon.com/Computer-Organization-Design-MIPS-Architecture-ebook-dp-B00G4N7I2K/dp/B00G4N7I2K/ref=mt_kindle?_encoding=UTF8&me=&qid=1563711097)  
