@@ -75,8 +75,8 @@
     * Lambda Expression
     * Regular Expression
   * Microservice
-    * RESTful
-    * GraphQL
+    * [RESTful](RESTful)
+    * [GraphQL](GraphQL)
   * Linguistic
     * [Grammar](Grammar)
     * Semantics
