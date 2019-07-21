@@ -64,3 +64,7 @@
   * Linguistic
     * [Grammar](Grammar)
     * Semantics
+  * Dictionary  
+  * Database  
+
+
