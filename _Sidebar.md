@@ -74,8 +74,7 @@
     * PacktPub  
 * Roadmap
   * Taiwan  
-    * 品管
-    * Triz
+    * CSQ
     * [職安衛](職安衛)
     * [消防](消防)
     * 銀行
