@@ -32,6 +32,7 @@
   * Interdisciplinary
     * [System Engineering](System-Engineering)
     * [Service Science, Management, and Engineering](Service-Science,-Management,-and-Engineering)
+    * Bioinformatics
   * Standard
     * [ISO 9001](ISO-9001)
     * ISO 14001
