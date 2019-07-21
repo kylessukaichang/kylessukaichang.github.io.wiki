@@ -3,8 +3,7 @@
     * [Julia](https://github.com/kylessukaichang/Julia/wiki)/[Gen](https://github.com/kylessukaichang/Gen/wiki)
     * R
     * C/C++
-    * JavaScript
-    * TypeScript 
+    * JavaScript/[TypeScript](TypeScript)
     * [CLI Languages](CLI-Languages)
     * [PHP](PHP)  
     * [Perl](Perl)    
