@@ -1,7 +1,13 @@
 * Technique
-  * Computer
+  * [Computer](Computer)
   * OS
+    * Windows
+    * Linux
+    * macOS
+    * Android
+    * iOS
   * Network
+    * Cisco
   * Office
     * [MS Office](MS-Office)
     * [LibreOffice](LibreOffice) 
