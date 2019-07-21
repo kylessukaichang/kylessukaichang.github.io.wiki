@@ -1,0 +1,1 @@
+[Practical GraphQL - Become a GraphQL Ninja [Video]](https://www.packtpub.com/application-development/practical-graphql-become-graphql-ninja-video)  
