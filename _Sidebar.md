@@ -47,6 +47,8 @@
     * SOA
     * ISACA
     * EC-Council
+    * SCRUM
+    * [PMI](PMI)
 * Tools
   * Notation
     * UML
