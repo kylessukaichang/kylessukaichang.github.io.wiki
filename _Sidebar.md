@@ -11,7 +11,7 @@
     * SQL Server
     * MySQL
     * MongoDB
-    * ~~Xindice~~
+    * Xindice
     * Redis
   * Programming Language
     * [Julia](https://github.com/kylessukaichang/Julia/wiki)/[Gen](https://github.com/kylessukaichang/Gen/wiki)
