@@ -22,3 +22,6 @@
     * System Administrator
 * ITE
 * TQC
+
+more detail
+[Red Hat Certification Guide: Overview and Career Paths](https://www.businessnewsdaily.com/10710-red-hat-certification-guide.html)
