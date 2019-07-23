@@ -33,8 +33,8 @@
     * Linux服務整合專業人員
     * Linux維運管理專業人員
 * TQC
-  * Linux網路管理
-  * Linux系統管理  
+  * [Linux網路管理](https://www.tqc.org.tw/TQCNet/CertificateDetail.aspx?CODE=ww2IOFp%20BHk=)
+  * [Linux系統管理](https://www.tqc.org.tw/TQCNet/CertificateDetail.aspx?CODE=r6r39MLwL2k=)  
  
 more detail  
 [Red Hat Certification Guide: Overview and Career Paths](https://www.businessnewsdaily.com/10710-red-hat-certification-guide.html)
