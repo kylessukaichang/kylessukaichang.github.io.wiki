@@ -3,4 +3,8 @@
   * [Manufacturing Execution Systems (MES): Optimal Design, Planning, and Deployment ](https://www.amazon.com/Manufacturing-Execution-Systems-MES-Deployment-ebook/dp/B0027VXVBK/ref=sr_1_1?keywords=Manufacturing+Execution+Systems+%28MES%29%3A+Optimal+Design%2C+Planning%2C+and+Deployment&qid=1563886657&s=digital-text&sr=1-1)  
   * [Manufacturing Execution System - MES](https://www.amazon.com/Manufacturing-Execution-System-J%C3%BCrgen-Kletti-ebook/dp/B0017ZQZFG/ref=sr_1_2?keywords=Manufacturing+Execution+System+-+MES&qid=1563886718&s=digital-text&sr=1-2) 
   * [The Road to Integration: A Guide to Applying the ISA-95 Standard in Manufacturing](https://www.amazon.com/Road-Integration-Applying-Standard-Manufacturing-ebook/dp/B01BOEJSEY/ref=sr_1_1?keywords=The+Road+to+Integration%3A+A+Guide+to+Applying+the+ISA-95+Standard+in+Manufacturing&qid=1563886823&s=digital-text&sr=1-1)
-  * [MES Guide for Executives: Why and How to Select, Implement, and Maintain a Manufacturing Execution System](https://www.amazon.com/MES-Guide-Executives-Implement-Manufacturing-ebook/dp/B007TWL51A/ref=sr_1_1?keywords=MES+Guide+for+Executives%3A+Why+and+How+to+Select%2C+Implement%2C+and+Maintain+a+Manufacturing+Execution+System&qid=1563886876&s=digital-text&sr=1-1) 
+  * [MES Guide for Executives: Why and How to Select, Implement, and Maintain a Manufacturing Execution System](https://www.amazon.com/MES-Guide-Executives-Implement-Manufacturing-ebook/dp/B007TWL51A/ref=sr_1_1?keywords=MES+Guide+for+Executives%3A+Why+and+How+to+Select%2C+Implement%2C+and+Maintain+a+Manufacturing+Execution+System&qid=1563886876&s=digital-text&sr=1-1)  
+  
+* Paper
+  * [A component-based application framework for manufacturing execution systems in c# and. Net](https://www.academia.edu/26528961/A_component-based_application_framework_for_manufacturing_execution_systems_in_c_and._Net?auto=download)
+ 
