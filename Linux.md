@@ -2,10 +2,10 @@
   * RHCA
     * Linux mastery program (Red Hat Certified Specialist in)
       * Linux Diagnostics and Troubleshooting
-      * ~~Linux Performance Tuning~~
+      * _Linux Performance Tuning_
       * Server Security and Hardening
       * Identity Management
-      * ~~High Availability Clustering~~
+      * _High Availability Clustering_
       * Deployment and Systems Management
       * Advanced Automation: Ansible Best Practices   
   * RHCE
@@ -15,7 +15,7 @@
   * LPIC Level 3
     * 300 Mixed Environment
     * 303 Security
-    * 304 ~~Virtualization and High Availability~~
+    * 304 _Virtualization and High Availability_
   * LPIC Level 2
     * Linux Engineer
   * LPIC Level 1
