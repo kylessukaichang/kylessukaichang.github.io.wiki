@@ -29,9 +29,9 @@
     * System Administrator
 * ITE
   * 開放式系統類
-    * Linux系統進階管理專業人員
-    * Linux服務整合專業人員
-    * Linux維運管理專業人員
+    * [Linux系統進階管理專業人員](https://www.itest.org.tw/07_lin_2.asp)
+    * [Linux服務整合專業人員](https://www.itest.org.tw/07_lin_1.asp)
+    * [Linux維運管理專業人員](https://www.itest.org.tw/07_lin.asp)
 * TQC
   * [Linux網路管理](https://www.tqc.org.tw/TQCNet/CertificateDetail.aspx?CODE=ww2IOFp%20BHk=)
   * [Linux系統管理](https://www.tqc.org.tw/TQCNet/CertificateDetail.aspx?CODE=r6r39MLwL2k=)  
