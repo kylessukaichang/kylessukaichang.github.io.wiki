@@ -34,6 +34,7 @@
     * Linux維運管理專業人員
 * TQC
   * Linux網路管理
-  * Linux系統管理 
+  * Linux系統管理  
+ 
 more detail  
 [Red Hat Certification Guide: Overview and Career Paths](https://www.businessnewsdaily.com/10710-red-hat-certification-guide.html)
