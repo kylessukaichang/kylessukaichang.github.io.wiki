@@ -15,4 +15,4 @@ Chapter 14: Mathematical Foundations
 Chapter 15: Engineering Foundations  
   
 more detail:  
-[SWEBOK Guide V3 Topics](SWEBOK-Guide-V3-Topics)  
+[SWEBOK Guide V3 Topics](https://www.computer.org/education/bodies-of-knowledge/software-engineering/topics)  
