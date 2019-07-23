@@ -30,7 +30,6 @@
     * [Perl](Perl)    
     * [Python](Python)
     * [Ruby](Ruby)
-  * Software Engineering
   * Design Pattern
     * MVC
   * SDK
