@@ -47,6 +47,7 @@
     * Statistics
     * Operational Research
     * [System Dynamics](System-Dynamics)
+    * [Software Engineering](Software-Engineering)
   * Interdisciplinary
     * [System Engineering](System-Engineering)
     * [Service Science, Management, and Engineering](Service-Science,-Management,-and-Engineering)
