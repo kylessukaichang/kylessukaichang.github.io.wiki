@@ -30,6 +30,8 @@
     * [Perl](Perl)    
     * [Python](Python)
     * [Ruby](Ruby)
+  * Design Pattern
+    * MVC
   * SDK
     * [Open XML](Open-XML)  
   * Framework
