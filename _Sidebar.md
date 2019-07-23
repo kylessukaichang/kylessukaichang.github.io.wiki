@@ -26,10 +26,6 @@
     * C/C++
     * [CLI Languages](CLI-Languages)
     * JavaScript/[TypeScript](TypeScript)
-    * [PHP](PHP)  
-    * [Perl](Perl)    
-    * [Python](Python)
-    * [Ruby](Ruby)
   * Design Pattern
     * [MVC](MVC)
   * SDK
