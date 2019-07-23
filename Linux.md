@@ -12,7 +12,7 @@
         * _High Availability Clustering_
         * Deployment and Systems Management
         * Advanced Automation: Ansible Best Practices   
-      * _open hybrid cloud_
+      * _Open hybrid cloud_
       * _DevOps, containers, and OpenShift_
       * _Red Hat OpenStack Platform_
   * RHCE
