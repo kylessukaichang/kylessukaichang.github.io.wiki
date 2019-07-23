@@ -31,7 +31,7 @@
     * [Python](Python)
     * [Ruby](Ruby)
   * Design Pattern
-    * MVC
+    * [MVC](MVC)
   * SDK
     * [Open XML](Open-XML)  
   * Framework
