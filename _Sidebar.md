@@ -25,7 +25,7 @@
     * R
     * C/C++
     * [CLI Languages](CLI-Languages)
-    * JavaScript/[TypeScript](TypeScript)
+    * [TypeScript](TypeScript)
   * Design Pattern
     * [MVC](MVC)
   * SDK
