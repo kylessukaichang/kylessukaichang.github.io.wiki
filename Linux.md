@@ -2,8 +2,8 @@
   * _RHCA in Enterprise Applications for_
     * _Red Hat Certified Enterprise Microservices Developer (RHCEMD)_
     * _Red Hat Certified JBoss Developers (RHCJD)_
-  * RHCA in Infrastructure 
-    * for Red Hat Certified Engineers (RHCE)
+  * RHCA in Infrastructure for 
+    * Red Hat Certified Engineers (RHCE)
       * Linux mastery program (Red Hat Certified Specialist in)
         * Linux Diagnostics and Troubleshooting
         * _Linux Performance Tuning_
