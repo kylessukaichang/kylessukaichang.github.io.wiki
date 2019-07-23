@@ -1,13 +1,13 @@
 * Red Hat
   * RHCA
-    * Linux mastery program
-      * Red Hat Certified Specialist in Linux Diagnostics and Troubleshooting
-      * ~~Red Hat Certified Specialist in Linux Performance Tuning~~
-      * Red Hat Certified Specialist in Server Security and Hardening
-      * Red Hat Certified Specialist in Identity Management
-      * ~~Red Hat Certified Specialist in High Availability Clustering~~
-      * Red Hat Certified Specialist in Deployment and Systems Management
-      * Red Hat Certified Specialist in Advanced Automation: Ansible Best Practices   
+    * Linux mastery program (Red Hat Certified Specialist in)
+      * Linux Diagnostics and Troubleshooting
+      * ~~Linux Performance Tuning~~
+      * Server Security and Hardening
+      * Identity Management
+      * ~~High Availability Clustering~~
+      * Deployment and Systems Management
+      * Advanced Automation: Ansible Best Practices   
   * RHCE
   * RHCSA
     * Red Hat Certified Specialist in Security: Linux
