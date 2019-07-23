@@ -6,5 +6,5 @@
   * [MES Guide for Executives: Why and How to Select, Implement, and Maintain a Manufacturing Execution System](https://www.amazon.com/MES-Guide-Executives-Implement-Manufacturing-ebook/dp/B007TWL51A/ref=sr_1_1?keywords=MES+Guide+for+Executives%3A+Why+and+How+to+Select%2C+Implement%2C+and+Maintain+a+Manufacturing+Execution+System&qid=1563886876&s=digital-text&sr=1-1)  
   
 * Paper
-  * [A component-based application framework for manufacturing execution systems in c# and. Net](https://www.academia.edu/26528961/A_component-based_application_framework_for_manufacturing_execution_systems_in_c_and._Net?auto=download)
+  * [A component-based application framework for manufacturing execution systems in c# and. Net](https://www.academia.edu/26528961/A_component-based_application_framework_for_manufacturing_execution_systems_in_c_and._Net)
  
