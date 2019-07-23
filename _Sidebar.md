@@ -33,6 +33,7 @@
   * Framework
     * [Infer.Net](https://dotnet.github.io/infer/)  
     * [ML.Net](https://dotnet.microsoft.com/apps/machinelearning-ai/ml-dotnet)
+    * [JavaScript](JavaScript)
   * IDE
     * Visual Studio
     * Visual Studio Code
