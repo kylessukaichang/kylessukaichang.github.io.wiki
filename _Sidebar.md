@@ -1,8 +1,8 @@
 * Technique
   * [Security](Security)
-  * [Computer](Computer)
-    * [Terminal](Terminal)  
+  * [Computer](Computer)  
   * OS
+    * [Terminal](Terminal)
     * [Windows](Windows)  
     * Linux
     * macOS
