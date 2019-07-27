@@ -8,8 +8,8 @@
     * macOS
     * Android
     * iOS
-  * Network
     * [Cisco](Cisco)  
+  * Network
   * Office
     * [MS Office](MS-Office)
     * [LibreOffice](LibreOffice) 
