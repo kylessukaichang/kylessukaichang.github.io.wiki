@@ -1,6 +1,6 @@
 ### Language and .Net Framework
 Learning Object Oriented Programming with C# 7 [Video]  
-Beginning C# 7 Hands-On – Advanced Language Features [eBook] 
+Beginning C# 7 Hands-On – Advanced Language Features [eBook]  
 .NET 4.0 Generics Beginner’s Guide [eBook]  
 
 ### Data Structures and Algorithms
