@@ -1,0 +1,1 @@
+[XML Databases and the Semantic Web](https://www.amazon.com/XML-Databases-Semantic-Bhavani-Thuraisingham-ebook/dp/B00UVAV4KO/ref=sr_1_1?keywords=Xml+Databases+and+the+Semantic+Web&qid=1564220156&s=books&sr=1-1)  
