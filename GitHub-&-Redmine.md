@@ -5,6 +5,7 @@
   * Solution B
     * **Could old version of plugin migrate into newer version of Redmine?**
     * [Simple Subversion, Git, Mercurial, Bazaar and Github repository creation plugin for Redmine](http://projects.andriylesyuk.com/project/redmine/scm-creator)  
+    * __Obsolete__
   * Solution C 
     * **Could old version of plugin migrate into newer version of GitHub?**
     * [HowTo simply keep Redmine in sync with GitHub](http://www.redmine.org/projects/redmine/wiki/HowTo_simply_keep_Redmine_in_sync_with_GitHub)  
