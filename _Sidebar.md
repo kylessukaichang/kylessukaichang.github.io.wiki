@@ -48,6 +48,7 @@
     * SCADA
     * Cell Control
     * Automation
+  * Integration
 * Methodology
   * Disciplinary
     * [Statistics](Statistics)  
