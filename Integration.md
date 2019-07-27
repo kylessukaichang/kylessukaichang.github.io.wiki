@@ -1,2 +1,8 @@
+* To integrate GitHub with Redmine
+ * [HowTo keep in sync your git repository for redmine](http://www.redmine.org/projects/redmine/wiki/HowTo_keep_in_sync_your_git_repository_for_redmine#HowTo-keep-in-sync-your-git-repository-for-redmine)
+ * [Simple Subversion, Git, Mercurial, Bazaar and Github repository creation plugin for Redmine](http://projects.andriylesyuk.com/project/redmine/scm-creator)  
+ * [HowTo simply keep Redmine in sync with GitHub](http://www.redmine.org/projects/redmine/wiki/HowTo_simply_keep_Redmine_in_sync_with_GitHub)  
+
+data source:  
 [系統整合：Integrate GIT in Redmine](https://rickhw.github.io/2016/09/17/Redmine/Integrate-GIT-in-Redmine/)  
 [HowTo-Redmine 整合 Git/GitHub](https://www.kenming.idv.tw/howto_redmine_integrate_git_and_github/)  
