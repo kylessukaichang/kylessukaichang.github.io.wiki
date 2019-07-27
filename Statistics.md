@@ -1,0 +1,1 @@
+[Shared birthdays among party guests] Programming Snapshot – Probability](http://www.linux-magazine.com/index.php/Issues/2018/211/Probability-Party/(tagID)/489)  
