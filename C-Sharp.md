@@ -17,7 +17,7 @@ Design Patterns Using C# and .NET Core [Video]
 
 ### IDE 
 Exploring Visual Studio 2017 [Video]  
-Mastering Visual Studio 2017 [eBook] 
+Mastering Visual Studio 2017 [eBook]  
 
 ### Software Test 
 #### Compiler Platform
@@ -32,8 +32,8 @@ Test Driven Development with C# and .NET Core MVC [Video]
 #### IDE
 Debugging and Unit Testing in Visual Studio 2017 [Video]  
 Testing for Reliability and Performance with Visual Studio 2017     
-Continuous Delivery with Visual Studio Team Services [Video]
+Continuous Delivery with Visual Studio Team Services [Video]  
 Software Testing with Visual Studio Team System 2008 [eBook]  
 ### .Net Wrapper  
 [OpenCVSharp](https://github.com/shimat/opencvsharp)  
-Instant Lucene.NET
+Instant Lucene.NET  
