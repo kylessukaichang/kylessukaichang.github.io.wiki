@@ -73,6 +73,7 @@
     * SOA
     * ISACA
     * EC-Council
+    * (ISC)²
     * SCRUM
     * [PMI](PMI)  
     * [MATriz](MATriz)  
