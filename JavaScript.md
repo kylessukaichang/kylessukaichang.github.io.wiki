@@ -5,7 +5,7 @@
       * [Google Play Book](https://play.google.com/store/books/author?id=Kyle+Simpson&hl=zh_TW)  
   * [GitHub](https://github.com/getify)
   * [Pluralsight](https://www.pluralsight.com/authors/kyle-simpson)  
-* Framework
+#### Framework
   * Angular  
   * React  
   * Vue
