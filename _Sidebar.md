@@ -78,10 +78,6 @@
     * SCRUM
     * [PMI](PMI)  
     * [MATriz](MATriz)  
-    * LPI
-    * Red Hat
-    * Cisco
-    * C++ Institute
 * Tools
   * Notation
     * UML
