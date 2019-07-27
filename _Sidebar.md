@@ -28,6 +28,7 @@
     * [CLI Languages](CLI-Languages)
     * [TypeScript](TypeScript)  
     * Rust
+    * [AppInventor](AppInventor)
   * Design Pattern
     * [MVC](MVC)
   * SDK
