@@ -1,6 +1,6 @@
 * To integrate GitHub with Redmine
   * Solution A
-    * It cannot keep in sync immediately.
+    * > It cannot keep in sync immediately.
     * [HowTo keep in sync your git repository for redmine](http://www.redmine.org/projects/redmine/wiki/HowTo_keep_in_sync_your_git_repository_for_redmine#HowTo-keep-in-sync-your-git-repository-for-redmine)
   * Solution B
     * Could old version of plugin migrate into newer version of Redmine?
