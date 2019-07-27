@@ -1,1 +1,2 @@
 [系統整合：Integrate GIT in Redmine](https://rickhw.github.io/2016/09/17/Redmine/Integrate-GIT-in-Redmine/)  
+[HowTo-Redmine 整合 Git/GitHub](https://www.kenming.idv.tw/howto_redmine_integrate_git_and_github/)  
