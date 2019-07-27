@@ -40,7 +40,13 @@
     * Visual Studio Code
   * Microservice
     * Azure Service Fabric
-  * [MES](MES)
+  * CIM
+    * BI
+    * ERP
+    * [MES](MES)
+    * SCADA
+    * Cell Control
+    * Automation
 * Methodology
   * Disciplinary
     * Statistics
