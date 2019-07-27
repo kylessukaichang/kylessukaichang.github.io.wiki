@@ -16,14 +16,14 @@
     * [REST API v3](https://developer.github.com/v3/)
   * Redmine API
     * [REST API](https://redmine.org/projects/redmine/wiki/Rest_api)  
-  * Microsoft Azure Service Fabric
-    * [Service Fabric REST APIs](https://docs.microsoft.com/en-us/rest/api/servicefabric/)  
-    * Create a standalone cluster running on Windows Server
-      * [Download the Service Fabric for Windows Server package](https://docs.microsoft.com/zh-tw/azure/service-fabric/service-fabric-cluster-creation-for-windows-server#download-the-service-fabric-for-windows-server-package)  
+  * AppInventor
+    * [Learning MIT App Inventor: A Hands-On Guide to Building Your Own Android Apps](https://www.oreilly.com/library/view/learning-mit-app/9780133799286/)  
+    * [Communicating with Web APIs](http://www.appinventor.org/API242) 
   * Optional
     * OneDrive Dev Center
       * Microsoft Graph API 
         * [OneDrive REST API](https://docs.microsoft.com/en-us/onedrive/developer/rest-api/?view=odsp-graph-online)    
-    * AppInventor
-      * [Learning MIT App Inventor: A Hands-On Guide to Building Your Own Android Apps](https://www.oreilly.com/library/view/learning-mit-app/9780133799286/)  
-      * [Communicating with Web APIs](http://www.appinventor.org/API242)
+    * Microsoft Azure Service Fabric
+      * [Service Fabric REST APIs](https://docs.microsoft.com/en-us/rest/api/servicefabric/)  
+      * Create a standalone cluster running on Windows Server
+        * [Download the Service Fabric for Windows Server package](https://docs.microsoft.com/zh-tw/azure/service-fabric/service-fabric-cluster-creation-for-windows-server#download-the-service-fabric-for-windows-server-package) 
