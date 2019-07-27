@@ -19,7 +19,8 @@
     * [REST API](https://redmine.org/projects/redmine/wiki/Rest_api)  
   * AppInventor
     * [Learning MIT App Inventor: A Hands-On Guide to Building Your Own Android Apps](https://www.oreilly.com/library/view/learning-mit-app/9780133799286/)  
-    * [Communicating with Web APIs](http://www.appinventor.org/API242) 
+    * [Communicating with Web APIs](http://www.appinventor.org/API242)  
+    * [於 Windows 作業系統建置 App Inventor 2 伺服器](http://www.appinventor.tw/windows_server_2015) 
   * Optional
     * OneDrive Dev Center
       * Microsoft Graph API 
