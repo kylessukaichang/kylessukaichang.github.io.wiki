@@ -42,7 +42,7 @@
   * Microservice
     * Azure Service Fabric
   * CIM
-    * BI
+    * [BI](BI)
     * ERP
     * [MES](MES)
     * SCADA
