@@ -1,0 +1,1 @@
+[系統整合：Integrate GIT in Redmine](https://rickhw.github.io/2016/09/17/Redmine/Integrate-GIT-in-Redmine/)  
