@@ -36,4 +36,5 @@ Continuous Delivery with Visual Studio Team Services [Video]
 Software Testing with Visual Studio Team System 2008 [eBook]  
 ### .Net Wrapper  
 [OpenCVSharp](https://github.com/shimat/opencvsharp)  
+Emgu CV
 Instant Lucene.NET  
