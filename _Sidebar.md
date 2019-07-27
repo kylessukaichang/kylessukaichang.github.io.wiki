@@ -93,7 +93,7 @@
     * [GraphQL](GraphQL)
   * Linguistic
     * [Grammar](Grammar)
-    * Semantics
+    * [Semantics](Semantics)
   * Dictionary  
   * Database 
     * [National Institutes of Health](National-Institutes-of-Health) 
