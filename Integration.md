@@ -5,3 +5,11 @@
   * reference 
     * [系統整合：Integrate GIT in Redmine](https://rickhw.github.io/2016/09/17/Redmine/Integrate-GIT-in-Redmine/)  
     * [HowTo-Redmine 整合 Git/GitHub](https://www.kenming.idv.tw/howto_redmine_integrate_git_and_github/)  
+* Alternative
+  * OneDrive Dev Center
+    * Microsoft Graph API 
+      * [OneDrive REST API](https://docs.microsoft.com/en-us/onedrive/developer/rest-api/?view=odsp-graph-online)  
+  * GitHub Developer
+    * [REST API v3](https://developer.github.com/v3/)
+  * Redmine API
+    * [REST API](https://redmine.org/projects/redmine/wiki/Rest_api)  
