@@ -32,3 +32,6 @@ Test Driven Development with C# and .NET Core MVC [Video]
 
 ### Framework
 Instant Lucene.NET   
+
+### .Net Wrapper  
+[OpenCVSharp](https://github.com/shimat/opencvsharp)
