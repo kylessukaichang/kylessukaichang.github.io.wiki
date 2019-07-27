@@ -34,9 +34,6 @@ Debugging and Unit Testing in Visual Studio 2017 [Video]
 Testing for Reliability and Performance with Visual Studio 2017     
 Continuous Delivery with Visual Studio Team Services [Video]
 Software Testing with Visual Studio Team System 2008 [eBook]  
-
-### Framework
-Instant Lucene.NET   
-
 ### .Net Wrapper  
-[OpenCVSharp](https://github.com/shimat/opencvsharp)
+[OpenCVSharp](https://github.com/shimat/opencvsharp)  
+Instant Lucene.NET
