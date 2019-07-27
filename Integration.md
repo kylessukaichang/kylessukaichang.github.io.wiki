@@ -11,14 +11,20 @@
   * reference 
     * [系統整合：Integrate GIT in Redmine](https://rickhw.github.io/2016/09/17/Redmine/Integrate-GIT-in-Redmine/)  
     * [HowTo-Redmine 整合 Git/GitHub](https://www.kenming.idv.tw/howto_redmine_integrate_git_and_github/)  
-* Alternative
-  * OneDrive Dev Center
-    * Microsoft Graph API 
-      * [OneDrive REST API](https://docs.microsoft.com/en-us/onedrive/developer/rest-api/?view=odsp-graph-online)  
+* Alternative 
   * GitHub Developer
     * [REST API v3](https://developer.github.com/v3/)
   * Redmine API
     * [REST API](https://redmine.org/projects/redmine/wiki/Rest_api)  
   * Microsoft Azure Service Fabric
     * [Service Fabric REST APIs](https://docs.microsoft.com/en-us/rest/api/servicefabric/)  
+    * Create a standalone cluster running on Windows Server
+      * [Download the Service Fabric for Windows Server package](https://docs.microsoft.com/zh-tw/azure/service-fabric/service-fabric-cluster-creation-for-windows-server#download-the-service-fabric-for-windows-server-package)  
+  * Optional
+    * OneDrive Dev Center
+      * Microsoft Graph API 
+        * [OneDrive REST API](https://docs.microsoft.com/en-us/onedrive/developer/rest-api/?view=odsp-graph-online)    
+    * AppInventor
+      * [Learning MIT App Inventor: A Hands-On Guide to Building Your Own Android Apps](https://www.oreilly.com/library/view/learning-mit-app/9780133799286/)  
+      * [Communicating with Web APIs](http://www.appinventor.org/API242)  
      
