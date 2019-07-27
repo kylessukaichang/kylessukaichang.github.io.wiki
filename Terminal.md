@@ -3,6 +3,12 @@
 
 ### Bash
 #### Linux
+* Linux Journal
+  * [Understanding Bash: Elements of Programming](https://www.linuxjournal.com/content/understanding-bash-elements-programming)  
+  * [Bash Tag](https://www.linuxjournal.com/tag/bash)   
+* Linux Magazine
+  * [Issue #34: Linux Shell Handbook 2019 Edition / Mar 2019](http://www.linux-magazine.com/index.php/Resources/Special-Editions/34-Linux-Shell-Handbook-2019-Edition)
+  
 #### macOS
 #### UNIX
 
