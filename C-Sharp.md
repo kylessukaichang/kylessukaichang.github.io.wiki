@@ -16,7 +16,7 @@ Enterprise Application Architecture with .NET Core [eBook]
 Design Patterns Using C# and .NET Core [Video]  
 
 ### IDE 
-Exploring Visual Studio 2017 [Video] 
+Exploring Visual Studio 2017 [Video]  
 Mastering Visual Studio 2017 [eBook] 
 
 ### Software Test 
