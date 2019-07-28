@@ -3,8 +3,8 @@
 
 #### Tutorial
 * edX
-  * [Introduction to Linux](https://www.edx.org/course/introduction-to-linux)
-
+  * [The Linux Foundation](edx#The-Linux-Foundation)
+    * [Introduction to Linux](edx#Introduction-to-Linux)
 #### Certification
 * Linux Foundation
 * LPI
