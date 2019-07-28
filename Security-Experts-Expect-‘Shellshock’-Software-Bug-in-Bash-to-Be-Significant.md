@@ -13,3 +13,8 @@
   * a computer science professor at Columbia University
   * “Quality takes work, design, review and testing and those are not nearly as much fun as coding,”
   *  “If the open-source community does not develop those skills, it’s going to fall further behind in the quality race.”
+
+[Security Experts Expect ‘Shellshock’ Software Bug in Bash to Be Significant](https://www.nytimes.com/2014/09/26/technology/security-experts-expect-shellshock-software-bug-to-be-significant.html)  
+By Nicole Perlroth  
+Sept. 25, 2014  
+
