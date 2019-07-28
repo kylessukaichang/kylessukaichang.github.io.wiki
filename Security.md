@@ -3,7 +3,10 @@
 ## Technique
 
 ### Bash
-* [Shellshock](Shellshock#Shellshock)
+* [Shellshock](Shellshock#Shellshock)  
+  * CVE-2014-6271
+  * CVE-2014-6277
+  * CVE-2014-7169
 * Bashdoor
 * Heartbleed
 
