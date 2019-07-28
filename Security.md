@@ -3,7 +3,7 @@
 ## Technique
 
 ### Bash
-* [Shellshock](ShellShock)
+* [Shellshock](Shellshock)
 * Bashdoor
 * Heartbleed
 
