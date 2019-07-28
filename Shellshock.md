@@ -4,12 +4,12 @@
 ## Methodology
 ## Tools
 ### [The New York Times](The-New-York-Times#The-New-York-Times)
-* [Security Experts Expect ‘Shellshock’ Software Bug in Bash to Be Significant] [1]
+* [Security Experts Expect ‘Shellshock’ Software Bug in Bash to Be Significant][1]
 ### Malwarebytes
 #### The Safe Mac
-* [What does the “Shellshock” bug affect?] [2]
+* [What does the “Shellshock” bug affect?][2]
 ### ZDNet
-* [Shellshock makes Heartbleed look insignificant] [3]
+* [Shellshock makes Heartbleed look insignificant][3]
 
 [1]: <The-New-York-Times#Security-Experts-Expect-Shellshock-Software-Bug-in-Bash-to-Be-Significant>  
 [2]: <https://www.thesafemac.com/what-does-the-shellshock-bug-affect/>  
