@@ -8,7 +8,7 @@
 * Heartbleed
 
 ## Methodology
-## Tool
+## Tools
 
 ### Tutorial
 [Intro to CISSP Certification - CISSP Boot Camp [Video]](https://www.packtpub.com/networking-and-servers/intro-cissp-certification-cissp-boot-camp-video)  
