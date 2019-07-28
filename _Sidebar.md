@@ -66,7 +66,7 @@
     * ISO 20000
     * ISO 27K
     * ISO 45001
-  * Certification Inst
+  * Certification
     * SME
     * ASQ
     * ISTQB
@@ -78,9 +78,7 @@
     * (ISC)²
     * SCRUM
     * [PMI](PMI)  
-    * [MATriz](MATriz)
-  * Gov & Org
-    * US-Cert  
+    * [MATriz](MATriz) 
 * Tools
   * Notation
     * UML
@@ -98,6 +96,8 @@
   * Dictionary  
   * Database 
     * [National Institutes of Health](National-Institutes-of-Health) 
+    * US-Cert
+    * [The New York Times](The-New-York-Times)
     * Safari Books Online  
     * Amazon Prime
     * Audible.com
