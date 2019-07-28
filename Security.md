@@ -19,7 +19,7 @@
 [Complete Ethical Hacking and Penetration Testing for Web Apps [Video]](https://www.packtpub.com/networking-and-servers/complete-ethical-hacking-and-penetration-testing-web-apps-video)  
 [Practical Blockchain and Smart Contracts: Ethereum and Solidity [Video]](https://www.packtpub.com/application-development/practical-blockchain-smart-contracts-ethereum-solidity-video)  
   
-[Intro to CISSP Certification - CISSP Boot Camp [Video]]: https://www.packtpub.com/networking-and-servers/intro-cissp-certification-cissp-boot-camp-video
+[1]: <https://www.packtpub.com/networking-and-servers/intro-cissp-certification-cissp-boot-camp-video>
 
 
 ## Roadmap
