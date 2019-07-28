@@ -1,5 +1,4 @@
-# Security Experts Expect ‘Shellshock’ Software Bug in Bash to Be Significant
-## Summary
+# [Summary]Security Experts Expect ‘Shellshock’ Software Bug in Bash to Be Significant
 * Shellshock can be used to take over the entire machine.
   * potentially including (something on top of the older work like UNIX or from Open Source Community.)
     * Macintosh computers 
