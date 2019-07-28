@@ -116,7 +116,7 @@
   * French  
 * Milestone
 * Miscellaneous
-  * Template
+  * [Template](Template)
 
  
        
