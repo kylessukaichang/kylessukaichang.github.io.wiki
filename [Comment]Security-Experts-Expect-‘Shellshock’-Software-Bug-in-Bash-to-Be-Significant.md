@@ -12,6 +12,11 @@
     * Workflow
       * Approved by user 
         * Authentication
+          * Apple
+            * Face ID
+            * Touch ID
+          * Microsoft
+            * Windows Hello
         * Authorization
   * To keep comprehensive logs.
     * To keep logs based on Refactor.
