@@ -8,11 +8,19 @@
   * To improve quality.
 * How
   * To isolate new work on top of the old work from the old one.
-    * Microservices 
+    * Microservices
+    * Authentication
+    * Authorization
+    * Workflow
+      * Approved by user 
   * To keep comprehensive logs.
     * To keep logs based on Refactor.
   * To reduce complex.
-    * Microservices
+    * Microservices Architecture
+    * Design Pattern
+    * Refactor
+    * Object Oriented Concept
+    * Structure Programming
   * To improve quality.
     * To make quality as coding.
       * Unit Test
