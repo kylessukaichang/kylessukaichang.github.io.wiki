@@ -18,6 +18,7 @@
           * Microsoft
             * Windows Hello
         * Authorization
+          * principle of minimal privilege
   * To keep comprehensive logs.
     * To keep logs based on Refactor.
   * To reduce complex.
