@@ -9,10 +9,10 @@
 * How
   * To isolate new work on top of the old work from the old one.
     * Microservices
-    * Authentication
-    * Authorization
     * Workflow
       * Approved by user 
+        * Authentication
+        * Authorization
   * To keep comprehensive logs.
     * To keep logs based on Refactor.
   * To reduce complex.
