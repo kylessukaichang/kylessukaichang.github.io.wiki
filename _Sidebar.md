@@ -66,7 +66,7 @@
     * ISO 20000
     * ISO 27K
     * ISO 45001
-  * Certification  
+  * Certification Inst.  
     * SME
     * ASQ
     * ISTQB
