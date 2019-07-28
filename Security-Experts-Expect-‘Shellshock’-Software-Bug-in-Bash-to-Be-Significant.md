@@ -1,4 +1,4 @@
-  * Shellshock can be used to take over the entire machine.
+* Shellshock can be used to take over the entire machine.
     * potentially including (something on top of the older work like UNIX or from Open Source Community.)
       * Macintosh computers 
       * smartphones that use the Android operating system.
