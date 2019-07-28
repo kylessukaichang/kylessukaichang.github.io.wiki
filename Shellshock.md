@@ -3,6 +3,10 @@
 ## Technique
 ## Methodology
 ## Tools
+### CVE
+* CVE-2014-6271
+* CVE-2014-6277
+* CVE-2014-7169
 ### [The New York Times](The-New-York-Times#The-New-York-Times)
 * [Security Experts Expect ‘Shellshock’ Software Bug in Bash to Be Significant][1]
 ### Malwarebytes
