@@ -50,6 +50,10 @@
     * Cell Control
     * Automation
   * [Integration](Integration)
+  * IaaS
+  * PaaS
+  * SaaS
+    * GitHub
 * Methodology
   * Disciplinary
     * [Statistics](Statistics)  
@@ -87,6 +91,7 @@
     * HTML5/CSS3
     * Lambda Expression
     * Regular Expression
+    * [Markdown](Markdown)
   * Microservice
     * [RESTful](RESTful)
     * [GraphQL](GraphQL)
