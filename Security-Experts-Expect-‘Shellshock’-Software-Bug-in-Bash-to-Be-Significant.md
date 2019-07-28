@@ -4,6 +4,7 @@
     * smartphones that use the Android operating system.
 * Shellshock was not discovered for 22 years. (from 1992 until 2014.)
 * Mr. Ramey 
+  * has maintained the software as an unpaid hobby. (from 1992.)
   * inadvertently introduced Shellshock in a new Bash feature in 1992, 
   * was not keeping comprehensive logs.
 * Mr. Fox
