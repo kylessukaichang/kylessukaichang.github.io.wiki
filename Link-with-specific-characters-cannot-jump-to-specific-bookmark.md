@@ -1,1 +1,1 @@
-The following characters ``‘`` and ``’``. 
+The following characters ``‘`` and ``’`` should be removed from link for jumping to specific bookmark. 
