@@ -4,7 +4,7 @@
   * OS
     * [Terminal](Terminal)
     * [Windows](Windows)  
-    * Linux
+    * [Linux](Linux)
     * macOS
     * Android
     * iOS
