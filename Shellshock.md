@@ -15,7 +15,7 @@
 ### ZDNet
 * [Shellshock makes Heartbleed look insignificant][3]
 
-[1]: <The-New-York-Times#Security-Experts-Expect-Shellshock-Software-Bug-in-Bash-to-Be-Significant>  
+[1]: <The-New-York-Times#Security-Experts-Expect-Shellshock-Software-Bug-in-Bash-to-Be-Significant> "The New York Times" 
 [2]: <https://www.thesafemac.com/what-does-the-shellshock-bug-affect/>  
 [3]: <https://www.zdnet.com/article/shellshock-makes-heartbleed-look-insignificant/>  
 
