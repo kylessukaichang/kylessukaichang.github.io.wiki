@@ -3,5 +3,5 @@
   * Extended Syntax
     * [GitHub Flavored Markdown Spec](https://github.github.com/gfm/)  
       * Issue  
-        * [Bookmark with ]
+        * [Link with specific characters cannot jump to specific bookmark](Link-with-specific-characters-cannot-jump-to-specific-bookmark)
  
