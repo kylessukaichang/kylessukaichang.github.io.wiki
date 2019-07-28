@@ -2,7 +2,8 @@
 * Shellshock can be used to take over the entire machine.
   * potentially including (something on top of the older work like UNIX or from Open Source Community.)
     * Macintosh computers 
-    * smartphones that use the Android operating system.
+    * smartphones
+      * the Android operating system.
 * Shellshock was not discovered for 22 years. (from 1992 until 2014.)
 * Mr. Ramey 
   * has maintained the software as an unpaid hobby. (from 1992.)
