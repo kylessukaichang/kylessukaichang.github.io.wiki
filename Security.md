@@ -15,12 +15,14 @@
 
 ### Tutorial
 [Intro to CISSP Certification - CISSP Boot Camp [Video]][1]  
-[Intro to Cyber Security Certification - Security+ Boot Camp [Video]](https://www.packtpub.com/networking-and-servers/intro-cyber-security-certification-security-boot-camp-video)  
-[Complete Ethical Hacking and Penetration Testing for Web Apps [Video]](https://www.packtpub.com/networking-and-servers/complete-ethical-hacking-and-penetration-testing-web-apps-video)  
-[Practical Blockchain and Smart Contracts: Ethereum and Solidity [Video]](https://www.packtpub.com/application-development/practical-blockchain-smart-contracts-ethereum-solidity-video)  
+[Intro to Cyber Security Certification - Security+ Boot Camp [Video]][2] 
+[Complete Ethical Hacking and Penetration Testing for Web Apps [Video]][3]  
+[Practical Blockchain and Smart Contracts: Ethereum and Solidity [Video]][4]
   
-[1]: <https://www.packtpub.com/networking-and-servers/intro-cissp-certification-cissp-boot-camp-video>
-
+[1]: <https://www.packtpub.com/networking-and-servers/intro-cissp-certification-cissp-boot-camp-video>  
+[2]: <https://www.packtpub.com/networking-and-servers/intro-cyber-security-certification-security-boot-camp-video>  
+[3]: <https://www.packtpub.com/networking-and-servers/complete-ethical-hacking-and-penetration-testing-web-apps-video>  
+[4]: <https://www.packtpub.com/application-development/practical-blockchain-smart-contracts-ethereum-solidity-video>  
 
 ## Roadmap
 ## Milestone
