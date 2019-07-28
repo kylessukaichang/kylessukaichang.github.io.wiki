@@ -8,7 +8,7 @@
   * was not keeping comprehensive logs.
 * Mr. Fox
   * the Bash inventor
-  * joked that his first reaction to the Shellshock discovery was, “Aha, my plan worked.”
+  * joked that his first reaction to the Shellshock discovery was, _“Aha, my plan worked.”_
 * Jim Zemlin
   * the executive director of the Linux Foundation 
   * “Software is eating the world. The bad news is software is hard and complex.”
