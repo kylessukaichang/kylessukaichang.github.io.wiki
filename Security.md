@@ -10,7 +10,7 @@
 ## Methodology
 ## Tools
 ### News
-[U.S. Escalates Online Attacks on Russia’s Power Grid][NYT]
+[U.S. Escalates Online Attacks on Russia’s Power Grid][NYT]  
 [NYT]: <https://www.nytimes.com/2019/06/15/us/politics/trump-cyber-russia-grid.html?rref=collection%2Fbyline%2Fnicole-perlroth>
 ### Tutorial
 [Intro to CISSP Certification - CISSP Boot Camp [Video]][1]  
