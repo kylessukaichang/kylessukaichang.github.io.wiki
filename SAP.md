@@ -1,9 +1,10 @@
 # SAP
 ## Technique  
-### SAP HANA, express edition
+### SAP HANA
+####express edition
 [Portal Website][1]
 
-#### SAP BusinesObjects 4.0
+### SAP BusinesObjects 4.0
 [SAP® BusinessObjects™4.0][2]
 
 ## Methodology
