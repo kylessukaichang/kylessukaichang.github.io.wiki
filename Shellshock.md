@@ -9,7 +9,7 @@
 * CVE-2014-7169  
   
 [More Details](Common-Vulnerabilities-and-Exposures#Shellshock)
-### The New York Times
+### New York Times
 * [Security Experts Expect ‘Shellshock’ Software Bug in Bash to Be Significant][1]
 ### Malwarebytes
 #### The Safe Mac
