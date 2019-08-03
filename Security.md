@@ -12,7 +12,7 @@
 ### News
 [U.S. Escalates Online Attacks on Russia’s Power Grid][5]  
  
-[5]: <New-York-Times#2019/06/15|U.S. Escalates Online Attacks on Russia’s Power Grid>  
+[5]: <New-York-Times#2019/06/15>  
 
 ### Tutorial
 [Intro to CISSP Certification - CISSP Boot Camp [Video]][1]  
