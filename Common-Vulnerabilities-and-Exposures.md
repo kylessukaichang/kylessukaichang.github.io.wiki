@@ -5,5 +5,5 @@
 * CVE-2014-6277
 * CVE-2014-7169
 
-[About Common Vulnerabilities and Exposures](About Common Vulnerabilities and Exposures)
+[About Common Vulnerabilities and Exposures](About-Common-Vulnerabilities-and-Exposures)
 
