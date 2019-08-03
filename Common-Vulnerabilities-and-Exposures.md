@@ -2,11 +2,12 @@
 ## Technique
 ## Methodology
 ## Tools
-### Bash
+### Bash  
+[About Common Vulnerabilities and Exposures][1]  
 * CVE-2014-6271
 * CVE-2014-6277
 * CVE-2014-7169
-[About Common Vulnerabilities and Exposures][1]
+
 ## Roadmap
 ## Milestone
 ## Miscellaneous
