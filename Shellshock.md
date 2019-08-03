@@ -11,8 +11,7 @@
 [More Details](Common-Vulnerabilities-and-Exposures#Shellshock)
 ### New York Times
 * [Security Experts Expect ‘Shellshock’ Software Bug in Bash to Be Significant][1]
-### Malwarebytes
-#### The Safe Mac
+### The Safe Mac
 * [What does the “Shellshock” bug affect?][2]
 ### ZDNet
 * [Shellshock makes Heartbleed look insignificant][3]
