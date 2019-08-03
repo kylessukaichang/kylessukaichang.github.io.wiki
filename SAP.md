@@ -1,5 +1,5 @@
 # SAP
-Ranking[Forbes#Software & Programming]
+[Ranking][Forbes#Software & Programming]  
 ## Technique  
 ### HANA
 #### Express Edition
