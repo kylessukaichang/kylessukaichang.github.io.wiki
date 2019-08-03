@@ -103,7 +103,7 @@
     * [National Institutes of Health](National-Institutes-of-Health) 
     * [CEV](Common-Vulnerabilities-and-Exposures)
     * US-Cert
-    * [The New York Times](The-New-York-Times)
+    * [New York Times](New-York-Times)
     * Safari Books Online  
     * Amazon Prime
     * Audible.com
