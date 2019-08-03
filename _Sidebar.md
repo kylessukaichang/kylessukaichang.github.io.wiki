@@ -65,11 +65,7 @@
     * [Service Science, Management, and Engineering](Service-Science,-Management,-and-Engineering)
     * Bioinformatics
   * Standard
-    * [ISO 9001](ISO-9001)
-    * ISO 14001
-    * ISO 20000
-    * ISO 27K
-    * ISO 45001
+    * [ISO](international-standard-organization)
   * Certification
     * SME
     * ASQ
