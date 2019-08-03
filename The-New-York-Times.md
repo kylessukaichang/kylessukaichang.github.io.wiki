@@ -1,4 +1,4 @@
-# New York Times
+# The New York Times
 ## Technique
 ## Methodology
 ## Tools
