@@ -1,4 +1,5 @@
 [Reference-style Links][1] is better rather than general [Links][2].  
+  
 The date of news header format is YYYY-MM-DD  
 [Example][3]:
 > ### 2014-09-25
