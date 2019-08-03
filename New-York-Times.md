@@ -4,7 +4,7 @@
 ## Tools
 ### 2014/09/25
 [Security Experts Expect ‘Shellshock’ Software Bug in Bash to Be Significant][2014092501]  
-### 2019/06/15|[U.S. Escalates Online Attacks on Russia’s Power Grid][2019061501]
+### 2019/06/15
 [U.S. Escalates Online Attacks on Russia’s Power Grid][2019061501]
 
 ## Roadmap
