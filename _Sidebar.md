@@ -65,7 +65,7 @@
     * [Service Science, Management, and Engineering](Service-Science,-Management,-and-Engineering)
     * Bioinformatics
   * Standard
-    * [ISO](international-standard-organization)
+    * [ISO](International-Standard-Organization)
   * Certification
     * SME
     * ASQ
