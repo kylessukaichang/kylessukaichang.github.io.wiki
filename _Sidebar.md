@@ -50,10 +50,7 @@
     * Cell Control
     * Automation
   * [Integration](Integration)
-  * IaaS
-  * PaaS
-  * SaaS
-    * [GitHub](GitHub)
+  * [Cloud Service](Cloud-Service)
 * Methodology
   * Disciplinary
     * [Statistics](Statistics)  
