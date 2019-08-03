@@ -9,14 +9,14 @@
 * CVE-2014-7169  
   
 [More Details](Common-Vulnerabilities-and-Exposures#Shellshock)
-### New York Times
+### The New York Times
 * [Security Experts Expect ‘Shellshock’ Software Bug in Bash to Be Significant][1]
 ### The Safe Mac
 * [What does the “Shellshock” bug affect?][2]
 ### ZDNet
 * [Shellshock makes Heartbleed look insignificant][3]
 
-[1]: <New-York-Times#2014-09-25>
+[1]: <The-New-York-Times#2014-09-25>
 [2]: <https://www.thesafemac.com/what-does-the-shellshock-bug-affect/>  
 [3]: <https://www.zdnet.com/article/shellshock-makes-heartbleed-look-insignificant/>  
 
