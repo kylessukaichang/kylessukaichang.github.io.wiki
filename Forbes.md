@@ -2,9 +2,9 @@
 ## Technique
 ## Methodology
 ## Tools
-[The World’s Largest Public Companies][1]  
+[The World’s Largest Public Companies][global2000-list-Software-&-Programming]  
 
-[1]: <https://www.forbes.com/global2000/list/#industry:Software%20%26%20Programming>  
+[global2000-list-Software-&-Programming]: <https://www.forbes.com/global2000/list/#industry:Software%20%26%20Programming>  
 ## Roadmap
 ## Milestone
 ## Miscellaneous
