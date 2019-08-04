@@ -5,7 +5,7 @@
 * [System Administration Made Easy - SAP Lab][1]  
 * 五仟個SAP Basis的日子
   * [第二章SAP BASIS 日常工作解析][2]
-    * 這本書(System Administration Made Easy - SAP Lab)像是一本SAP Basis的使用者指南或工作手冊；它將SAP Basis的日常工作，以日、月、 年；分時分類的列出各項管理事務，並列表建議何時、何地應完成何事。  
+    * >這本書(System Administration Made Easy - SAP Lab)像是一本SAP Basis的使用者指南或工作手冊；它將SAP Basis的日常工作，以日、月、 年；分時分類的列出各項管理事務，並列表建議何時、何地應完成何事。  
 ## Roadmap
 ## Milestone
 ## Miscellaneous
