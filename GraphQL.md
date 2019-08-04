@@ -4,7 +4,9 @@
 ## Tools
 ### Tutorial
 [Practical GraphQL - Become a GraphQL Ninja [Video]][1]  
-[Learn how you can use GraphQL in .NET Core and C#][2]
+[Learn how you can use GraphQL in .NET Core and C#](Learn-how-you-can-use-GraphQL-in-.NET-Core-and-C#)  
+[Test][2]  
+
 ## Roadmap
 ## Milestone
 ## Miscellaneous  
