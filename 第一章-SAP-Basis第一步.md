@@ -3,7 +3,7 @@
 ## Methodology
 ## Tools
 ### [Article][1]
-### [[Glossary]第一章 SAP Basis第一步][2]
+### [Glossary][2]
 ## Roadmap
 ## Milestone
 ## Miscellaneous
