@@ -1,4 +1,4 @@
-* OS/390 Mainframe  
+* OS/390
 * AS/400  
 * AIX  
   * SMIT
@@ -16,13 +16,27 @@
 * Linux
   * Fail over
   * Security  
-* z/OS  
+* z/OS
+  * It derives from and is the successor to OS/390.[4]  
   * R/2
   * R/3
-* OS/390
+* DB2
+  * DB13
+  * CCMS
+  * BACKUP
+  * RUNSTAT  
+* SQL Server 
+  * Page Lock
+  * Row Lock
+* SAP
+  * BUSINESS-ONE
+  * Adabase
+    * MaxDB
+
 
 [1]: <https://news.microsoft.com/2006/05/02/sap-and-microsoft-introduce-duet-software-bringing-together-the-worlds-of-productivity-and-enterprise-applications/>  
 [2]: <https://www.pcworld.com/article/218399/article.html>   
 [3]: <https://support.office.com/en-us/article/about-duet-enterprise-2-0-b58992bc-1d31-4aac-9833-cfa78b6972f6>  
+[4]: <https://en.wikipedia.org/wiki/Z/OS>
 
 
