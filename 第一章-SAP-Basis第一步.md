@@ -1,4 +1,4 @@
-# [第一章 SAP Basis第一步]  
+# 第一章 SAP Basis第一步  
 ## Technique
 ## Methodology
 ## Tools
