@@ -32,6 +32,10 @@
   * BUSINESS-ONE
   * Adabase
     * MaxDB
+  * SNOTE
+    * App1y SAP Note
+    * ABAP 
+
 
 
 [1]: <https://news.microsoft.com/2006/05/02/sap-and-microsoft-introduce-duet-software-bringing-together-the-worlds-of-productivity-and-enterprise-applications/>  
