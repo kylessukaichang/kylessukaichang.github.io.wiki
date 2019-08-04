@@ -5,6 +5,7 @@ The date of news header format is YYYY-MM-DD
 > ### 2014-09-25
 > Security Experts Expect ‘Shellshock’ Software Bug in Bash to Be Significant  
   
+    
 |Title|Link|
 |---|---|
 |C#|C-Sharp|
