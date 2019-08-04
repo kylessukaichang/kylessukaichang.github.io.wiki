@@ -18,15 +18,15 @@
 [1]: <https://blog.xuite.net/jamesyen1/twblog/179820047>  
 [2]: <https://blog.xuite.net/jamesyen1/twblog/179820020>   
 [3]: <第一章 SAP Basis第一步>
-[4]: <https://blog.xuite.net/jamesyen1/twblog/179820038> 
-[5]: <https://blog.xuite.net/jamesyen1/twblog/179820034> 
-[6]: <https://blog.xuite.net/jamesyen1/twblog/179820030> 
-[7]: <https://blog.xuite.net/jamesyen1/twblog/179820027> 
-[8]: <https://blog.xuite.net/jamesyen1/twblog/179820024> 
-[9]: <https://blog.xuite.net/jamesyen1/twblog/179820016> 
-[10]: <https://blog.xuite.net/jamesyen1/twblog/179820009> 
-[11]: <https://blog.xuite.net/jamesyen1/twblog/179820003> 
-[12]: <https://blog.xuite.net/jamesyen1/twblog/179820000>
+[4]: <第二章 SAP BASIS日常工作解析>   
+[5]: <第三章 SAP Basis解決問題的方法>   <https://blog.xuite.net/jamesyen1/twblog/179820034> 
+[6]: <第四章 SAP Basis與NetWeaver>   <https://blog.xuite.net/jamesyen1/twblog/179820030> 
+[7]: <第五章 SAP Basis與各類計劃>  <https://blog.xuite.net/jamesyen1/twblog/179820027> 
+[8]: <第六章 SAP Basis與輔助管理工具>  <https://blog.xuite.net/jamesyen1/twblog/179820024> 
+[9]: <第七章 SAP Basis的學習之路>   <https://blog.xuite.net/jamesyen1/twblog/179820016> 
+[10]: <第八章 SAP Basis的生涯規劃>   <https://blog.xuite.net/jamesyen1/twblog/179820009> 
+[11]: <第九章 SAP Basis的管理策略>   <https://blog.xuite.net/jamesyen1/twblog/179820003> 
+[12]: <第十章 SAP Basis過去與未來>   <https://blog.xuite.net/jamesyen1/twblog/179820000>
 
 ## Roadmap
 ## Milestone
