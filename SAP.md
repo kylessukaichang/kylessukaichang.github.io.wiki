@@ -13,10 +13,11 @@
 ### Tutorial
 [Tutorial Navigator][3]  
 [Start your learning journey with openSAP][4]  
-[Trials and Downloads][5]
+[Trials and Downloads][5]  
+[SAP Basis Tutorial][6]
 ### Book
-[五仟個SAP Basis的日子][6]  
-[System Administration Made Easy - SAP Lab][7]  
+[五仟個SAP Basis的日子][7]  
+[System Administration Made Easy - SAP Lab][8]  
 ## Roadmap
 ## Milestone
 ## Miscellaneous
@@ -26,5 +27,6 @@
 [3]: <https://developers.sap.com/taiwan/tutorial-navigator.html> 
 [4]: <https://www.sap.com/taiwan/training-certification/free-training.html>
 [5]: <https://developers.sap.com/taiwan/trials-downloads.html>
-[6]: <Blog#五仟個SAP-Basis的日子>  
-[7]: <System-Administration-Made-Easy-SAP-Lab>
+[6]: <https://www.tutorialspoint.com/sap_basis/index.htm>
+[7]: <Blog#五仟個SAP-Basis的日子>  
+[8]: <System-Administration-Made-Easy-SAP-Lab>
