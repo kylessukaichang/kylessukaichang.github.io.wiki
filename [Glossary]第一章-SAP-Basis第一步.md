@@ -13,6 +13,9 @@
     * Gateway integration framework
       * easy and standards-based access to SAP applications
   * [About Duet Enterprise 2.0][3]  
+* Linux
+  * Fail over
+  * Security  
 
 [1]: <https://news.microsoft.com/2006/05/02/sap-and-microsoft-introduce-duet-software-bringing-together-the-worlds-of-productivity-and-enterprise-applications/>  
 [2]: <https://www.pcworld.com/article/218399/article.html>   
