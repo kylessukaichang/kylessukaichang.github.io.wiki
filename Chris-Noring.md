@@ -1,7 +1,10 @@
 # Chris Noring  
 ## Technique
 ## Methodology
-## Tools
+## Tools  
+### [DEV][1]  
 ## Roadmap
 ## Milestone
-## Miscellaneous
+## Miscellaneous  
+
+[1]: <https://dev.to/softchris>
