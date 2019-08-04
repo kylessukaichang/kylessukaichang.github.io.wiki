@@ -37,7 +37,15 @@
     * ABAP 
   * Dual Stacks
     * ABAP
-    * JAVA
+    * JAVA  
+  * Business Process Automation
+    * Linux
+      * ShellScript
+    * DB
+      * SQL
+    * SAP
+      * ECATT
+   
 
 
 
