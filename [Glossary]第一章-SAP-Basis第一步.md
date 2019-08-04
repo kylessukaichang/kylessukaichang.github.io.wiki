@@ -48,7 +48,8 @@
 * System Development Life Cycle，SDLC
   * SAP Change Management  
 * Virtualization
-   
+  * Virtual Machine
+  * Container 
 
 
 
