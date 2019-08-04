@@ -2,9 +2,11 @@
 ## Technique
 ## Methodology
 ## Tools
-### [Article][1]  
+### [Chris Noring][1]  
+### [Article][2]  
 ## Roadmap
 ## Milestone
 ## Miscellaneous  
 
-[1]: <https://dev.to/dotnet/learn-how-you-can-use-graphql-in-net-core-and-c-4h96>
+[1]: <Chris-Noring>
+[2]: <https://dev.to/dotnet/learn-how-you-can-use-graphql-in-net-core-and-c-4h96>
