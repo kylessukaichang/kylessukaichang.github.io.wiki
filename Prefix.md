@@ -1,5 +1,5 @@
 [Summary]  
 [Comment]  
-[FullText]  
+[Article]  
 [Glossary]  
 [Vocabulary]  
