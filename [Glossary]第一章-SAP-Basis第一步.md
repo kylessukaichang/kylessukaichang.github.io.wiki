@@ -46,7 +46,8 @@
     * SAP
       * ECATT
 * System Development Life Cycle，SDLC
-  * SAP Change Management
+  * SAP Change Management  
+* Virtualization
    
 
 
