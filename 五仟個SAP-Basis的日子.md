@@ -28,11 +28,6 @@
 [11]: <第九章 SAP Basis的管理策略>    
 [12]: <第十章 SAP Basis過去與未來>  
 
-https://blog.xuite.net/jamesyen1/twblog/179820016
-https://blog.xuite.net/jamesyen1/twblog/179820009
-https://blog.xuite.net/jamesyen1/twblog/179820003
-https://blog.xuite.net/jamesyen1/twblog/179820000
-
 ## Roadmap
 ## Milestone
 ## Miscellaneous
