@@ -17,7 +17,7 @@
 
 [1]: <https://blog.xuite.net/jamesyen1/twblog/179820047>  
 [2]: <https://blog.xuite.net/jamesyen1/twblog/179820020>   
-[3]: <第一章 - SAP Basis第一步>
+[3]: <第一章 SAP Basis第一步>
 [4]: <https://blog.xuite.net/jamesyen1/twblog/179820038> 
 [5]: <https://blog.xuite.net/jamesyen1/twblog/179820034> 
 [6]: <https://blog.xuite.net/jamesyen1/twblog/179820030> 
