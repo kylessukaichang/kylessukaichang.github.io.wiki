@@ -16,6 +16,10 @@
 * Linux
   * Fail over
   * Security  
+* z/OS  
+  * R/2
+  * R/3
+* OS/390
 
 [1]: <https://news.microsoft.com/2006/05/02/sap-and-microsoft-introduce-duet-software-bringing-together-the-worlds-of-productivity-and-enterprise-applications/>  
 [2]: <https://www.pcworld.com/article/218399/article.html>   
