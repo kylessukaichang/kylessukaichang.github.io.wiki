@@ -1,4 +1,6 @@
-# IBM
+# IBM  
+After acquiring Informix, Will IBM's next acquisition be Oracle against Microsoft Azure Cosmos DB?  
+  
 ## Technique
 ## Methodology
 ## Tools
