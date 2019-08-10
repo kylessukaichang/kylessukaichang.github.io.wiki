@@ -8,4 +8,4 @@
 ## Milestone
 ## Miscellaneous
 
-[1]: <ZDNet#20190507-01>
+[1]: <ZDNet#20190507>
