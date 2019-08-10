@@ -12,7 +12,8 @@
 [30]: <https://www.microsoft.com/en-us/msrc/bounty-microsoft-azure>
  
 ## Microsoft Cybersecurity Defense Operations Center
-[Official Website][70]
+[Official Website][70]  
+
 [70]: <https://docs.microsoft.com/en-us/security/msrc/fy18-strategy-brief>
 
 ## Request Form
