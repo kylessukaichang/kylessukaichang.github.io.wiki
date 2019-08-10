@@ -66,6 +66,7 @@
   * Standard
     * [ISO](International-Standard-Organization)
   * Certification
+    * Linux Foundation
     * SME
     * ASQ
     * ISTQB
