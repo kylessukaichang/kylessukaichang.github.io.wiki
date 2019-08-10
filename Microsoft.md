@@ -5,7 +5,7 @@
 [Microsoft Cybersecurity Defense Operations Center][4]  
 [Microsoft Azure Bounty Program][8]  
 [Microsoft Identity Bounty Program][9]  
-[]
+[Microsoft Online Services Bounty Program][10]
  
 
 
@@ -24,7 +24,8 @@
 [6]: <https://docs.microsoft.com/en-us/azure/cosmos-db/>  
 [7]: <https://azure.microsoft.com/en-us/blog/the-developer-s-guide-to-microsoft-azure-ebook-august-update-is-now-available/>  
 [8]: <https://www.microsoft.com/en-us/msrc/bounty-microsoft-azure>
-[9]: <https://www.microsoft.com/en-us/msrc/bounty-microsoft-identity?rtc=1>
+[9]: <https://www.microsoft.com/en-us/msrc/bounty-microsoft-identity?rtc=1>  
+[10]: <https://www.microsoft.com/en-us/msrc/bounty-microsoft-cloud?rtc=1>
 
 ***
 ## Announcement
