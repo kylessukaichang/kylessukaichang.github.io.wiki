@@ -2,14 +2,10 @@
 ## Administration
 [Microsoft Security Response Center][2]  
 [Azure Security Lab][3]  
-
+[Microsoft Cybersecurity Defense Operations Center][4]
  
-## Microsoft Cybersecurity Defense Operations Center
-[Official Website][70]  
 
-[70]: <https://docs.microsoft.com/en-us/security/msrc/fy18-strategy-brief>
 
-## Request Form
 ## Technical Document
 [Microsoft Docs][1]
 
@@ -20,7 +16,8 @@
 
 [1]: <https://docs.microsoft.com/en-us/>
 [2]: <Microsoft-Security-Response-Center>  
-[3]: <Azure-Security-Lab>
+[3]: <Azure-Security-Lab>  
+[4]: <https://docs.microsoft.com/en-us/security/msrc/fy18-strategy-brief>
 
 ***
 ## Announcement
