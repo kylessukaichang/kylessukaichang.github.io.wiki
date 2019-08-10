@@ -1,4 +1,5 @@
-# [Microsoft Security Response Center][4]
+# Microsoft Security Response Center
+[Official Website][4]
 
 ## Azure Security Lab
 * [Azure Security Lab: a new space for Azure research and collaboration][1]
