@@ -7,8 +7,9 @@
 * [Request an Azure Security Lab VM][2]
 * [Microsoft Azure Bounty Program][3]
 ## Azure Cloud Environment  
-* [Azure Security Center][5]
-* [Azure Sentinel][6]  
+* Products
+  * [Azure Security Center][5]
+  * [Azure Sentinel][6]  
 * [Microsoft Cybersecurity Defense Operations Center][7]
 
 [1]: <Microsoft#2019-08-05>
