@@ -1,7 +1,8 @@
-* Security
+# Azure
+## Security
   * Azure Security Center  
   * Azure Sentinel  
-* Storage
+## Storage
   * Azure Cosmos DB 
-* Microservices
+## Microservices
   * Azure Service Fabric
