@@ -2,7 +2,7 @@
 * Audible.com
 * [Forbes](Forbes)
 * [iThome](iThome)  
-* [JackSoft](JackSoft)  
+* [jacksoft](jacksoft)  
 * [Microsoft](Microsoft)
 * PacktPub
 * Safari Books Online  
