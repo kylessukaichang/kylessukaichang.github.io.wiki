@@ -9,13 +9,15 @@
 ## Technical Document
 [Microsoft Docs][1]  
 [.NET Application Architecture Guidance][5]  
+[Azure Cosmos DB][6]  
 
 
 [1]: <https://docs.microsoft.com/en-us/>
 [2]: <Microsoft-Security-Response-Center>  
 [3]: <Azure-Security-Lab>  
 [4]: <https://docs.microsoft.com/en-us/security/msrc/fy18-strategy-brief>  
-[5]: <https://docs.microsoft.com/en-us/dotnet/architecture/>
+[5]: <https://docs.microsoft.com/en-us/dotnet/architecture/>  
+[6]: <https://docs.microsoft.com/en-us/azure/cosmos-db/>
 
 ***
 ## Announcement
