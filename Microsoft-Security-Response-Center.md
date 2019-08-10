@@ -1,5 +1,7 @@
 # Microsoft Security Response Center
-[Official Website][4]
+[Official Website][4]  
+[Azure Sentinel][6]  
+[Azure Security Center][5]
 
 ## Azure Security Lab
 * [Azure Security Lab: a new space for Azure research and collaboration][1]
@@ -10,6 +12,8 @@
 [2]: <https://forms.office.com/Pages/ResponsePage.aspx?id=v4j5cvGGr0GRqy180BHbR7PvgXHWt6hFpZkj-P9_Kf5UMjBVWDRMOVlLSFZFRTJJWFZYQU1ONzRYOC4u>
 [3]: <https://www.microsoft.com/en-us/msrc/bounty-microsoft-azure>
 [4]: <https://www.microsoft.com/en-us/msrc>
+[5]: <https://azure.microsoft.com/en-us/services/security-center/>
+[6]: <https://azure.microsoft.com/en-us/services/azure-sentinel/>  
 ***
 
 ## Technique
