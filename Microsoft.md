@@ -1,8 +1,7 @@
 # Microsoft
 ## Administration
 [Microsoft Security Response Center][2]  
-
-## Azure Security Lab
+[Azure Security Lab][3]  
 * [Azure Security Lab: a new space for Azure research and collaboration][10]
 * [Request an Azure Security Lab VM][20]
 * [Microsoft Azure Bounty Program][30]  
@@ -26,7 +25,8 @@
 
 
 [1]: <https://docs.microsoft.com/en-us/>
-[2]: <Microsoft-Security-Response-Center>
+[2]: <Microsoft-Security-Response-Center>  
+[3]: <Azure-Security-Lab>
 
 ***
 ## Announcement
