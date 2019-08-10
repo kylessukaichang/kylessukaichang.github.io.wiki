@@ -2,7 +2,10 @@
   * [Security](Security)
   * [Terminal](Terminal)
   * [IBM](IBM)
-* Technique  
+* Technique
+  * Azure
+    * Cosmos DB 
+    * Service Fabric
   * OS
     * [Windows](Windows)  
     * [Linux](Linux)
@@ -16,7 +19,6 @@
     * [LibreOffice](LibreOffice) 
     * iWork 
   * Database System
-    * Azure Cosmos DB
     * [Oracle](https://github.com/kylessukaichang/Oracle/wiki)
     * SQL Server
     * MySQL
@@ -42,8 +44,6 @@
   * IDE
     * Visual Studio
     * Visual Studio Code
-  * Microservice
-    * Azure Service Fabric
   * CIM
     * [BI](BI)
     * ERP
