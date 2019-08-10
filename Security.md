@@ -1,5 +1,8 @@
 # Security
-## [Azure Security Lab][6]
+## Azure Security Lab
+* [Azure Security Lab][6]
+* [Azure Security Products][7]
+
 ## Bash
 * Bashdoor
 * Heartbleed
@@ -35,6 +38,7 @@
 [4]: <https://www.packtpub.com/application-development/practical-blockchain-smart-contracts-ethereum-solidity-video> 
 [5]: <The-New-York-Times#2019-06-15> 
 [6]: <Azure-Security-Lab>
+[7]: <Azure#security>
 
 
 
