@@ -10,6 +10,7 @@
 [Microsoft Docs][1]  
 [.NET Application Architecture Guidance][5]  
 [Azure Cosmos DB][6]  
+[The Developer’s Guide to Microsoft Azure eBook - August update is now available][7]
 
 
 [1]: <https://docs.microsoft.com/en-us/>
@@ -17,7 +18,8 @@
 [3]: <Azure-Security-Lab>  
 [4]: <https://docs.microsoft.com/en-us/security/msrc/fy18-strategy-brief>  
 [5]: <https://docs.microsoft.com/en-us/dotnet/architecture/>  
-[6]: <https://docs.microsoft.com/en-us/azure/cosmos-db/>
+[6]: <https://docs.microsoft.com/en-us/azure/cosmos-db/>  
+[7]: <https://azure.microsoft.com/en-us/blog/the-developer-s-guide-to-microsoft-azure-ebook-august-update-is-now-available/>
 
 ***
 ## Announcement
