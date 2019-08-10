@@ -1,5 +1,5 @@
 # Azure
-[Azure products][https://azure.microsoft.com/en-us/services/]  
+[Azure products](https://azure.microsoft.com/en-us/services/)  
 ## Security
   * Azure Security Center  
   * Azure Sentinel  
