@@ -3,9 +3,7 @@
   * [Terminal](Terminal)
   * [IBM](IBM)
 * Technique
-  * Azure
-    * Cosmos DB 
-    * Service Fabric
+  * [Cloud Service](Cloud-Service)
   * OS
     * [Windows](Windows)  
     * [Linux](Linux)
@@ -52,7 +50,6 @@
     * Cell Control
     * Automation
   * [Integration](Integration)
-  * [Cloud Service](Cloud-Service)
 * Methodology
   * Disciplinary
     * [Computer Architecture](Computer-Architecture)
