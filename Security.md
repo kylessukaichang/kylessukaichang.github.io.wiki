@@ -1,6 +1,5 @@
 # Security
-## Azure Security Lab
-* [Request Form][6]
+## [Azure Security Lab][6]
 ## Bash
 * Bashdoor
 * Heartbleed
@@ -35,7 +34,7 @@
 [3]: <https://www.packtpub.com/networking-and-servers/complete-ethical-hacking-and-penetration-testing-web-apps-video>  
 [4]: <https://www.packtpub.com/application-development/practical-blockchain-smart-contracts-ethereum-solidity-video> 
 [5]: <The-New-York-Times#2019-06-15> 
-[6]: <https://forms.office.com/Pages/ResponsePage.aspx?id=v4j5cvGGr0GRqy180BHbR7PvgXHWt6hFpZkj-P9_Kf5UMjBVWDRMOVlLSFZFRTJJWFZYQU1ONzRYOC4u>
+[6]: <Azure-Security-Lab>
 
 
 
