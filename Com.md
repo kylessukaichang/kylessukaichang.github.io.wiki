@@ -1,5 +1,6 @@
 * Amazon Prime
-* Audible.com
+* Audible.com  
+* [Blackmagic Design](Blackmagic-Design)  
 * [Forbes](Forbes)
 * [iThome](iThome)  
 * [jacksoft](jacksoft)  
