@@ -8,6 +8,7 @@
 * [The New York Times](The-New-York-Times)  
 * [The Safe Mac](The-Safe-Mac)
 * [The Verge](The-Verge)
+* [ZDNet](ZDNet)
 
 
 
