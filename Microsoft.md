@@ -1,5 +1,5 @@
 # Microsoft
-## 2018-10-02
-[Microsoft account activity policy][2018100201]
+## 2019-07-01
+[Microsoft account activity policy][2019070101]
 
-[2018100201]: <https://support.microsoft.com/en-us/help/4511051/microsoft-account-activity-policy>  
+[2019070101]: <https://support.microsoft.com/en-us/help/4511051/microsoft-account-activity-policy>  
