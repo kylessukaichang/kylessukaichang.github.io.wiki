@@ -1,10 +1,10 @@
 # Microsoft
 ## Administration Document
-### [Microsoft Security Response Center][2]
+[Microsoft Security Response Center][2]
 ## Announcement
 ## Request Form
 ## Technical Document
-### [Microsoft Docs][1]
+[Microsoft Docs][1]
 
 
 
