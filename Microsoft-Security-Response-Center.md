@@ -2,14 +2,6 @@
 [Official Website][4]  
 [Microsoft's Approach to Coordinated Vulnerability Disclosure][8]
 
-## Azure Security Lab
-* [Azure Security Lab: a new space for Azure research and collaboration][1]
-* [Request an Azure Security Lab VM][2]
-* [Microsoft Azure Bounty Program][3]
- 
-## Microsoft Cybersecurity Defense Operations Center
-[Official Website][7]
-
 [1]: <Microsoft#2019-08-05>
 [2]: <https://forms.office.com/Pages/ResponsePage.aspx?id=v4j5cvGGr0GRqy180BHbR7PvgXHWt6hFpZkj-P9_Kf5UMjBVWDRMOVlLSFZFRTJJWFZYQU1ONzRYOC4u>
 [3]: <https://www.microsoft.com/en-us/msrc/bounty-microsoft-azure>
