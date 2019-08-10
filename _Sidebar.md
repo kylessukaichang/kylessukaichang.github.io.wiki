@@ -1,8 +1,8 @@
 * Topic  
   * [Security](Security)
+  * [Terminal](Terminal)
 * Technique  
   * OS
-    * [Terminal](Terminal)
     * [Windows](Windows)  
     * [Linux](Linux)
     * macOS
