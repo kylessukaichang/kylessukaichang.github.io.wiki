@@ -15,9 +15,9 @@
 
 ***
 ## Announcement
-## 2019-08-05
+### 2019-08-05
 [Azure Security Lab: a new space for Azure research and collaboration][20190805-01]
-## 2019-07-01
+### 2019-07-01
 [Microsoft account activity policy][20190701-01]
 
 [20190805-01]: <https://msrc-blog.microsoft.com/2019/08/05/azure-security-lab-a-new-space-for-azure-research-and-collaboration/>
