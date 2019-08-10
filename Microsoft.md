@@ -1,7 +1,6 @@
 # Microsoft
 ## Administration Document
 [Microsoft Security Response Center][2]
-## Announcement
 ## Request Form
 ## Technical Document
 [Microsoft Docs][1]
@@ -15,6 +14,7 @@
 [2]: <Microsoft-Security-Response-Center>
 
 ***
+## Announcement
 ## 2019-08-05
 [Azure Security Lab: a new space for Azure research and collaboration][20190805-01]
 ## 2019-07-01
