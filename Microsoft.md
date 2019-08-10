@@ -1,5 +1,5 @@
 # Microsoft
-## Administration Document
+## Administration
 [Microsoft Security Response Center][2]
 ## Request Form
 ## Technical Document
