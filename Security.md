@@ -17,6 +17,8 @@
 ## Tools
 ### News
 [U.S. Escalates Online Attacks on Russia’s Power Grid][5]  
+[US Cyber Command has reportedly been aggressively targeting Russia’s electrical grid][8]  
+[G20前夕敏感時刻，美駭入俄羅斯電網植惡意程式][9]   
  
  
 
@@ -38,7 +40,9 @@
 [4]: <https://www.packtpub.com/application-development/practical-blockchain-smart-contracts-ethereum-solidity-video> 
 [5]: <The-New-York-Times#2019-06-15> 
 [6]: <Azure-Security-Lab>
-[7]: <Azure#security>
+[7]: <Azure#security>  
+[8]: <https://www.theverge.com/2019/6/15/18680445/us-cyber-command-russian-electrical-grid-cyberattack-deterrent-report>  
+[9]: <https://www.bnext.com.tw/article/53687/usa-russia-electricgrid>
 
 
 
