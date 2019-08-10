@@ -1,5 +1,6 @@
-* Technique
+* Topic  
   * [Security](Security)
+* Technique
   * [Computer](Computer)  
   * OS
     * [Terminal](Terminal)
@@ -15,6 +16,7 @@
     * [LibreOffice](LibreOffice) 
     * iWork 
   * Database System
+    * Azure Cosmos DB
     * [Oracle](https://github.com/kylessukaichang/Oracle/wiki)
     * SQL Server
     * MySQL
