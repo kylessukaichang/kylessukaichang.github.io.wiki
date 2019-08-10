@@ -1,6 +1,6 @@
 # Microsoft Security Response Center
 [Official Website][4]  
-
+[Microsoft's Approach to Coordinated Vulnerability Disclosure][8]
 
 ## Azure Security Lab
 * [Azure Security Lab: a new space for Azure research and collaboration][1]
@@ -19,6 +19,7 @@
 [5]: <https://azure.microsoft.com/en-us/services/security-center/>
 [6]: <https://azure.microsoft.com/en-us/services/azure-sentinel/>  
 [7]: <https://docs.microsoft.com/en-us/security/msrc/fy18-strategy-brief>
+[8]: <https://www.microsoft.com/en-us/msrc/cvd>
 ***
 
 ## Technique
