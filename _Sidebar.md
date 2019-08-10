@@ -4,6 +4,7 @@
   * [IBM](IBM)
 * Technique
   * [Cloud Service](Cloud-Service)
+    * [Azure](Azure)
   * OS
     * [Windows](Windows)  
     * [Linux](Linux)
