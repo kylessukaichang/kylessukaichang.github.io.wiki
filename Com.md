@@ -1,7 +1,8 @@
 * Amazon Prime
 * Audible.com
 * [Forbes](Forbes)
-* [iThome](iThome)
+* [iThome](iThome)  
+* [JackSoft](JackSoft)  
 * [Microsoft](Microsoft)
 * PacktPub
 * Safari Books Online  
