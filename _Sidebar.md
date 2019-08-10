@@ -1,7 +1,6 @@
 * Topic  
   * [Security](Security)
-* Technique
-  * [Computer](Computer)  
+* Technique  
   * OS
     * [Terminal](Terminal)
     * [Windows](Windows)  
