@@ -55,6 +55,7 @@
   * [Cloud Service](Cloud-Service)
 * Methodology
   * Disciplinary
+    * [Computer Architecture](Computer-Architecture)
     * [Statistics](Statistics)  
     * Operational Research
     * [System Dynamics](System-Dynamics)
