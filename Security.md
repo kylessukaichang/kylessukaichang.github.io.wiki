@@ -1,12 +1,15 @@
 # Security
-
-## Technique
-### Azure Security Lab
+## Azure Security Lab
 * [Request Form][6]
-### Bash
+## Bash
 * Bashdoor
 * Heartbleed
-* [Shellshock](Shellshock#Shellshock)  
+* [Shellshock](Shellshock#Shellshock) 
+
+***
+
+## Technique
+ 
 
 ## Methodology
 ## Tools
