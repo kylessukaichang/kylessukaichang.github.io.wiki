@@ -1,8 +1,8 @@
 # Microsoft
 ## Administration
-[Microsoft Security Response Center][2]  
-[Azure Security Lab][3]  
-[Microsoft Cybersecurity Defense Operations Center][4]
+* [Microsoft Security Response Center][2]  
+  * [Azure Security Lab][3]  
+  * [Microsoft Cybersecurity Defense Operations Center][4]
  
 
 
