@@ -1,8 +1,8 @@
 * Azure  
   * Azure Security Center  
   * Azure Sentinel  
-  * Cosmos DB 
-  * Service Fabric
+  * Azure Cosmos DB 
+  * Azure Service Fabric (MicroServices)
 
 * IaaS
 * PaaS
