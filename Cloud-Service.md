@@ -1,5 +1,6 @@
-* Azure
-  * 
+* Azure  
+  * Azure Security Center  
+  * Azure Sentinel  
   * Cosmos DB 
   * Service Fabric
 
