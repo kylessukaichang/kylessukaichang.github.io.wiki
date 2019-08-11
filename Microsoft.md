@@ -9,7 +9,9 @@
 [Microsoft Azure Bounty Program][8]  
 [Microsoft Identity Bounty Program][9]  
 [Microsoft Online Services Bounty Program][10]
- 
+#### Other than above Bounty Program
+[GitHub][12]
+[LinkedIn][13] 
 
 
 ## Technical Document
@@ -30,6 +32,8 @@
 [9]: <https://www.microsoft.com/en-us/msrc/bounty-microsoft-identity?rtc=1>  
 [10]: <https://www.microsoft.com/en-us/msrc/bounty-microsoft-cloud?rtc=1>  
 [11]: <https://www.microsoft.com/en-us/msrc/researcher-recognition-program>  
+[12]: <https://bounty.github.com/>
+[13]: <https://security.linkedin.com/vulnerabilty-disclosure>
 
 ***
 ## Announcement
