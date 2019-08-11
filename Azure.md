@@ -11,7 +11,9 @@
   * Azure Service Fabric
 ## SAP
   * [SAP solutions on Azure][2]  
+    * [Quickstart: Manual installation of single-instance SAP HANA on Azure Virtual Machines][4] 
 
 [1]: <https://azure.microsoft.com/en-us/services/>  
 [2]: <https://azure.microsoft.com/en-us/solutions/sap/>  
-[3]: <https://azure.microsoft.com/en-us/features/cloud-shell/>
+[3]: <https://azure.microsoft.com/en-us/features/cloud-shell/>  
+[4]: <https://docs.microsoft.com/en-us/azure/virtual-machines/workloads/sap/hana-get-started>
