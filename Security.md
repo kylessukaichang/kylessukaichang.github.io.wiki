@@ -3,7 +3,8 @@
 ### Azure Security Lab
 * [Azure Security Lab][6]
 * [Azure Security Products][7]
-### [Azure Regions](Azure#azure-regions)
+### Azure Regions
+[Where is East Asia?](Azure#azure-regions)
 
 ## Bash
 * Bashdoor
