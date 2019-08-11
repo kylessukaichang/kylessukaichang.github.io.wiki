@@ -6,7 +6,10 @@
 ## Bash
 * Bashdoor
 * Heartbleed
-* [Shellshock](Shellshock#Shellshock) 
+* [Shellshock](Shellshock#Shellshock)  
+
+## LibreOffice
+[Just Opening A Document in LibreOffice Can Hack Your Computer ][11]
 
 ***
 
@@ -45,6 +48,5 @@
 [8]: <https://www.theverge.com/2019/6/15/18680445/us-cyber-command-russian-electrical-grid-cyberattack-deterrent-report>  
 [9]: <https://www.bnext.com.tw/article/53687/usa-russia-electricgrid>  
 [10]: <https://www.zdnet.com/article/microsoft-russian-state-hackers-are-using-iot-devices-to-breach-enterprise-networks/>
-
-
+[11]: <https://thehackernews.com/2019/07/libreoffice-vulnerability.html>
 
