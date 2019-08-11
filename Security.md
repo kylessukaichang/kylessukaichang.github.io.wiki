@@ -19,6 +19,7 @@
 [U.S. Escalates Online Attacks on Russia’s Power Grid][5]  
 [US Cyber Command has reportedly been aggressively targeting Russia’s electrical grid][8]  
 [G20前夕敏感時刻，美駭入俄羅斯電網植惡意程式][9]   
+[Microsoft: Russian state hackers are using IoT devices to breach enterprise networks][10]
  
  
 
@@ -42,7 +43,8 @@
 [6]: <Azure-Security-Lab>
 [7]: <Azure#security>  
 [8]: <https://www.theverge.com/2019/6/15/18680445/us-cyber-command-russian-electrical-grid-cyberattack-deterrent-report>  
-[9]: <https://www.bnext.com.tw/article/53687/usa-russia-electricgrid>
+[9]: <https://www.bnext.com.tw/article/53687/usa-russia-electricgrid>  
+[10]: <https://www.zdnet.com/article/microsoft-russian-state-hackers-are-using-iot-devices-to-breach-enterprise-networks/>
 
 
 
