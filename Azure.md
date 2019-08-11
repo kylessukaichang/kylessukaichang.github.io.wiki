@@ -1,7 +1,8 @@
 # Azure
 [Azure products][1]
 ## Azure regions
-[Where is East Asia?][5]
+[Where is East Asia?][5]  
+It is Hong Kong Special Administrative Region of the People's Republic of China.
 ## Security
   * Azure Security Center  
   * Azure Sentinel  
