@@ -99,7 +99,7 @@
     * [Gov](Gov)
     * [Net](Net)
     * [Org](Org)  
-  * People  
+  * [People](People)  
 * [Roadmap](Roadmap)
   * Taiwan  
     * [CSQ](CSQ)
