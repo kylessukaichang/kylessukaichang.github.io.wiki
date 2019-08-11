@@ -1,9 +1,17 @@
 # Azure
-[Azure products](https://azure.microsoft.com/en-us/services/)  
+[Azure products][1]
 ## Security
   * Azure Security Center  
   * Azure Sentinel  
+## Automation
+  * [Cloud Shell][2]
 ## Storage
   * Azure Cosmos DB 
 ## Microservices
   * Azure Service Fabric
+## SAP
+  * [SAP solutions on Azure][2]  
+
+[1]: <https://azure.microsoft.com/en-us/services/>  
+[2]: <https://azure.microsoft.com/en-us/solutions/sap/>  
+[3]: <https://azure.microsoft.com/en-us/features/cloud-shell/>
