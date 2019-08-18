@@ -1,3 +1,7 @@
+|\2. spans two cols |
+| col 1 | col 2 |
+
+
 | Big Map |  
 |\6. --- |  
 |\6. Azure |  
