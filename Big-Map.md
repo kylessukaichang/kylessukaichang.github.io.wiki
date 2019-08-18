@@ -29,7 +29,8 @@
   * Business Object
   * Oracle Application Express  
   
-[1]* Informa PLC
+[1]Enterprise Linux's Big Three 
+* Informa PLC
   * Informa Tech
     * ITProToday.com
       * [Enterprise Linux's Big Three](https://www.itprotoday.com/linux/enterprise-linuxs-big-three)  
