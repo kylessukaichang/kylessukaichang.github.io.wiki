@@ -7,10 +7,11 @@
   * Linux [[1]](Big-Map#Enterprise-Linuxs-Big-Three )
     * RHEL [[2]](Big-Map#red-hat-offers-free-red-hat-enterprise-linux-to-developers)
       * [Overview of the Red Hat Enterprise Linux for SAP Applications subscription][A]  
-      *  Red Hat Developer Program
+        * Red Hat Developer Program
     * SUSE
       * [SUSE Linux Enterprise Server for SAP Applications 15 SP1 x86-64][B]  
-      * Free 60 Day Trial
+        * Free 60 Day Trial  
+      * [Open SUSE][C]
     * Ubuntu
       * Cloud Service
     * CentOS
@@ -33,6 +34,7 @@
 
 [A]: <https://access.redhat.com/solutions/34169>    
 [B]: <https://www.suse.com/products/sles-for-sap/download/q1P6YFiDaiA~/?event_id=GSDGNtria35868&event_name=Eval:+SLES+for+SAP+Applications+15+SP1+x86-64&icid=GSDGNtria35869&icname=Eval:+SLES+for+SAP+Applications+15+SP1+x86-64+Nurture&build=q1P6YFiDaiA~>  
+[C]: <https://www.opensuse.org/>
   
 ### Enterprise Linux's Big Three 
 * Informa PLC
