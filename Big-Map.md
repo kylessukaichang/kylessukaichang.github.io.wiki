@@ -6,9 +6,10 @@
   * Winodws
   * Linux [[1]](Big-Map#Enterprise-Linuxs-Big-Three )
     * RHEL [[2]](Big-Map#red-hat-offers-free-red-hat-enterprise-linux-to-developers)
-      * Support SAP HANA
+      * [][1]
     * SUSE
-      * Support SAP HANA
+      * [SUSE Linux Enterprise Server for SAP Applications 15 SP1 x86-64][2]  
+      * Free 60 Day Trial
     * Ubuntu
       * Cloud Service
     * CentOS
@@ -36,5 +37,8 @@
       * [Enterprise Linux's Big Three](https://www.itprotoday.com/linux/enterprise-linuxs-big-three)  
 
 ### Red Hat offers free Red Hat Enterprise Linux to developers
-* [Article](https://www.zdnet.com/article/red-hat-offers-free-red-hat-enterprise-linux-to-developers/)
+* [Article](https://www.zdnet.com/article/red-hat-offers-free-red-hat-enterprise-linux-to-developers/)  
+
+[1]
+[2]: <https://www.suse.com/products/sles-for-sap/download/q1P6YFiDaiA~/?event_id=GSDGNtria35868&event_name=Eval:+SLES+for+SAP+Applications+15+SP1+x86-64&icid=GSDGNtria35869&icname=Eval:+SLES+for+SAP+Applications+15+SP1+x86-64+Nurture&build=q1P6YFiDaiA~>
 
