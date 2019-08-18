@@ -1,5 +1,5 @@
-|\2. spans two cols |
-| col 1 | col 2 |
+|\2. spans two cols |  
+| col 1 | col 2 |  
 
 
 | Big Map |  
