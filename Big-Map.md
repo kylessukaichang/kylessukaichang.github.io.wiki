@@ -1,11 +1,37 @@
-| col A | Col B |  
-| --- | --- |
-|\2. spans two cols |  | 
-| col 1 | col 2 |  
+* Azure Architect
+  * Azure Security Lab
+  * Identiy
+  * Cloud Shell
+* OS
+  * Winodws
+  * Linux[1]
+    * RHEL
+      * Support SAP HANA
+    * SUSE
+      * Support SAP HANA
+    * Ubuntu
+      * Cloud Service
+    * CentOS
+      * Open Source Community 
+    * Fedora
+      * Desktop Edition
+  * Cisco
+* DB
+  * Azure Cosmos DB
+  * SAP Hana Express Edition
+  * Oracle DB
+* Computer Programming
+  * C#
+  * ABAP
+  * JAVA
+* More
+  * [Microsoft Professional Program in Data Science](https://www.edx.org/microsoft-professional-program-data-science)
+  * Business Object
+  * Oracle Application Express  
+  
+[1]
+* Informa PLC
+  * Informa Tech
+    * ITProToday.com
+      * [Enterprise Linux's Big Three](https://www.itprotoday.com/linux/enterprise-linuxs-big-three)
 
-
-|\6. Big Map |  
-|\6. --- |  
-|\6. Azure |  
-|\2. Windows |\2. Linux |\2. Cisco |  
-| Azure Cosmos DB |\2. Oracle DB | SAP Hana Express Edition |\2. C\C++ |  
