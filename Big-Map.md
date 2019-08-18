@@ -11,11 +11,13 @@
     * SUSE
       * [SUSE Linux Enterprise Server for SAP Applications 15 SP1 x86-64][B]  
         * Free 60 Day Trial  
-      * [Open SUSE][C]
     * Ubuntu
       * Cloud Service
     * CentOS
-      * Open Source Community 
+      * Open Source Community  
+      * For Novice   
+    * [Open SUSE][C]  
+      * For Novice
     * Fedora
       * Desktop Edition
   * Cisco
