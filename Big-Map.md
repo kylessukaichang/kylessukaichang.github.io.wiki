@@ -51,5 +51,8 @@
 ### Red Hat offers free Red Hat Enterprise Linux to developers
 * [Article](https://www.zdnet.com/article/red-hat-offers-free-red-hat-enterprise-linux-to-developers/)  
 
+### 網友發起無限期抵制Red Hat運動
+* [Article] (https://web.archive.org/web/20090713034711/http://www.libertytimes.com.tw/2002/new/oct/11/today-c4.htm)
+
 
 
