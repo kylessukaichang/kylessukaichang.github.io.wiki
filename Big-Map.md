@@ -40,5 +40,5 @@
 * [Article](https://www.zdnet.com/article/red-hat-offers-free-red-hat-enterprise-linux-to-developers/)  
 
 [1]  
-[2]: <https://www.suse.com/products/sles-for-sap/download/q1P6YFiDaiA~/?event_id=GSDGNtria35868&event_name=Eval:+SLES+for+SAP+Applications+15+SP1+x86-64&icid=GSDGNtria35869&icname=Eval:+SLES+for+SAP+Applications+15+SP1+x86-64+Nurture&build=q1P6YFiDaiA~>
+[2]: <https://www.suse.com/products/sles-for-sap/download/q1P6YFiDaiA~/?event_id=GSDGNtria35868&event_name=Eval:+SLES+for+SAP+Applications+15+SP1+x86-64&icid=GSDGNtria35869&icname=Eval:+SLES+for+SAP+Applications+15+SP1+x86-64+Nurture&build=q1P6YFiDaiA~>  
 
