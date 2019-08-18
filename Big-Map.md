@@ -24,6 +24,8 @@
 * DB
   * Azure Cosmos DB
   * SAP Hana Express Edition
+    * [Machine Requirements][D]
+    * [Pre-Installation Tasks][E]
   * Oracle DB
 * Computer Programming
   * C#
@@ -36,7 +38,9 @@
 
 [A]: <https://access.redhat.com/solutions/34169>    
 [B]: <https://www.suse.com/products/sles-for-sap/download/q1P6YFiDaiA~/?event_id=GSDGNtria35868&event_name=Eval:+SLES+for+SAP+Applications+15+SP1+x86-64&icid=GSDGNtria35869&icname=Eval:+SLES+for+SAP+Applications+15+SP1+x86-64+Nurture&build=q1P6YFiDaiA~>  
-[C]: <https://www.opensuse.org/>
+[C]: <https://www.opensuse.org/>  
+[D]: <https://developers.sap.com/tutorials/hxe-ua-getting-started-binary.html>
+[E]: <https://developers.sap.com/tutorials/hxe-ua-installing-vm-image.html>
   
 ### Enterprise Linux's Big Three 
 * Informa PLC
