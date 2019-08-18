@@ -28,7 +28,10 @@
 * More
   * [Microsoft Professional Program in Data Science](https://www.edx.org/microsoft-professional-program-data-science)
   * Business Object
-  * Oracle Application Express  
+  * Oracle Application Express   
+
+[A]  
+[B]: <https://www.suse.com/products/sles-for-sap/download/q1P6YFiDaiA~/?event_id=GSDGNtria35868&event_name=Eval:+SLES+for+SAP+Applications+15+SP1+x86-64&icid=GSDGNtria35869&icname=Eval:+SLES+for+SAP+Applications+15+SP1+x86-64+Nurture&build=q1P6YFiDaiA~>  
   
 ### Enterprise Linux's Big Three 
 * Informa PLC
@@ -39,6 +42,5 @@
 ### Red Hat offers free Red Hat Enterprise Linux to developers
 * [Article](https://www.zdnet.com/article/red-hat-offers-free-red-hat-enterprise-linux-to-developers/)  
 
-[A]  
-[B]: <https://www.suse.com/products/sles-for-sap/download/q1P6YFiDaiA~/?event_id=GSDGNtria35868&event_name=Eval:+SLES+for+SAP+Applications+15+SP1+x86-64&icid=GSDGNtria35869&icname=Eval:+SLES+for+SAP+Applications+15+SP1+x86-64+Nurture&build=q1P6YFiDaiA~>  
+
 
