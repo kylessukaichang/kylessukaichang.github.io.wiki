@@ -4,8 +4,8 @@
   * Cloud Shell
 * OS
   * Winodws
-  * Linux[1]
-    * RHEL
+  * Linux [1]
+    * RHEL [2]
       * Support SAP HANA
     * SUSE
       * Support SAP HANA
@@ -29,9 +29,10 @@
   * Business Object
   * Oracle Application Express  
   
-[1]
-* Informa PLC
+[1]* Informa PLC
   * Informa Tech
     * ITProToday.com
-      * [Enterprise Linux's Big Three](https://www.itprotoday.com/linux/enterprise-linuxs-big-three)
+      * [Enterprise Linux's Big Three](https://www.itprotoday.com/linux/enterprise-linuxs-big-three)  
+
+[2 ]
 
