@@ -6,7 +6,7 @@
   * Winodws
   * Linux [[1]](Big-Map#Enterprise-Linuxs-Big-Three )
     * RHEL [[2]](Big-Map#red-hat-offers-free-red-hat-enterprise-linux-to-developers)
-      * [][A]
+      * [Overview of the Red Hat Enterprise Linux for SAP Applications subscription][A]
     * SUSE
       * [SUSE Linux Enterprise Server for SAP Applications 15 SP1 x86-64][B]  
       * Free 60 Day Trial
@@ -30,7 +30,7 @@
   * Business Object
   * Oracle Application Express   
 
-[A]  
+[A]: <https://access.redhat.com/solutions/34169>    
 [B]: <https://www.suse.com/products/sles-for-sap/download/q1P6YFiDaiA~/?event_id=GSDGNtria35868&event_name=Eval:+SLES+for+SAP+Applications+15+SP1+x86-64&icid=GSDGNtria35869&icname=Eval:+SLES+for+SAP+Applications+15+SP1+x86-64+Nurture&build=q1P6YFiDaiA~>  
   
 ### Enterprise Linux's Big Three 
