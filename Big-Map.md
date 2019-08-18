@@ -4,7 +4,7 @@
   * Cloud Shell
 * OS
   * Winodws
-  * Linux [[1]](Enterprise Linux's Big Three )
+  * Linux [[1]](Big-Map#Enterprise-Linux's-Big-Three )
     * RHEL [2]
       * Support SAP HANA
     * SUSE
