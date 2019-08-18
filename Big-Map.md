@@ -35,5 +35,6 @@
     * ITProToday.com
       * [Enterprise Linux's Big Three](https://www.itprotoday.com/linux/enterprise-linuxs-big-three)  
 
-[2 ]
+### Red Hat offers free Red Hat Enterprise Linux to developers
+* [Article](https://www.zdnet.com/article/red-hat-offers-free-red-hat-enterprise-linux-to-developers/)
 
