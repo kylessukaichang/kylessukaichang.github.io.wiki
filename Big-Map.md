@@ -5,7 +5,7 @@
 * OS
   * Winodws
   * Linux [[1]](Big-Map#Enterprise-Linuxs-Big-Three )
-    * RHEL [2]
+    * RHEL [[2]](Big-Map#red-hat-offers-free-red-hat-enterprise-linux-to-developers)
       * Support SAP HANA
     * SUSE
       * Support SAP HANA
