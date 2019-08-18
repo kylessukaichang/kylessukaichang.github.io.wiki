@@ -1,3 +1,5 @@
+| col A | Col B |  
+| --- | --- |
 | | spans two cols |  
 | col 1 | col 2 |  
 
