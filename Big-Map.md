@@ -1,0 +1,3 @@
+|\6. Azure |
+|\2. Windows |\2. Linux |\2. Cisco |
+| Azure Cosmos DB |\2. Oracle DB | SAP Hana Express Edition |\2. C\C++ |
