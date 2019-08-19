@@ -31,7 +31,7 @@
   * C#
   * ABAP
   * JAVA
-  * C\C++
+  * C/C++
 * More
   * [Microsoft Professional Program in Data Science](https://www.edx.org/microsoft-professional-program-data-science)
   * Business Object
