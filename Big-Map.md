@@ -1,4 +1,4 @@
-* Azure Architect
+* [Azure Architect](https://azure.microsoft.com/mediahandler/files/resourcefiles/azure-for-architects/Azure_for_Architects.pdf)
   * Azure Security Lab
   * Identiy
   * Cloud Shell
