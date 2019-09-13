@@ -22,8 +22,9 @@
 * [Vysor](http://www.vysor.io/)
   * [To Set Up](To-Set-Up-Vysor)
 ## Bi-direction Operation
-* Seeking......
+* [Dell Mobile Connect][4]
 
 [1]: <https://zh.wikipedia.org/zh-tw/Remix_OS>
 [2]: <https://en.wikipedia.org/wiki/Remix_OS>  
 [3]: <http://www.pcdiy.com.tw/detail/3589>
+[4]: <https://www.microsoft.com/en-us/p/dell-mobile-connect/9nx51w9gbs5t?activetab=pivot%3Aoverviewtab#>
