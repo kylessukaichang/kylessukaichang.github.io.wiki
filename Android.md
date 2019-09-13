@@ -7,7 +7,9 @@
     * Source looks like non-official.
   * [Platform][1]
     * Intel CPU as of 2017
-    * few AMD CPU 
+    * few AMD CPU
+  * Install
+    * [Remix OS for PC完整安裝攻略：讓您電腦可以Windows + Android 雙重開機][3] 
   * [Fork][2]
     * PhoenixOS
     * PrimeOS
@@ -17,4 +19,5 @@
   * [To Set Up](To-Set-Up-Vysor)
 
 [1]: <https://zh.wikipedia.org/zh-tw/Remix_OS>
-[2]: <https://en.wikipedia.org/wiki/Remix_OS>
+[2]: <https://en.wikipedia.org/wiki/Remix_OS>  
+[3]: <http://www.pcdiy.com.tw/detail/3589>
