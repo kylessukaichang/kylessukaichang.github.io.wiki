@@ -5,5 +5,12 @@
   * [Jide](http://www.jide.com/)
   * [Download(Non Verified)](https://sourceforge.net/projects/remix-os/)
     * Source looks like non-official.
+  * Platform[1]
+    * Intel CPU as of 2017
+    * few AMD CPU 
+  * Fork[2]
+    * Phone
 * BlueStacks
 
+[1]: <https://zh.wikipedia.org/zh-tw/Remix_OS>
+[2]: <https://en.wikipedia.org/wiki/Remix_OS>
