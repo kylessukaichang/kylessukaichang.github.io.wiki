@@ -12,6 +12,7 @@
     * PhoenixOS
     * PrimeOS
 * BlueStacks
+* [NoxPlayer](https://www.bignox.com/)
 
 [1]: <https://zh.wikipedia.org/zh-tw/Remix_OS>
 [2]: <https://en.wikipedia.org/wiki/Remix_OS>
