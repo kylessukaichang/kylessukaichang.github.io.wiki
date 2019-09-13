@@ -29,13 +29,14 @@
 [9]: <https://www.youtube.com/watch?v=V1pJ-Zp19bw>
 
 ## Chromium
+* [用CLOUDYREADLY來當作GOOGLE CHROMBOOK體驗真的適合嗎？——CLOUDYREADLY、CHROME OS、CHROMIUM OS區分與演變][10]
 ### Browser
 * CHROMIUM
 ### OS
 * CHROMIUM OS
   * Chrome OS
   * CloudReady
-    * [Does CloudReady Support The Google Play Store & Android Apps?][10]
+    * [Does CloudReady Support The Google Play Store & Android Apps?][11]
 
-
-[10]: <https://cloudreadykb.neverware.com/s/article/Does-CloudReady-Support-The-Google-Play-Store-Android-Apps>
+[10]: <https://cloudlylive.blogspot.com/2019/04/CloudyReadly.html>
+[11]: <https://cloudreadykb.neverware.com/s/article/Does-CloudReady-Support-The-Google-Play-Store-Android-Apps>
