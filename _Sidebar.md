@@ -10,7 +10,7 @@
     * [Windows](Windows)  
     * [Linux](Linux)
     * macOS
-    * Android/Chrome OS
+    * [Android](Android)/[Chrome OS](Chrome-OS)
     * iOS
     * [Cisco](Cisco)  
   * Network
