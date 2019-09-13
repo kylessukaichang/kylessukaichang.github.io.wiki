@@ -23,7 +23,13 @@
   * [To Set Up](To-Set-Up-Vysor)
 ## Bi-direction Operation
 * [Dell Mobile Connect][4]
-  * Screen mirroring – Mirror your Android phone’s screen onto your PC and engage with any of the apps using your PC’s keyboard, mouse, and touch-screen.
+  * Feature
+    * Screen mirroring – Mirror your Android phone’s screen onto your PC and engage with any of the apps using your PC’s keyboard, mouse, and touch-screen.
+  * Requirement
+    * Available on Dell XPS, Inspiron, G-Series, and Vostro PCs with Bluetooth purchased in January 2018 or later.
+    * Mobile: Android 6, and above, or iOS 10, and above. 
+      * There is no guarantee that this app will run on all Android devices
+    * Commercial / Business PCs are currently not supported
 
 [1]: <https://zh.wikipedia.org/zh-tw/Remix_OS>
 [2]: <https://en.wikipedia.org/wiki/Remix_OS>  
