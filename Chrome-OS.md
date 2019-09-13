@@ -27,3 +27,10 @@
 [7]: <http://bart.vanhauwaert.org/hints/installing-win10-on-KVM.html>
 [8]: <https://www.techrepublic.com/article/how-to-install-windows-10-in-a-vm-on-a-linux-machine/>
 [9]: <https://www.youtube.com/watch?v=V1pJ-Zp19bw>
+
+## CHROMIUM OS
+### Chrome OS
+### CloudReady
+* [Does CloudReady Support The Google Play Store & Android Apps?][10]
+
+[10]: <https://cloudreadykb.neverware.com/s/article/Does-CloudReady-Support-The-Google-Play-Store-Android-Apps>
