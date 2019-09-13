@@ -6,8 +6,8 @@
   * [Download(Non Verified)](https://sourceforge.net/projects/remix-os/)
     * Source looks like non-official.
   * [Platform][1]
-    * Intel CPU as of 2017
-    * few AMD CPU
+    * All Intel CPU as of 2017
+    * Few AMD CPU
   * Install
     * [Remix OS for PC完整安裝攻略：讓您電腦可以Windows + Android 雙重開機][3] 
   * [Fork][2]
