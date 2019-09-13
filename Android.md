@@ -3,6 +3,7 @@
   * [Download]()
 * Remix OS for PC
   * [Jide](http://www.jide.com/)
-  * [Download(Not verified)](https://sourceforge.net/projects/remix-os/)
+  * [Download(Non Verified)](https://sourceforge.net/projects/remix-os/)
+    * Source looks like non-official.
 * BlueStacks
 
