@@ -9,9 +9,8 @@
   * OS
     * [Windows](Windows)  
     * [Linux](Linux)
-    * macOS
+    * iOS/macOS
     * [Android](Android)/[Chrome OS](Chrome-OS)
-    * iOS
     * [Cisco](Cisco)  
   * Network
   * Office
