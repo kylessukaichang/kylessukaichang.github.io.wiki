@@ -1,4 +1,5 @@
 # Android
+## Bootable
 * Android-x86
   * [Download]()
 * Remix OS for PC
@@ -13,8 +14,10 @@
   * [Fork][2]
     * PhoenixOS
     * PrimeOS
+## Virtual Machine
 * [BlueStacks](https://www.bluestacks.com/)
 * [NoxPlayer](https://www.bignox.com/)
+## Single Direction Operation
 * [Vysor](http://www.vysor.io/)
   * [To Set Up](To-Set-Up-Vysor)
 
