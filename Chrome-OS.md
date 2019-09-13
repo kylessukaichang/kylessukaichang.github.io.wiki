@@ -2,6 +2,8 @@
 ## Hardware
 * Acer
   * ChromeBox CXI3
+    * Award
+      * reddot award 2018 winner
     * News
       * [Acer Chromebox CXI3][12]
       * [Acer Chromebox CXI3 review: One of the best Chromebox computers you can buy][13]
