@@ -3,7 +3,7 @@
 * Android-x86
   * [Download]()
 * Remix OS for PC
-  * [Jide](http://www.jide.com/)
+  * Provider:[Jide](http://www.jide.com/)
   * [Download(Non Verified)](https://sourceforge.net/projects/remix-os/)
     * Source looks like non-official.
   * [Platform][1]
@@ -11,6 +11,7 @@
     * Few AMD CPU
   * Install
     * [Remix OS for PC完整安裝攻略：讓您電腦可以Windows + Android 雙重開機][3] 
+  * Latest Version:2016/11/25
   * [Fork][2]
     * PhoenixOS
     * PrimeOS
