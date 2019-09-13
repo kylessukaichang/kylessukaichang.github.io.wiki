@@ -6,6 +6,9 @@
       * [Acer Chromebox CXI3][12]
       * [Acer Chromebox CXI3 review: One of the best Chromebox computers you can buy][13]
       * [Here’s a list of Chromebooks with Linux app support][14]
+        * 2018 generation Chromeboxes
+          * Support for Linux apps on the newest generation of Chromeboxes (codename Fizz) arrived in May(2018). 
+            * [fizz: Turn on vm extensions][15]
     * DRAM
       * [Maximise the maximum?][1]
         * [Chromebox CXI3 memory upgrades][2]
@@ -45,3 +48,4 @@
 [12]: <https://www.pcmag.com/review/363440/acer-chromebox-cxi3>
 [13]: <https://www.expertreviews.co.uk/acer/1409848/acer-chromebox-cxi3-review-one-of-the-best-chromebox-computers-you-can-buy>
 [14]: <https://www.xda-developers.com/chromebooks-linux-app-support/>
+[15]: <https://chromium-review.googlesource.com/c/chromiumos/overlays/board-overlays/+/965604>
