@@ -14,6 +14,7 @@
 * [BlueStacks](https://www.bluestacks.com/)
 * [NoxPlayer](https://www.bignox.com/)
 * [Vysor](http://www.vysor.io/)
+  * [To Set Up](To-Set-Up-Vysor)
 
 [1]: <https://zh.wikipedia.org/zh-tw/Remix_OS>
 [2]: <https://en.wikipedia.org/wiki/Remix_OS>
