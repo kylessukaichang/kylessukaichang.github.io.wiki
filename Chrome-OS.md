@@ -33,9 +33,9 @@
 * CHROMIUM
 ### OS
 * CHROMIUM OS
-* Chrome OS
-* CloudReady
-  * [Does CloudReady Support The Google Play Store & Android Apps?][10]
+  * Chrome OS
+  * CloudReady
+    * [Does CloudReady Support The Google Play Store & Android Apps?][10]
 
 
 [10]: <https://cloudreadykb.neverware.com/s/article/Does-CloudReady-Support-The-Google-Play-Store-Android-Apps>
