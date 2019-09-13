@@ -16,7 +16,9 @@
 [5]: <https://www.crucial.com/usa/en/learn-with-crucial/about-memory>
 
 ## Virtual Machine
+### Host
 * [Running virtual machines on your Chromebook][6]
+### Guest
 * [Installing Windows 10 on KVM (with Fedora Core)][7]
 
 [6]: <https://www.chromium.org/chromium-os/developer-information-for-chrome-os-devices/running-virtual-machines-on-your-chromebook>
