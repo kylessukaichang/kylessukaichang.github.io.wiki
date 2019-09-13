@@ -5,6 +5,7 @@
     * News
       * [Acer Chromebox CXI3][12]
       * [Acer Chromebox CXI3 review: One of the best Chromebox computers you can buy][13]
+      * [Here’s a list of Chromebooks with Linux app support][14]
     * DRAM
       * [Maximise the maximum?][1]
         * [Chromebox CXI3 memory upgrades][2]
@@ -43,3 +44,4 @@
 [11]: <https://cloudreadykb.neverware.com/s/article/Does-CloudReady-Support-The-Google-Play-Store-Android-Apps>
 [12]: <https://www.pcmag.com/review/363440/acer-chromebox-cxi3>
 [13]: <https://www.expertreviews.co.uk/acer/1409848/acer-chromebox-cxi3-review-one-of-the-best-chromebox-computers-you-can-buy>
+[14]: <https://www.xda-developers.com/chromebooks-linux-app-support/>
