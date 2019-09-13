@@ -1,7 +1,5 @@
 # Android
 ## Bootable
-* Android-x86
-  * [Download](https://sourceforge.net/projects/android-x86/files/latest/download)
 * Remix OS for PC
   * Provider:[Jide](http://www.jide.com/)
   * [Download(Non Verified)](https://sourceforge.net/projects/remix-os/)
@@ -16,6 +14,8 @@
     * PhoenixOS
     * PrimeOS
 ## Virtual Machine
+* Android-x86
+  * [Download](https://sourceforge.net/projects/android-x86/files/latest/download)
 * [BlueStacks](https://www.bluestacks.com/)
 * [NoxPlayer](https://www.bignox.com/)
 ## Single Direction Operation
