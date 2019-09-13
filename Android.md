@@ -23,6 +23,7 @@
   * [To Set Up](To-Set-Up-Vysor)
 ## Bi-direction Operation
 * [Dell Mobile Connect][4]
+  * Screen mirroring – Mirror your Android phone’s screen onto your PC and engage with any of the apps using your PC’s keyboard, mouse, and touch-screen.
 
 [1]: <https://zh.wikipedia.org/zh-tw/Remix_OS>
 [2]: <https://en.wikipedia.org/wiki/Remix_OS>  
