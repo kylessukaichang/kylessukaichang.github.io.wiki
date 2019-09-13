@@ -20,6 +20,8 @@
 * [Running virtual machines on your Chromebook][6]
 ### Guest
 * [Installing Windows 10 on KVM (with Fedora Core)][7]
+* [Install Android OS on Linux KVM][8]
 
 [6]: <https://www.chromium.org/chromium-os/developer-information-for-chrome-os-devices/running-virtual-machines-on-your-chromebook>
 [7]: <http://bart.vanhauwaert.org/hints/installing-win10-on-KVM.html>
+[8]: <https://www.youtube.com/watch?v=V1pJ-Zp19bw>
