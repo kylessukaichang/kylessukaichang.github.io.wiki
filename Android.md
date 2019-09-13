@@ -2,7 +2,7 @@
 ## Bootable
 * Remix OS for PC
   * Provider:[Jide](http://www.jide.com/)
-  * [Download(Non Verified)](https://sourceforge.net/projects/remix-os/)
+  * [Download(Not Verified)](https://sourceforge.net/projects/remix-os/)
     * Source looks like non-official.
   * [Platform][1]
     * All Intel CPU as of 2017
