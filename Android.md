@@ -21,6 +21,7 @@
 * [Vysor](http://www.vysor.io/)
   * [To Set Up](To-Set-Up-Vysor)
 ## Bi-direction Operation
+* Seeking......
 
 [1]: <https://zh.wikipedia.org/zh-tw/Remix_OS>
 [2]: <https://en.wikipedia.org/wiki/Remix_OS>  
