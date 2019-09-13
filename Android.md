@@ -9,7 +9,8 @@
     * Intel CPU as of 2017
     * few AMD CPU 
   * [Fork][2]
-    * Phone
+    * PhoenixOS
+    * PrimeOS
 * BlueStacks
 
 [1]: <https://zh.wikipedia.org/zh-tw/Remix_OS>
