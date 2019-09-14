@@ -36,6 +36,10 @@
 * CloudReady
   * [Does CloudReady Support The Google Play Store & Android Apps?][11]
 
+## Supporting Android Apps
+* [Chrome OS Systems Supporting Android Apps][16]
+* [The Google Play store, coming to a Chromebook near you][17]
+
 [1]: <https://www.compuram.de/blog/en/maximise-the-maximum/>
 [2]: <https://www.compuram.biz/memory/acer/desktop-workstation/chromebox/series/cxi3/?st=tab_maxmem>
 [3]: <https://www.compuram.biz/memory/acer/desktop-workstation/chromebox/series/cxi3/32gb-dual-channel-kit-2x-x9f82.htm>
@@ -51,3 +55,5 @@
 [13]: <https://www.expertreviews.co.uk/acer/1409848/acer-chromebox-cxi3-review-one-of-the-best-chromebox-computers-you-can-buy>
 [14]: <https://www.xda-developers.com/chromebooks-linux-app-support/>
 [15]: <https://chromium-review.googlesource.com/c/chromiumos/overlays/board-overlays/+/965604>
+[16]: <https://sites.google.com/a/chromium.org/dev/chromium-os/chrome-os-systems-supporting-android-apps>
+[17]: <https://blog.google/products/chromebooks/the-google-play-store-coming-to/>
