@@ -18,7 +18,7 @@
   * [Download](https://sourceforge.net/projects/android-x86/files/latest/download)
 * [BlueStacks](https://www.bluestacks.com/)
 * [NoxPlayer](https://www.bignox.com/)
-## Single Direction Operation
+## Uni-direction Operation
 * [Vysor](http://www.vysor.io/)
   * [To Set Up](To-Set-Up-Vysor)
 ## Bi-direction Operation
