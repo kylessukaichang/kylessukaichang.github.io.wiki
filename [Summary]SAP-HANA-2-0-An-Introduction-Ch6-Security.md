@@ -17,11 +17,11 @@
             * governance, risk, and compliance (GRC) 
       * Tools
         * No dedicated security tools.
-        * UI
-          * ver 1.x
-            * Security in SAP Hana Studio
-          * ver 2.0
-            * SAP HANA Cockpit: System Overview, Security  
+        * UI  
+          * ver 1.x  
+            * Security in SAP Hana Studio  
+          * ver 2.0  
+            * SAP HANA Cockpit: System Overview, Security    
              * Auditing  
               * Data Encryption
               * User & Role Management 
