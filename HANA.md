@@ -4,7 +4,7 @@
 ## Book
 * [SAP HANA 2.0 An Introduction][10]  
   * [Ch6 Security][11]  
-    * Summary[2]
+    * [Summary][2]
     * Complementary
     * Comment
 
