@@ -14,8 +14,14 @@
 ## LibreOffice
 * [Just Opening A Document in LibreOffice Can Hack Your Computer ][11]
 
+## HSM
+
+## TPM
+
 ## VPN
 * [Think You Don't Need a VPN? Use One Anyway][12]
+
+## UEFI
 
 ***
 
