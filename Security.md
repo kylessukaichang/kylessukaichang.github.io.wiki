@@ -14,6 +14,9 @@
 ## LibreOffice
 * [Just Opening A Document in LibreOffice Can Hack Your Computer ][11]
 
+## VPN
+* [Think You Don't Need a VPN? Use One Anyway][12]
+
 ***
 
 ## Technique
@@ -52,4 +55,4 @@
 [9]: <https://www.bnext.com.tw/article/53687/usa-russia-electricgrid>  
 [10]: <https://www.zdnet.com/article/microsoft-russian-state-hackers-are-using-iot-devices-to-breach-enterprise-networks/>
 [11]: <https://thehackernews.com/2019/07/libreoffice-vulnerability.html>
-
+[12]: <https://www.pcmag.com/commentary/370801/think-you-dont-need-a-vpn-use-one-anyway?utm_source=edit&utm_medium=notification>
