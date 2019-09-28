@@ -16,6 +16,17 @@
             * identify possible weakness
             * governance, risk, and compliance (GRC) 
       * Tools
+        * No dedicated security tools.
+        * UI
+          * ver 1.x
+            * Security in SAP Hana Studio
+          * ver 2.0
+            *  SAP HANA Cockpit: System Overview, Security
+        * Learn More
+          * Security Guide
+          * SAP HANA Administration Guide
+          * SAP HANA Security Checklists and Recommendations guide 
+          * Operating System Security Hardening Guide for SAP HANA for SUSE Linux Enterprise Server 
     * Key Security Topics
       * User Management
       * Data Privacy
