@@ -22,8 +22,8 @@
             * Security in SAP Hana Studio  
           * ver 2.0  
             * SAP HANA Cockpit: System Overview, Security    
-              * Data Encryption  
               * Auditing
+              * Data Encryption  
               * User & Role Management 
               * Authentication  
               * Certificate Management   
