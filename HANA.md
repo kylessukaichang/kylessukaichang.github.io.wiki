@@ -4,7 +4,7 @@
 ## Book
 * [SAP HANA 2.0 An Introduction][10]  
   * [Ch6 Security][11]  
-    * Summary
+    * Summary[2]
     * Complementary
     * Comment
 
@@ -12,5 +12,6 @@
 ## [Azure](Azure#sap)
 
 [1]: <https://developers.sap.com/topics/sap-hana-express.html>  
+[2]: <[Summary]SAP-HANA-2-0-An-Introduction-Ch6-Security>
 [10]: <https://www.sap-press.com/sap-hana-20_4884/>  
 [11]: <https://s3-eu-west-1.amazonaws.com/gxmedia.galileo-press.de/leseproben/4884/reading_sample_1838_sap_hana_2.0.pdf>
