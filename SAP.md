@@ -24,6 +24,7 @@
 [SAP Basis Tutorial][6]
 ### Book
 [SAP Press - Introduction Books][9]  
+* [SAP HANA 2.0 An Introduction][10]
 [五仟個SAP Basis的日子][7]  
 [System Administration Made Easy - SAP Lab][8]  
 ## Roadmap
@@ -39,3 +40,4 @@
 [7]: <Blog#五仟個SAP-Basis的日子>  
 [8]: <System-Administration-Made-Easy-SAP-Lab>
 [9]: <https://www.sap-press.com/search/?q=introduction>
+[10]: <https://www.sap-press.com/sap-hana-20_4884/>
