@@ -9,6 +9,12 @@
             * OS
             * network encryption
             * storage encryption
+          * configuration & operation
+            * best practice
+            * security standard
+            * anticipate threats
+            * identify possible weakness
+            * governance, risk, and compliance (GRC) 
       * Tools
     * Key Security Topics
       * User Management
