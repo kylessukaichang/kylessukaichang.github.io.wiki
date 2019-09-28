@@ -2,6 +2,8 @@
 * SAP HANA 2.0 An Introduction 
   * Ch6 Security
     * Security Architect Persona
+      * Role
+      * Tools
     * Key Security Topics
       * User Management
       * Data Privacy
