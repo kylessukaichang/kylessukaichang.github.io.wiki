@@ -8,10 +8,7 @@
 ### SAP Success Factors
 ### SAP Fieldglass
 ### SAP Concur
-### HANA
-#### Express Edition
-[Portal Website][1]
-
+### SAP HANA
 ### BusinesObjects
 [SAP® BusinessObjects™4.0][2]
 
