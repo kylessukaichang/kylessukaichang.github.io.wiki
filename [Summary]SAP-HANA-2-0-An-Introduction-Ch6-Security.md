@@ -4,6 +4,11 @@
     * Security Architect Persona
       * Role
         * the chief security builder
+          * access point
+            * hardware
+            * OS
+            * network encryption
+            * storage encryption
       * Tools
     * Key Security Topics
       * User Management
