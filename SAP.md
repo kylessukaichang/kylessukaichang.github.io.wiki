@@ -33,7 +33,6 @@
 ## Milestone
 ## Miscellaneous
 
-[1]: <https://developers.sap.com/topics/sap-hana-express.html>
 [2]: <https://www.sap.com/taiwan/products/bi-platform.html>  
 [3]: <https://developers.sap.com/taiwan/tutorial-navigator.html> 
 [4]: <https://www.sap.com/taiwan/training-certification/free-training.html>
