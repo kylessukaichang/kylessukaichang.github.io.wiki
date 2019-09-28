@@ -3,6 +3,7 @@
   * Ch6 Security
     * Security Architect Persona
       * Role
+        * the chief security builder
       * Tools
     * Key Security Topics
       * User Management
