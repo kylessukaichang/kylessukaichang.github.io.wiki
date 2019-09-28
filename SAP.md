@@ -23,6 +23,7 @@
 [Trials and Downloads][5]  
 [SAP Basis Tutorial][6]
 ### Book
+[SAP Press - Introduction][9]
 [五仟個SAP Basis的日子][7]  
 [System Administration Made Easy - SAP Lab][8]  
 ## Roadmap
@@ -37,3 +38,4 @@
 [6]: <https://www.tutorialspoint.com/sap_basis/index.htm>
 [7]: <Blog#五仟個SAP-Basis的日子>  
 [8]: <System-Administration-Made-Easy-SAP-Lab>
+[9]: <https://www.sap-press.com/search/?q=introduction>
