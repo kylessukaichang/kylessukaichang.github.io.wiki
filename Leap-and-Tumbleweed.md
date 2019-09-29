@@ -6,7 +6,8 @@
 * ZDNet
   * [Side-by-side: openSuSE Tumbleweed and Leap][2]  
 ## Leap
-* [Based on Enterprise Code, Tested Millions of Times: openSUSE Leap 15 released][3]
+* openSUSE
+  * [Based on Enterprise Code, Tested Millions of Times: openSUSE Leap 15 released][3]
 ## Tumbleweed
 
 
