@@ -9,7 +9,7 @@
             * OS
             * network encryption
             * storage encryption
-          * configuration & operation
+          * configuration & (auto-)operation
             * versus
               * administrator
               * developer
