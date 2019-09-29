@@ -38,6 +38,7 @@
 [US Cyber Command has reportedly been aggressively targeting Russia’s electrical grid][8]  
 [G20前夕敏感時刻，美駭入俄羅斯電網植惡意程式][9]   
 [Microsoft: Russian state hackers are using IoT devices to breach enterprise networks][10]
+[物聯網裝置攻擊頻傳，戴夫寇爾揭露中華電信數據機設置不當的漏洞][14]
  
  
 
@@ -66,3 +67,4 @@
 [11]: <https://thehackernews.com/2019/07/libreoffice-vulnerability.html>
 [12]: <https://www.pcmag.com/commentary/370801/think-you-dont-need-a-vpn-use-one-anyway?utm_source=edit&utm_medium=notification> 
 [13]: <https://ithome.com.tw/security>
+[14]: <https://ithome.com.tw/news/133322>
