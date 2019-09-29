@@ -41,7 +41,7 @@
           * [SAP HANA Database Checklists and Recommendations][6]
           * [SAP HANA XS, Advanced Model][7]
 
-[1]: <>
+[1]: <https://help.sap.com/saphelp_nwpi71/helpdata/en/8c/2ec59131d7f84ea514a67d628925a9/frameset.htm>
 [2]: <https://help.sap.com/viewer/6a504812672d48ba865f4f4b268a881e/Cloud/en-US/87aae22104e64c97b38feff4f7ce7e7f.html?q=SAP%20HANA%20administration%20guide>
 [3]: <https://help.sap.com/viewer/742945a940f240f4a2a0e39f93d3e2d4/2.0.04/en-US/54ef197af0e442fe80c8ef387dd83939.html>
 [4]: <https://www.suse.com/media/guide/Operatin_system_security_hardening_guide_for_sap_hana_for_suse_linux_enterprise_server_15.pdf>
