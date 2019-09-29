@@ -20,6 +20,7 @@
       * For Novice   
     * [openSUSE][C]  
       * For Novice
+      * [Leap and Tumbleweed][F]
     * Fedora
       * Desktop Edition
   * Cisco
@@ -44,6 +45,7 @@
 [C]: <https://www.opensuse.org/>  
 [D]: <https://developers.sap.com/tutorials/hxe-ua-getting-started-binary.html>
 [E]: <https://developers.sap.com/tutorials/hxe-ua-installing-vm-image.html>
+[F]: <Leap-and-Tumbleweed>
   
 ### Enterprise Linux's Big Three 
 * Informa PLC
