@@ -18,7 +18,7 @@
     * CentOS
       * Open Source Community  
       * For Novice   
-    * [Open SUSE][C]  
+    * [openSUSE][C]  
       * For Novice
     * Fedora
       * Desktop Edition
