@@ -2,6 +2,8 @@
   * Azure Security Lab
   * Identiy
   * Cloud Shell
+  * Network
+  * Storage
 * OS
   * Winodws
   * Linux [[1]](Big-Map#Enterprise-Linuxs-Big-Three )
