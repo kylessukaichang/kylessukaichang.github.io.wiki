@@ -10,6 +10,9 @@
             * network encryption
             * storage encryption
           * configuration & operation
+            * versus
+              * administrator
+              * developer
             * best practice
             * security standard
             * anticipate threats
