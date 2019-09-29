@@ -39,7 +39,14 @@
           * [SAP HANA Security Checklists and Recommendations guide][3] 
           * [Operating System Security Hardening Guide for SAP HANA for SUSE Linux Enterprise Server][4] 
           * [SAP HANA Database Checklists and Recommendations][6]
-          * [SAP HANA XS, Advanced Model][7]
+          * [SAP HANA XS, Advanced Model][7]  
+    * Key Security Topics
+      * User Management
+      * Data Privacy
+      * Data Protection
+      * Auditing
+    * SAP HANA extended application services (SAP HANA XS) 
+      * to manage security services
 
 [1]: <https://help.sap.com/saphelp_nwpi71/helpdata/en/8c/2ec59131d7f84ea514a67d628925a9/frameset.htm>
 [2]: <https://help.sap.com/viewer/6a504812672d48ba865f4f4b268a881e/Cloud/en-US/87aae22104e64c97b38feff4f7ce7e7f.html?q=SAP%20HANA%20administration%20guide>
@@ -49,11 +56,6 @@
 [6]: <https://help.sap.com/viewer/742945a940f240f4a2a0e39f93d3e2d4/2.0.04/en-US/bc54d87673bc484faadb8330f43edc40.html?q=SAP%20HANA%20Security%20Checklists%20and%20Recommendations%20guide>
 [7]: <https://help.sap.com/viewer/742945a940f240f4a2a0e39f93d3e2d4/2.0.04/en-US/8909ab50a65a479f87fc94e0d9926c4f.html>
 
-    * Key Security Topics
-      * User Management
-      * Data Privacy
-      * Data Protection
-      * Auditing
-    * SAP HANA extended application services (SAP HANA XS) 
-      * to manage security services
+
+
 
