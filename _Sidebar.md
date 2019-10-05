@@ -7,6 +7,7 @@
   * [Cloud Service](Cloud-Service)
     * [Azure](Azure)
   * Hardware
+    * [NUC](NUC)
   * OS
     * [Windows](Windows)  
     * [Linux](Linux)
