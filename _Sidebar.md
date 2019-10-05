@@ -6,6 +6,7 @@
 * Technique
   * [Cloud Service](Cloud-Service)
     * [Azure](Azure)
+  * Hardware
   * OS
     * [Windows](Windows)  
     * [Linux](Linux)
