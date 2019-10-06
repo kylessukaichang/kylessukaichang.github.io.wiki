@@ -10,6 +10,7 @@
         * [Get the ABAP Development Tools (ADT)][5] 
 ## SAP AS ABAP
 [SAP NetWeaver AS for ABAP 7.52 – Available now!][6]
+[AS ABAP 752 SP01, developer edition, to download][8]
 
 ## Development Tool
 [ABAP Development Tool][7]    
@@ -21,3 +22,4 @@
 [5]: <https://tools.hana.ondemand.com/#abap> 
 [6]: <SAP-NetWeaver-AS-for-ABAP-7-52-Available-now>
 [7]: <https://tools.hana.ondemand.com/#abap>
+[8]: <https://blogs.sap.com/2018/09/13/as-abap-752-sp01-developer-edition-to-download/>
