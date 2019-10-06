@@ -9,6 +9,14 @@
       * ABAP trial
         * [Get the ABAP Development Tools (ADT)][5] 
 ## SAP AS ABAP
+* SAP NetWeaver AS for ABAP 7.52
+  * major use cases
+    * the foundation for SAP S/4HANA on-premise edition 1709 
+    * as a standalone platform for custom development of modern ABAP-based business applications
+  * the foundation
+    * for standalone ABAP add-ons
+      * only supported on top the SAP HANA database
+    * of the SAP Fiori Front-end Server (FES) as a prominent example
 
     
 [1]: <https://cloudplatform.sap.com/capabilities/product-info.SAP-Cloud-Platform-ABAP-environment.4d0a6f95-42aa-4157-9932-d6014a68d825.html> 
