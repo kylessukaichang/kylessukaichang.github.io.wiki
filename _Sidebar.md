@@ -8,6 +8,7 @@
     * [Azure](Azure)
   * Hardware
     * [NUC](NUC)
+    * [AMD](AMD)
   * OS
     * [Windows](Windows)  
     * [Linux](Linux)
