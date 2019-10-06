@@ -9,6 +9,8 @@
 ### SAP Fieldglass
 ### SAP Concur
 ### SAP HANA
+### ABAP
+[Advanced Business Application Programming][10]
 ### BusinesObjects
 [SAP® BusinessObjects™4.0][2]
 
@@ -34,4 +36,5 @@
 [6]: <https://www.tutorialspoint.com/sap_basis/index.htm>
 [7]: <Blog#五仟個SAP-Basis的日子>  
 [8]: <System-Administration-Made-Easy-SAP-Lab>
-[9]: <https://www.sap-press.com/search/?q=introduction>
+[9]: <https://www.sap-press.com/search/?q=introduction>  
+[10]: <ABAP>
