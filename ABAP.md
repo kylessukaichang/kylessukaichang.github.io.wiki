@@ -9,11 +9,11 @@
       * ABAP trial
         * [Get the ABAP Development Tools (ADT)][5] 
 ## SAP AS ABAP
-[SAP NetWeaver AS for ABAP 7.52 – Available now!][6]  
-[AS ABAP 752 SP01, developer edition, to download][8]  
-[AS ABAP 752 SP04, developer edition, to download – DELAY][9]  
-[AS ABAP 7.52 SP01, developer edition: Concise installation guide][10]  
-[Getting Started with ABAP Development][11]  
+* [SAP NetWeaver AS for ABAP 7.52 – Available now!][6]  
+  * [AS ABAP 752 SP01, developer edition, to download][8]  
+  * [AS ABAP 752 SP04, developer edition, to download – DELAY][9]  
+* [AS ABAP 7.52 SP01, developer edition: Concise installation guide][10]  
+* [Getting Started with ABAP Development][11]  
 
 
 ## Development Tool
