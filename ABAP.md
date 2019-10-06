@@ -9,7 +9,7 @@
       * ABAP trial
         * [Get the ABAP Development Tools (ADT)][5] 
 ## SAP AS ABAP
-[SAP NetWeaver AS for ABAP 7.52 – Available now!][SAP-NetWeaver-AS-for-ABAP-7-52-Available-now]
+[SAP NetWeaver AS for ABAP 7.52 – Available now!][6]
 * SAP NetWeaver AS for ABAP 7.52
   * major use cases
     * the foundation for SAP S/4HANA on-premise edition 1709 
@@ -49,4 +49,5 @@
 [2]: <https://cockpit.hanatrial.ondemand.com>
 [3]: <https://developers.sap.com/tutorials/hcp-create-trial-account.html>
 [4]: <https://developers.sap.com/tutorials/cp-cf-create-account.html>
-[5]: <https://tools.hana.ondemand.com/#abap>
+[5]: <https://tools.hana.ondemand.com/#abap> 
+[6]: <SAP-NetWeaver-AS-for-ABAP-7-52-Available-now>
