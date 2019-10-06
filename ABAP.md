@@ -39,9 +39,9 @@
           * data model changes
           * removal of obsolete functionality
           * removal of redundant components 
- * extensibility
-   * in-app extensibility 
-   * the side-by-side extensibility using SAP Cloud Platform
+   * extensibility
+     * in-app extensibility 
+     * the side-by-side extensibility using SAP Cloud Platform
 
     
 [1]: <https://cloudplatform.sap.com/capabilities/product-info.SAP-Cloud-Platform-ABAP-environment.4d0a6f95-42aa-4157-9932-d6014a68d825.html> 
