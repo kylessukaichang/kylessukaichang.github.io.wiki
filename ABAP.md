@@ -15,10 +15,6 @@
 [ABAP Development Tool][7]    
 
 [1]: <https://cloudplatform.sap.com/capabilities/product-info.SAP-Cloud-Platform-ABAP-environment.4d0a6f95-42aa-4157-9932-d6014a68d825.html> 
-[2]: <https://cockpit.hanatrial.ondemand.com>
-[3]: <https://developers.sap.com/tutorials/hcp-create-trial-account.html>
-[4]: <https://developers.sap.com/tutorials/cp-cf-create-account.html>
-[5]: <https://tools.hana.ondemand.com/#abap> 
 [6]: <SAP-NetWeaver-AS-for-ABAP-7-52-Available-now>
 [7]: <https://tools.hana.ondemand.com/#abap>
 [8]: <https://blogs.sap.com/2018/09/13/as-abap-752-sp01-developer-edition-to-download/>
