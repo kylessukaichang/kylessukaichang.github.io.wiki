@@ -1,6 +1,9 @@
 # NUC
 ## Roadmap
 [2019/2020 Intel NUC Roadmap Leaked][1]
+### 64GB DRAM  
+### IRIS  
+### TPM  
 
 ## NUC & Hana Express Edition
 [Intel® NUC as an SAP HANA* Development Platform][2]  
