@@ -16,7 +16,17 @@
   * the foundation
     * for standalone ABAP add-ons
       * only supported on top the SAP HANA database
-    * of the SAP Fiori Front-end Server (FES) as a prominent example
+    * of the SAP Fiori Front-end Server (FES) as a prominent example 
+* Modern ABAP development
+  * Eclipse
+    * ABAP language improvements
+    * further SAP HANA optimizations
+    * Core Data Services (CDS)
+    * responsive SAP Fiori UI
+  * technologies 
+    * Business Object Processing Framework (BOPF)
+    * SAP Gateway 
+    * SAPUI5.
 
     
 [1]: <https://cloudplatform.sap.com/capabilities/product-info.SAP-Cloud-Platform-ABAP-environment.4d0a6f95-42aa-4157-9932-d6014a68d825.html> 
