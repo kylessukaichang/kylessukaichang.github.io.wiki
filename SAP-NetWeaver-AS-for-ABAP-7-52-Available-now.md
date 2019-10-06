@@ -1,5 +1,5 @@
-[Article][1]
-[Summary][2]
+[Article][1]  
+[Summary][2]  
 * SAP NetWeaver AS for ABAP 7.52
   * major use cases
     * the foundation for SAP S/4HANA on-premise edition 1709 
