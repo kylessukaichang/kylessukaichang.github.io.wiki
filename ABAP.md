@@ -9,6 +9,7 @@
       * ABAP trial
         * [Get the ABAP Development Tools (ADT)][5] 
 ## SAP AS ABAP
+[SAP NetWeaver AS for ABAP 7.52 – Available now!][SAP-NetWeaver-AS-for-ABAP-7-52-Available-now]
 * SAP NetWeaver AS for ABAP 7.52
   * major use cases
     * the foundation for SAP S/4HANA on-premise edition 1709 
