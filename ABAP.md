@@ -31,7 +31,14 @@
     * real-time event-driven programming using ABAP Channels
     * ABAP Daemons
     * Industrial IoT scenarios 
-      * shop-floor applications.
+      * shop-floor applications
+  * effective code analysis tools 
+    * to minimize the effort for our customers 
+      * to adapt custom code during system conversion 
+        * to SAP S/4HANA from the classic SAP Business Suite.
+          * data model changes
+          * removal of obsolete functionality
+          * removal of redundant components
 
     
 [1]: <https://cloudplatform.sap.com/capabilities/product-info.SAP-Cloud-Platform-ABAP-environment.4d0a6f95-42aa-4157-9932-d6014a68d825.html> 
