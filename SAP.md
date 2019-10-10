@@ -13,8 +13,9 @@
 ### SAP NetWeaver System
 * Clients
   * SAP GUI
-  * SAP NetWeaver Business Client
+  * SAP NetWeaver Business Client, NWBC
   * SAP Fiori app
+    * HTML 5
 ### ABAP
 [Advanced Business Application Programming][10]
 ### BusinesObjects
