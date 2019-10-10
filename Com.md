@@ -6,9 +6,11 @@
 * [iThome](iThome)  
 * [jacksoft](jacksoft)  
 * [Microsoft](Microsoft)
+  * Microsoft Press
 * PacktPub
 * Safari Books Online  
 * [SAP](SAP)
+  * SAP Press
 * [The New York Times](The-New-York-Times)  
 * [The Safe Mac](The-Safe-Mac)
 * [The Verge](The-Verge)
