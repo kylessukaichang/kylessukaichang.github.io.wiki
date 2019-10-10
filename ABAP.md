@@ -14,6 +14,9 @@
 ## Development Tool
 [ABAP Development Tool][7]    
 
+## SAP Press
+[ABAP][13]
+
 [1]: <https://cloudplatform.sap.com/capabilities/product-info.SAP-Cloud-Platform-ABAP-environment.4d0a6f95-42aa-4157-9932-d6014a68d825.html> 
 [6]: <SAP-NetWeaver-AS-for-ABAP-7-52---Available-now>
 [7]: <https://tools.hana.ondemand.com/#abap>
@@ -22,3 +25,4 @@
 [10]: <https://blogs.sap.com/2018/09/13/as-abap-7.52-sp01-developer-edition-concise-installation-guide/>
 [11]: <https://blogs.sap.com/2014/11/18/getting-started-with-abap-development/>
 [12]: <It-s-Trial-Time-for-ABAP-in-SAP-Cloud-Platform>
+[13]: <SAP-Press#abap>
