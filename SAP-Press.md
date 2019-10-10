@@ -4,6 +4,7 @@
 ## HANA
 * [SAP HANA 2.0 An Introduction][3]
 * [SQLScript for SAP HANA][4]  
+* [Getting Started with SAP HANA Cloud Platform][9]
 ## ABAP
 * [Getting Started with ABAP][5]
 * [ABAP An Introduction][2]
@@ -21,3 +22,4 @@
 [6]: <https://www.sap-press.com/abap-development-for-sap-hana_3973/>
 [7]: <https://www.sap-press.com/sap-hana-xsa_4500/>
 [8]: <https://www.sap-press.com/javascript-for-abap-developers_3933/>
+[9]: <https://www.sap-press.com/getting-started-with-sap-hana-cloud-platform_3638/>
