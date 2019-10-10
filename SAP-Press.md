@@ -1,4 +1,5 @@
-# SAP Press
+# SAP Press  
+a joint initiative of SAP and Rheinwerk Publishing.
 ## Overview 
 * [Using SAP][11]
 * [SAP: An Introduction][1]
