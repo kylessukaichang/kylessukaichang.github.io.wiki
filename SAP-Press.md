@@ -2,6 +2,7 @@
 ## Introductions
 * [SAP: An Introduction][1]
 ## Programming
+* [Getting Started with ABAP][5]
 * [ABAP An Introduction][2]
 ## HANA
 * [SAP HANA 2.0 An Introduction][3]
@@ -11,3 +12,4 @@
 [2]: <https://www.sap-press.com/abap_4955/>
 [3]: <https://www.sap-press.com/sap-hana-20_4884/>
 [4]: <https://www.sap-press.com/sqlscript-for-sap-hana_4862/>
+[5]: <https://www.sap-press.com/getting-started-with-abap_3869/>
