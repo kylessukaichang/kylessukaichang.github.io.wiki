@@ -13,7 +13,9 @@
 * [ABAP Development for SAP HANA][6]  
 ## JavaScript
 * [JavaScript for ABAP Developers][8]
-* [SAP HANA XSA Native Development for SAP HANA][7]
+* [SAP HANA XSA Native Development for SAP HANA][7]  
+## Project
+* [The SAP Project][12]
  
 
 [1]: <https://www.sap-press.com/sap-an-introduction_4563/>
@@ -27,3 +29,4 @@
 [9]: <https://www.sap-press.com/getting-started-with-sap-hana-cloud-platform_3638/>
 [10]: <https://www.sap-press.com/complete-abap_3921/>  
 [11]: <https://www.sap-press.com/using-sap_4155/>
+[12]: <https://www.sap-press.com/the-sap-project_3501/>
