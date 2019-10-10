@@ -60,7 +60,7 @@
   * Disciplinary
     * [Computer Architecture](Computer-Architecture)
     * Operational Research
-    * [Professionalism](Professionalism])
+    * [Professionalism](Professionalism)
     * [Statistics](Statistics)  
     * [System Dynamics](System-Dynamics)
     * [Software Engineering](Software-Engineering)
