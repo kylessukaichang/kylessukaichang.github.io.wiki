@@ -7,7 +7,8 @@
 * [Getting Started with SAP HANA Cloud Platform][9]
 ## ABAP
 * [Getting Started with ABAP][5]
-* [ABAP An Introduction][2]
+* [ABAP An Introduction][2]  
+* [Complete ABAP][10]
 * [ABAP Development for SAP HANA][6]  
 ## JavaScript
 * [JavaScript for ABAP Developers][8]
@@ -23,3 +24,4 @@
 [7]: <https://www.sap-press.com/sap-hana-xsa_4500/>
 [8]: <https://www.sap-press.com/javascript-for-abap-developers_3933/>
 [9]: <https://www.sap-press.com/getting-started-with-sap-hana-cloud-platform_3638/>
+[10]: <https://www.sap-press.com/complete-abap_3921/>
