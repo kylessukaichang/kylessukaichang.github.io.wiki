@@ -3,8 +3,8 @@
 [Portal Website][1]  
 
 ## Open SQL
-[Open SQL vs Native SQL][14]
-[A complete guide to OpenSQL statements – Step-by-step tutorial with screenshots][15]
+[Open SQL vs Native SQL][14]  
+[A complete guide to OpenSQL statements – Step-by-step tutorial with screenshots][15]  
 
 ## [SAP](SAP#hana)
 ## [Azure](Azure#sap)
