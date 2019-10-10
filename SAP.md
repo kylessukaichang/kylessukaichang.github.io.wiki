@@ -18,6 +18,9 @@
     * HTML5
 ### ABAP
 [Advanced Business Application Programming][10]
+* Clients
+  * SAP GUI
+  * Eclipse
 ### BusinesObjects
 [SAP® BusinessObjects™4.0][2]
 
