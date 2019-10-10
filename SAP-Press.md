@@ -1,5 +1,5 @@
 # SAP Press
-## Introductions
+## Overview
 * [SAP: An Introduction][1]
 ## HANA
 * [SAP HANA 2.0 An Introduction][3]
