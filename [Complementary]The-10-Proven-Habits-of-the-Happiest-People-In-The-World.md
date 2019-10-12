@@ -2,6 +2,10 @@
    * Self-Aware
      * [Ellen J. Langer][3]
        * [Mindfulness 25th Anniversary Edition][1]  
+     * HBR
+       * 5 Ways to Become More Self-Aware
+       * Research: We’re Not Very Self-Aware, Especially at Work
+       * A 3-Step Process to Break a Cycle of Frustration, Stress, and Fighting at Work
 2. They have a growth mindset
    * [][2]
 3. They surround themselves with other happy people  
