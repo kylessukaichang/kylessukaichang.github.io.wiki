@@ -35,9 +35,9 @@
 9. They embrace discomfort  
    * Kindle
      * [High Performance Habits: How Extraordinary People Become That Way][11]
-10. They are always learning  
-   * Kindle
-     * [The Fifth Discipline: The Art & Practice of The Learning Organization][12]
+10. They are always learning   
+    * Kindle
+      * [The Fifth Discipline: The Art & Practice of The Learning Organization][12]
 
 [1]: <Mindfulness-25th-Anniversary-Edition>  
 [2]: <https://www.amazon.com/Mindset-Psychology-Carol-S-Dweck-ebook/dp/B000FCKPHG/ref=sr_1_1?keywords=Mindset&qid=1570889202&s=digital-text&sr=1-1>  
