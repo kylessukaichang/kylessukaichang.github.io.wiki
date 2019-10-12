@@ -12,6 +12,6 @@
 9. They embrace discomfort  
 10. They are always learning  
 
-[1]: <http://www.ellenlanger.com/books/3/mindfulness>  
+[1]: <Mindfulness-25th-Anniversary-Edition>  
 [2]: <>  
 [3]: <http://langermindfulnessinstitute.com/ellen-langer/>
