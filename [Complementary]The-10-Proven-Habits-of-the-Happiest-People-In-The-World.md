@@ -10,6 +10,8 @@
    * Kindle
      * [Mindset][2]
 3. They surround themselves with other happy people  
+   * Kindle 
+     * [Emotional Blackmail: When the People in Your Life Use Fear, Obligation, and Guilt to Manipulate You][4]
 4. They have a dream  
 5. They can wait  
 6. They schedule “me” time into their day  
@@ -21,3 +23,4 @@
 [1]: <Mindfulness-25th-Anniversary-Edition>  
 [2]: <https://www.amazon.com/Mindset-Psychology-Carol-S-Dweck-ebook/dp/B000FCKPHG/ref=sr_1_1?keywords=Mindset&qid=1570889202&s=digital-text&sr=1-1>  
 [3]: <Ellen-J--Langer>
+[4]: <https://www.amazon.com/Emotional-Blackmail-People-Obligation-Manipulate-ebook/dp/B07DHLCKY1/ref=tmm_kin_swatch_0?_encoding=UTF8&qid=&sr=>
