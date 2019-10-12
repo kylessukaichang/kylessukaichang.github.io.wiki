@@ -26,7 +26,9 @@
        * 90-Minute Success Guide Book
          * [How to Say No: Regain Control of Your Life by Setting Boundaries and Saying “No” Without Feeling Guilty][8]
 7. They spend money on experiences- not material things  
-8. They give more than they take  
+8. They give more than they take 
+   * Kindle 
+     * [Give and Take: Why Helping Others Drives Our Success][9] 
 9. They embrace discomfort  
 10. They are always learning  
 
@@ -38,3 +40,4 @@
 [6]: <https://www.amazon.com/Focus-Hidden-Excellence-Daniel-Goleman-ebook/dp/B00BATG220/ref=sr_1_1?keywords=focus&qid=1570890233&s=digital-text&sr=1-1>
 [7]: <https://www.amazon.com/Measure-What-Matters-Google-Foundation-ebook/dp/B078FZ9SYB/ref=sr_1_1?keywords=OKR&qid=1570890738&s=digital-text&sr=1-1>
 [8]: <https://www.amazon.com/How-Say-No-Boundaries-90-Minute-ebook/dp/B07WJ21ZJL>
+[9]: <https://www.amazon.com/Give-Take-Helping-Others-Success-ebook/dp/B00AFPTSI0/ref=sr_1_1?keywords=give+and+take&qid=1570891709&s=digital-text&sr=1-1>
