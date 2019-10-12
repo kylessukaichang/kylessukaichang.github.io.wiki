@@ -16,4 +16,5 @@
 
 source:  
 [Mindfulness 25th Anniversary Edition][1]  
+
 [1]: <http://www.ellenlanger.com/books/3/mindfulness>
