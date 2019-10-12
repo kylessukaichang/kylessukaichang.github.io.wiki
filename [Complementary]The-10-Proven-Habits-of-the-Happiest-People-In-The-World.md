@@ -7,7 +7,8 @@
        * Research: We’re Not Very Self-Aware, Especially at Work
        * A 3-Step Process to Break a Cycle of Frustration, Stress, and Fighting at Work
 2. They have a growth mindset
-   * [][2]
+   * Kindle
+     * [Mindset][2]
 3. They surround themselves with other happy people  
 4. They have a dream  
 5. They can wait  
@@ -18,5 +19,5 @@
 10. They are always learning  
 
 [1]: <Mindfulness-25th-Anniversary-Edition>  
-[2]: <>  
+[2]: <https://www.amazon.com/Mindset-Psychology-Carol-S-Dweck-ebook/dp/B000FCKPHG/ref=sr_1_1?keywords=Mindset&qid=1570889202&s=digital-text&sr=1-1>  
 [3]: <Ellen-J--Langer>
