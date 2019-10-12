@@ -26,6 +26,9 @@
        * 90-Minute Success Guide Book
          * [How to Say No: Regain Control of Your Life by Setting Boundaries and Saying “No” Without Feeling Guilty][8]
 7. They spend money on experiences- not material things  
+   * Kindle
+     * Daniel Goleman
+       * [Social Intelligence: The New Science of Human Relationships][10]
 8. They give more than they take 
    * Kindle 
      * [Give and Take: Why Helping Others Drives Our Success][9] 
@@ -40,4 +43,5 @@
 [6]: <https://www.amazon.com/Focus-Hidden-Excellence-Daniel-Goleman-ebook/dp/B00BATG220/ref=sr_1_1?keywords=focus&qid=1570890233&s=digital-text&sr=1-1>
 [7]: <https://www.amazon.com/Measure-What-Matters-Google-Foundation-ebook/dp/B078FZ9SYB/ref=sr_1_1?keywords=OKR&qid=1570890738&s=digital-text&sr=1-1>
 [8]: <https://www.amazon.com/How-Say-No-Boundaries-90-Minute-ebook/dp/B07WJ21ZJL>
-[9]: <https://www.amazon.com/Give-Take-Helping-Others-Success-ebook/dp/B00AFPTSI0/ref=sr_1_1?keywords=give+and+take&qid=1570891709&s=digital-text&sr=1-1>
+[9]: <https://www.amazon.com/Give-Take-Helping-Others-Success-ebook/dp/B00AFPTSI0/ref=sr_1_1?keywords=give+and+take&qid=1570891709&s=digital-text&sr=1-1> 
+[10]: <https://www.amazon.com/Social-Intelligence-Science-Human-Relationships-ebook/dp/B000JMKTMS/ref=sr_1_1?keywords=social+intelligence&qid=1570892413&s=digital-text&sr=1-1>
