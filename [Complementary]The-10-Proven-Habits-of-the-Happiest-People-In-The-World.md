@@ -1,5 +1,5 @@
 1. They enjoy the moment  
-   * Self-awareness
+   * Self-Aware
      * [Ellen J. Langer][3]
        * [Mindfulness 25th Anniversary Edition][1]  
 2. They have a growth mindset
