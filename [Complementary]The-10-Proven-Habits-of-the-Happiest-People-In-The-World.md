@@ -21,6 +21,10 @@
    * Kindle 
      * [Focus][6]
 6. They schedule “me” time into their day  
+   * Kindle
+     * Steven Hopkins
+       * 90-Minute Success Guide Book
+         * [How to Say No: Regain Control of Your Life by Setting Boundaries and Saying “No” Without Feeling Guilty][8]
 7. They spend money on experiences- not material things  
 8. They give more than they take  
 9. They embrace discomfort  
@@ -33,3 +37,4 @@
 [5]: <https://www.amazon.com/High-Output-Management-Andrew-Grove-ebook/dp/B015VACHOK/ref=sr_1_6?keywords=OKR&qid=1570890738&s=digital-text&sr=1-6>
 [6]: <https://www.amazon.com/Focus-Hidden-Excellence-Daniel-Goleman-ebook/dp/B00BATG220/ref=sr_1_1?keywords=focus&qid=1570890233&s=digital-text&sr=1-1>
 [7]: <https://www.amazon.com/Measure-What-Matters-Google-Foundation-ebook/dp/B078FZ9SYB/ref=sr_1_1?keywords=OKR&qid=1570890738&s=digital-text&sr=1-1>
+[8]: <https://www.amazon.com/How-Say-No-Boundaries-90-Minute-ebook/dp/B07WJ21ZJL>
