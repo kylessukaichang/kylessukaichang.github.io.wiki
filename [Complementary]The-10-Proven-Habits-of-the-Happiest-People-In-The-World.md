@@ -33,6 +33,8 @@
    * Kindle 
      * [Give and Take: Why Helping Others Drives Our Success][9] 
 9. They embrace discomfort  
+   * Kindle
+     * [High Performance Habits: How Extraordinary People Become That Way][11]
 10. They are always learning  
 
 [1]: <Mindfulness-25th-Anniversary-Edition>  
@@ -44,4 +46,5 @@
 [7]: <https://www.amazon.com/Measure-What-Matters-Google-Foundation-ebook/dp/B078FZ9SYB/ref=sr_1_1?keywords=OKR&qid=1570890738&s=digital-text&sr=1-1>
 [8]: <https://www.amazon.com/How-Say-No-Boundaries-90-Minute-ebook/dp/B07WJ21ZJL>
 [9]: <https://www.amazon.com/Give-Take-Helping-Others-Success-ebook/dp/B00AFPTSI0/ref=sr_1_1?keywords=give+and+take&qid=1570891709&s=digital-text&sr=1-1> 
-[10]: <https://www.amazon.com/Social-Intelligence-Science-Human-Relationships-ebook/dp/B000JMKTMS/ref=sr_1_1?keywords=social+intelligence&qid=1570892413&s=digital-text&sr=1-1>
+[10]: <https://www.amazon.com/Social-Intelligence-Science-Human-Relationships-ebook/dp/B000JMKTMS/ref=sr_1_1?keywords=social+intelligence&qid=1570892413&s=digital-text&sr=1-1>  
+[11]: <https://www.amazon.com/High-Performance-Habits-Brendon-Burchard-ebook/dp/B072N6MQ5V/ref=sr_1_1?crid=4OVCMRCMW49W&keywords=high+performance+habits&qid=1570893407&s=digital-text&smid=A2I7XF9DBAIE0U&sprefix=high+perfor%2Cdigital-text%2C637&sr=1-1>
