@@ -14,5 +14,6 @@
       * to help patients and addicts 
         * move from unhealthy to healthy contexts.
 
-source: [Mindfulness 25th Anniversary Edition][1]  
+source:  
+[Mindfulness 25th Anniversary Edition][1]  
 [1]: <http://www.ellenlanger.com/books/3/mindfulness>
