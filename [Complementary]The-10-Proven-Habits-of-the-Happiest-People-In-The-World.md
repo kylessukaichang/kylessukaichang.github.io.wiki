@@ -14,4 +14,4 @@
 
 [1]: <Mindfulness-25th-Anniversary-Edition>  
 [2]: <>  
-[3]: <http://langermindfulnessinstitute.com/ellen-langer/>
+[3]: <Ellen-J--Langer>
