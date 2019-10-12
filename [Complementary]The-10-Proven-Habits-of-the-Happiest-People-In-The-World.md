@@ -14,4 +14,4 @@
 
 [1]: <http://www.ellenlanger.com/books/3/mindfulness>  
 [2]: <>  
-[3]: <Ellen-J--Langer>
+[3]: <http://langermindfulnessinstitute.com/ellen-langer/>
