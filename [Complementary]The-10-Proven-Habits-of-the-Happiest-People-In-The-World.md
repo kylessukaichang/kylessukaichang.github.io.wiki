@@ -13,7 +13,13 @@
    * Kindle 
      * [Emotional Blackmail: When the People in Your Life Use Fear, Obligation, and Guilt to Manipulate You][4]
 4. They have a dream  
+   * Kindle
+     * OKRs
+       * [High Output Management][5]
+       * [Measure What Matters: How Google, Bono, and the Gates Foundation Rock the World with OKRs][7]
 5. They can wait  
+   * Kindle 
+     * [Focus][6]
 6. They schedule “me” time into their day  
 7. They spend money on experiences- not material things  
 8. They give more than they take  
@@ -24,3 +30,6 @@
 [2]: <https://www.amazon.com/Mindset-Psychology-Carol-S-Dweck-ebook/dp/B000FCKPHG/ref=sr_1_1?keywords=Mindset&qid=1570889202&s=digital-text&sr=1-1>  
 [3]: <Ellen-J--Langer>
 [4]: <https://www.amazon.com/Emotional-Blackmail-People-Obligation-Manipulate-ebook/dp/B07DHLCKY1/ref=tmm_kin_swatch_0?_encoding=UTF8&qid=&sr=>
+[5]: <https://www.amazon.com/High-Output-Management-Andrew-Grove-ebook/dp/B015VACHOK/ref=sr_1_6?keywords=OKR&qid=1570890738&s=digital-text&sr=1-6>
+[6]: <https://www.amazon.com/Focus-Hidden-Excellence-Daniel-Goleman-ebook/dp/B00BATG220/ref=sr_1_1?keywords=focus&qid=1570890233&s=digital-text&sr=1-1>
+[7]: <https://www.amazon.com/Measure-What-Matters-Google-Foundation-ebook/dp/B078FZ9SYB/ref=sr_1_1?keywords=OKR&qid=1570890738&s=digital-text&sr=1-1>
