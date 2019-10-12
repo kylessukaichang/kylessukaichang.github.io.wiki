@@ -1,6 +1,7 @@
 1. They enjoy the moment  
-   * [Ellen J. Langer][3]
-     * [Mindfulness 25th Anniversary Edition][1]  
+   * Self-awareness
+     * [Ellen J. Langer][3]
+       * [Mindfulness 25th Anniversary Edition][1]  
 2. They have a growth mindset
    * [][2]
 3. They surround themselves with other happy people  
