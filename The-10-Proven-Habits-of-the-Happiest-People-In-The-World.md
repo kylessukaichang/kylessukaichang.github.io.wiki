@@ -1,6 +1,6 @@
 [Article][1]  
 [Summary][2]  
-Complementary[3]  
+[Complementary][3]  
 Comment  
 
 [1]: <https://www.lifehack.org/411983/the-10-proven-habits-of-the-happiest-people-in-the-world>
