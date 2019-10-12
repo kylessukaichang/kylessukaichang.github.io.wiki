@@ -1,5 +1,6 @@
 1. They enjoy the moment  
-   * [Mindfulness 25th Anniversary Edition][1]  
+   * [Ellen J. Langer][3]
+     * [Mindfulness 25th Anniversary Edition][1]  
 2. They have a growth mindset
    * [][2]
 3. They surround themselves with other happy people  
@@ -12,4 +13,5 @@
 10. They are always learning  
 
 [1]: <http://www.ellenlanger.com/books/3/mindfulness>  
-[2]: <>
+[2]: <>  
+[3]: <Ellen-J--Langer>
