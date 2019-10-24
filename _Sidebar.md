@@ -58,7 +58,8 @@
   * [Integration](Integration)
 * Methodology
   * Disciplinary
-    * [Computer Architecture](Computer-Architecture)
+    * [Computer Architecture](Computer-Architecture) 
+    * [Human Resource](Human-Resource)
     * Operational Research
     * [Professionalism](Professionalism)
     * [Positive Psychology](Positive-Psychology)
