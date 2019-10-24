@@ -1,4 +1,8 @@
 # Android
+## Android-x86
+ * [Download](https://sourceforge.net/projects/android-x86/files/latest/download)  
+ * [Installation](https://www.android-x86.org/installhowto.html)
+   * [UNetbootin](https://unetbootin.github.io/)
 ## Bootable
 * Remix OS for PC
   * Provider:[Jide](http://www.jide.com/)
@@ -14,8 +18,6 @@
     * PhoenixOS
     * PrimeOS
 ## Virtual Machine
-* Android-x86
-  * [Download](https://sourceforge.net/projects/android-x86/files/latest/download)
 * [BlueStacks](https://www.bluestacks.com/)
 * [NoxPlayer](https://www.bignox.com/)
 ## Uni-direction Operation
