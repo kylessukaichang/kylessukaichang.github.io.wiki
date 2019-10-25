@@ -5,7 +5,10 @@
      * HBR
        * 5 Ways to Become More Self-Aware
        * Research: We’re Not Very Self-Aware, Especially at Work
-       * A 3-Step Process to Break a Cycle of Frustration, Stress, and Fighting at Work
+       * A 3-Step Process to Break a Cycle of Frustration, Stress, and Fighting at Work 
+     * [Petra Bock][15]
+       * [MINDFUCK: Warum wir uns selbst sabotieren und was wir dagegen tun können][13]
+         * [讓你不自覺做錯，事後卻又受傷懊悔的「暗黑心智」：操控情緒與行為的童年意念，讓你無意間傷害了自己與他人，你該如何脫身、做出改變？][14]
 2. They have a growth mindset
    * Kindle
      * [Mindset][2]
@@ -50,4 +53,7 @@
 [9]: <https://www.amazon.com/Give-Take-Helping-Others-Success-ebook/dp/B00AFPTSI0/ref=sr_1_1?keywords=give+and+take&qid=1570891709&s=digital-text&sr=1-1> 
 [10]: <https://www.amazon.com/Social-Intelligence-Science-Human-Relationships-ebook/dp/B000JMKTMS/ref=sr_1_1?keywords=social+intelligence&qid=1570892413&s=digital-text&sr=1-1>  
 [11]: <https://www.amazon.com/High-Performance-Habits-Brendon-Burchard-ebook/dp/B072N6MQ5V/ref=sr_1_1?crid=4OVCMRCMW49W&keywords=high+performance+habits&qid=1570893407&s=digital-text&smid=A2I7XF9DBAIE0U&sprefix=high+perfor%2Cdigital-text%2C637&sr=1-1>  
-[12]: <https://www.amazon.com/gp/product/B000SEIFKK/ref=dbs_a_def_rwt_hsch_vapi_tkin_p1_i0>
+[12]: <https://www.amazon.com/gp/product/B000SEIFKK/ref=dbs_a_def_rwt_hsch_vapi_tkin_p1_i0>  
+[13]: <https://www.amazon.com/gp/product/B075T687K4/ref=dbs_a_def_rwt_hsch_vapi_tkin_p1_i1> 
+[14]: <https://www.books.com.tw/products/0010829076>
+[15]: <https://www.amazon.com/Petra-Bock/e/B00457Z3WE?ref=sr_ntt_srch_lnk_5&qid=1571983533&sr=1-5>
