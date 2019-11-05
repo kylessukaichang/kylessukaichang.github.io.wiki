@@ -20,6 +20,9 @@
      * OKRs
        * [High Output Management][5]
        * [Measure What Matters: How Google, Bono, and the Gates Foundation Rock the World with OKRs][7]
+   * Website
+     * SCRUM
+       * [The Scrum Guide][18]
 5. They can wait  
    * Kindle 
      * [Focus][6]
@@ -61,3 +64,4 @@
 [15]: <https://www.amazon.com/Petra-Bock/e/B00457Z3WE?ref=sr_ntt_srch_lnk_5&qid=1571983533&sr=1-5>
 [16]: <https://www.amazon.com/Focus-Hidden-Excellence-Daniel-Goleman-ebook/dp/B00BATG220/ref=sr_1_1?keywords=focus&qid=1570890233&s=digital-text&sr=1-1> 
 [17]: <https://www.managertoday.com.tw/articles/view/58455?utm_source=likr&utm_medium=likr&utm_campaign=58455>
+[18]: <https://www.scrum.org/resources/scrum-guide>
