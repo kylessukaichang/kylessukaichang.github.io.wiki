@@ -24,6 +24,7 @@
    * Kindle 
      * [Focus][6]
      * [Flow: The Psychology of Optimal Experience][16]
+       * [心流是什麼？心理學家發現：想快樂、提升幸福感，這個狀態是關鍵][17]
 6. They schedule “me” time into their day  
    * Kindle
      * Steven Hopkins
@@ -58,4 +59,5 @@
 [13]: <https://www.amazon.com/gp/product/B075T687K4/ref=dbs_a_def_rwt_hsch_vapi_tkin_p1_i1> 
 [14]: <https://www.books.com.tw/products/0010829076>
 [15]: <https://www.amazon.com/Petra-Bock/e/B00457Z3WE?ref=sr_ntt_srch_lnk_5&qid=1571983533&sr=1-5>
-[16]: <https://www.amazon.com/Focus-Hidden-Excellence-Daniel-Goleman-ebook/dp/B00BATG220/ref=sr_1_1?keywords=focus&qid=1570890233&s=digital-text&sr=1-1>
+[16]: <https://www.amazon.com/Focus-Hidden-Excellence-Daniel-Goleman-ebook/dp/B00BATG220/ref=sr_1_1?keywords=focus&qid=1570890233&s=digital-text&sr=1-1> 
+[17]: <https://www.managertoday.com.tw/articles/view/58455?utm_source=likr&utm_medium=likr&utm_campaign=58455>
