@@ -1,5 +1,11 @@
 # Linux
+## Linux Kernel
+[The Linux Kernel Archives](https://virt-manager.org/)  
+Mainline  
+End of Live, EOL  
+Longterm  
 
+## Linux Distribution
 ## Tutorial
 * edX
   * [The Linux Foundation](edx#The-Linux-Foundation)
