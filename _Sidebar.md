@@ -9,6 +9,8 @@
   * Hardware
     * [NUC](NUC)
     * [AMD](AMD)
+  * Virtual Machine
+    * [Virtual Machine Manager](Virtual-Machine-Manager)
   * OS
     * [Windows](Windows)  
     * [Linux](Linux)
