@@ -4,8 +4,9 @@
 Mainline  
 End of Live, EOL  
 Longterm  
-
-## Linux Distribution
+## Linux Distribution  
+RPM  
+DPKG  
 ## Tutorial
 * edX
   * [The Linux Foundation](edx#The-Linux-Foundation)
