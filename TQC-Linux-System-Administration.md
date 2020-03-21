@@ -7,11 +7,11 @@
 7. [Shell Script][G]
 8. [Kernel的基本知識][H]
 
-[A]: <TQC-Linux-System-Administration-A>
-[B]: <TQC-Linux-System-Administration-B>
-[C]: <TQC-Linux-System-Administration-C>
-[D]: <TQC-Linux-System-Administration-D>
-[E]: <TQC-Linux-System-Administration-E>
-[F]: <TQC-Linux-System-Administration-F>
-[G]: <TQC-Linux-System-Administration-G>
-[H]: <TQC-Linux-System-Administration-H>
+[A]: <TQC-Linux-System-Administration-1>
+[B]: <TQC-Linux-System-Administration-2>
+[C]: <TQC-Linux-System-Administration-3>
+[D]: <TQC-Linux-System-Administration-4>
+[E]: <TQC-Linux-System-Administration-5>
+[F]: <TQC-Linux-System-Administration-6>
+[G]: <TQC-Linux-System-Administration-7>
+[H]: <TQC-Linux-System-Administration-8>
