@@ -1,5 +1,4 @@
-# 1-01
-## Linux Boot Process
+# Linux Boot Process
 ### overview
 ![Figure 1. The 20,000-foot view of the Linux boot process](https://developer.ibm.com/developer/articles/l-linuxboot/images/fig1.gif)
 
