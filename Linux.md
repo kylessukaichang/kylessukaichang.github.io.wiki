@@ -13,8 +13,10 @@ DPKG
     * [Introduction to Linux](edx#Introduction-to-Linux)
 ## Exam
 ### TQC
-#### [System Administration](TQC-Linux-System Administration)
-#### [Network Administration](TQC-Linux-Network Administration)
+#### System Administration
+[Note](TQC-Linux-System Administration)
+#### Network Administration
+[Note](TQC-Linux-Network Administration)
 ### ITE
 ### LPIC
 
