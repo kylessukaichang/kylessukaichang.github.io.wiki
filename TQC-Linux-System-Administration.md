@@ -7,4 +7,4 @@
 7. [Shell Script][G]
 8. [Kernel的基本知識][H]
 
-[A][TQC-Linux-System-Administration-A]
+[#A](TQC-Linux-System-Administration-A)
