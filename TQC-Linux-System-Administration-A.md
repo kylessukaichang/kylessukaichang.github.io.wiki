@@ -1,9 +1,18 @@
 # 1-01
 ## Linux Boot Process
 ### overview
+![Figure 1. The 20,000-foot view of the Linux boot process](https://developer.ibm.com/developer/articles/l-linuxboot/images/fig1.gif)
+
+### BIOS
 
 ### boot loader
 A boot loader, also called a boot manager, is a small program that places the operating system (OS) of a computer into memory. [source][1]
+
+### MBR
+### GRUB/LILO
+
+### Kernel Image in the Linux Boot Process
+When the images are loaded, the second-stage boot loader passes control to the kernel image and the kernel is decompressed and initialized. 
 
 ### Inside the Linux boot process
 [Article][2]  
