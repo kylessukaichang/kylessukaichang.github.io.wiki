@@ -12,7 +12,7 @@ A boot loader, also called a boot manager, is a small program that places the op
 
 ### Kernel 
 #### Kernel Image in the Linux Boot Process
-When the images are loaded, the second-stage boot loader passes control to the kernel image and the kernel is decompressed and initialized.
+When the images are loaded, the second-stage boot loader passes control to the kernel image and the kernel is decompressed and initialized. [source][7]
 #### /boot/vmlinuz, /boot/vmlinuz-kernel-version
 Normally the kernel or symbolic link to the kernel. [source][2]
 
@@ -27,3 +27,4 @@ Normally the kernel or symbolic link to the kernel. [source][2]
 [4]: <[Summary]Inside-the-Linux-boot-process>
 [5]: <[Complementary]Inside-the-Linux-boot-process>
 [6]: <https://developer.ibm.com/technologies/linux/articles/l-linuxboot/>
+[7]: <https://developer.ibm.com/technologies/linux/articles/l-linuxboot/>
