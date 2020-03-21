@@ -11,8 +11,10 @@ A boot loader, also called a boot manager, is a small program that places the op
 ### MBR
 ### GRUB/LILO
 
-### Kernel Image in the Linux Boot Process
-When the images are loaded, the second-stage boot loader passes control to the kernel image and the kernel is decompressed and initialized. 
+### Kernel 
+#### Kernel Image in the Linux Boot Process
+When the images are loaded, the second-stage boot loader passes control to the kernel image and the kernel is decompressed and initialized.
+#### /boot/vmlinuz 
 
 ### Inside the Linux boot process
 [Article][2]  
