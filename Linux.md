@@ -14,9 +14,9 @@ DPKG
 ## Exam
 ### TQC
 #### System Administration
-[Note](TQC-Linux-System Administration)
+[Note](TQC-Linux-System-Administration)
 #### Network Administration
-[Note](TQC-Linux-Network Administration)
+[Note](TQC-Linux-Network-dministration)
 ### ITE
 ### LPIC
 
