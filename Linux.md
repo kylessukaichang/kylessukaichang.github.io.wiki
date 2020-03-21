@@ -17,6 +17,9 @@ DPKG
 [Note](TQC-Linux-System-Administration)
 #### Network Administration
 [Note](TQC-Linux-Network-dministration)
+#### Source
+* [The Linux Document Project](https://www.tldp.org/)
+* [Linux Kernel Document](https://www.kernel.org/doc/html/)
 ### ITE
 ### LPIC
 
