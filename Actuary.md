@@ -1,7 +1,7 @@
-* PVQC/PELC
-* VQC
-* TOEIC
-* iBT
+|Work & Life|Scholar|Linux|Network|C++|Theory|
+|PVQC|VQC|TQC|TQC|TQC|Data Structure|
+|PELC|Currently Vacant|ITE|ITE|C++ Institue|Algorithm|
+|TOEIC 750|iBT 89/99|LPIC|Cisco|ITE|Operation Research|
 ---
 * Data Science  
 * Data Analyzing  
