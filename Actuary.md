@@ -18,7 +18,10 @@
           * [Deep Learning](http://www.deeplearningbook.org/)
           * [Calculus online textbook](https://ocw.mit.edu/ans7870/resources/Strang/Edited/Calculus/Calculus.pdf) 
           * [Linear Algebra](http://joshua.smcvt.edu/linearalgebra/book.pdf) 
-          * [Beginning Statistics](https://2012books.lardbucket.org/pdfs/beginning-statistics.pdf)
+          * [Beginning Statistics](https://2012books.lardbucket.org/pdfs/beginning-statistics.pdf)  
+          * 補充  
+            * [數學分析基礎](https://www.books.com.tw/products/0010589009)
+            * [數學的故鄉](https://www.books.com.tw/products/0010745463?loc=P_asb_001)
         * Part II
           * pseudo code 
 ---   
