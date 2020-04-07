@@ -17,9 +17,11 @@
           * [Linear Algebra](http://joshua.smcvt.edu/linearalgebra/book.pdf) 
           * [Beginning Statistics](https://2012books.lardbucket.org/pdfs/beginning-statistics.pdf)
         * Part II
-          * pseudo code    
+          * pseudo code 
+---   
 * FRM
   * 台灣財務金融研究協會 
-* CFA
+* CFA  
+---  
 * Actuary
   * SOA
