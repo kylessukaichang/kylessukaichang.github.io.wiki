@@ -40,8 +40,7 @@
   * Business Object
   * SAP Basis
   * SAP Hana Express
-    * [Getting Started with SAP HANA 2.0, express edition (Virtual Machine Method)](https://help.sap.com/viewer/8c3bbc4a904d42efac77c09da0bccf64/2.0.040/en-US)  
-      * [補充]([Complementary]Getting Started with SAP HANA 2.0, express edition (Virtual Machine Method))  
+    * [Getting Started](Getting-Started-with-SAP-HANA-2-0-express-edition) 
   * SAP S/4HANA Finance 
   * 補充
     * [SAP Terminology](http://www.sapterm.com/application_page.htm)
