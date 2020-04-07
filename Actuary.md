@@ -41,7 +41,11 @@
   * SAP Basis
   * SAP Hana Express
     * [Getting Started with SAP HANA 2.0, express edition (Virtual Machine Method)](https://help.sap.com/viewer/8c3bbc4a904d42efac77c09da0bccf64/2.0.040/en-US)
-  * SAP S/4HANA Finance  
+  * SAP S/4HANA Finance 
+  * 補充
+    * [SAP Terminology](http://www.sapterm.com/application_page.htm)
+    * [SAP Glossary](https://help.sap.com/viewer/product/GLOSSARY)
+    * [SAP Transaction Codes](https://www.sap-press.com/sap-transaction-codes_4070/) 
 ---
 * French
 * German
