@@ -1,0 +1,5 @@
+* [Getting Started with SAP HANA 2.0, express edition (Virtual Machine Method)](https://help.sap.com/viewer/8c3bbc4a904d42efac77c09da0bccf64/2.0.040/en-US) 
+  * Import the ova  
+    * VMware Player and Device/Credential Guard are not compatible. VMware Player can be run after disabling Device/Credential Guard. Please visit http://www.vmware.com/go/turnoff_CG_DG for more details.
+      * ["VMware Workstation and Device/Credential Guard are not compatible" error in VMware Workstation on Windows 10 host (2146361)](https://kb.vmware.com/s/article/2146361)  
+      * [Manage Windows Defender Credential Guard](https://docs.microsoft.com/en-us/windows/security/identity-protection/credential-guard/credential-guard-manage#disable-windows-defender-credential-guard) 
