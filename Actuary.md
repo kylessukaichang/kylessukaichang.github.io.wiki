@@ -7,6 +7,8 @@
 * Data Science  
 * Data Analyzing  
 * Artificial Intelligence  
+  * 中華民國品質學會
+    * AI品質工程師
 * Machine Learning  
 * Deep Learning
   * 台灣人工智慧學校
@@ -25,4 +27,9 @@
 * CFA  
 ---  
 * Actuary
-  * SOA
+  * SOA  
+---
+* SAP
+  * SAP Basis
+  * SAP Hana Express
+  * SAP S/4HANA Finance
