@@ -5,6 +5,7 @@
 |TOEIC 750|iBT 89/99|LPIC|[Microsoft Certification](https://docs.microsoft.com/en-us/learn/certifications/)|Cisco|C++ Institute|Operation Research|
 ---
 * Data Science  
+  * [What Is Data Science?](https://play.google.com/store/books/details/Mike_Loukides_What_Is_Data_Science?id=-OQ2q5JqOdEC)
 * Data Analyzing  
 * Artificial Intelligence  
   * 中華民國品質學會
