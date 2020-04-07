@@ -1,8 +1,8 @@
-|Work & Life|Scholar|Linux|Network|C++|Theory|
-|---|---|---|---|---|---|
-|PVQC|VQC|TQC|TQC|TQC+|Data Structure|
-|PELC|Currently Vacant|ITE|ITE|ITE|Algorithm|
-|TOEIC 750|iBT 89/99|LPIC|Cisco|C++ Institute|Operation Research|
+|Work & Life|Scholar|Linux|Windows|Network|C++|Theory|
+|---|---|---|---|---|---|---|
+|PVQC|VQC|TQC|TQC|TQC|TQC+|Data Structure|
+|PELC|Currently Vacant|ITE|[Evaluation Center](https://www.microsoft.com/en-us/evalcenter/evaluate-windows-server-2012-r2)|ITE|ITE|Algorithm|
+|TOEIC 750|iBT 89/99|LPIC|[Microsoft Certification](https://docs.microsoft.com/en-us/learn/certifications/)|Cisco|C++ Institute|Operation Research|
 ---
 * Data Science  
 * Data Analyzing  
