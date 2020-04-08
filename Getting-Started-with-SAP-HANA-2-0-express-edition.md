@@ -6,5 +6,6 @@
         * [Windows Defender Device Guard and Windows Defender Credential Guard hardware readiness tool](https://docs.microsoft.com/en-us/windows/security/identity-protection/credential-guard/dg-readiness-tool) 
         * [Windows Defender Device Guard deployment guide](https://docs.microsoft.com/en-us/windows/security/threat-protection/windows-defender-application-control/windows-defender-application-control-deployment-guide)  
         * Windows 10/Setting/Windows Security/Device Security/Core Isolation/Virtualization-based Security  
-          * [Disable Core Isolation Setting?](https://answers.microsoft.com/en-us/windows/forum/windows_10-other_settings/disable-core-isolation-setting/55969812-d407-4c02-9153-e0e7e25a165f)     
+          * [Disable Core Isolation Setting?](https://answers.microsoft.com/en-us/windows/forum/windows_10-other_settings/disable-core-isolation-setting/55969812-d407-4c02-9153-e0e7e25a165f)  
+            * [Virtualization-based Security (VBS)](https://docs.microsoft.com/en-us/windows-hardware/design/device-experiences/oem-vbs)   
     * Error while powering on: Transport (VMDB) error -14: Pipe connection has been broken.  
