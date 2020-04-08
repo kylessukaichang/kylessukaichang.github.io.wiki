@@ -9,3 +9,5 @@
         * [Windows Defender Device Guard and Windows Defender Credential Guard hardware readiness tool](https://docs.microsoft.com/en-us/windows/security/identity-protection/credential-guard/dg-readiness-tool) 
         * [Windows Defender Device Guard deployment guide](https://docs.microsoft.com/en-us/windows/security/threat-protection/windows-defender-application-control/windows-defender-application-control-deployment-guide)  
     * Error while powering on: Transport (VMDB) error -14: Pipe connection has been broken.  
+  * Login & Password
+    * [Start SAP HANA, express edition Server Step 3: Log in](https://help.sap.com/viewer/8c3bbc4a904d42efac77c09da0bccf64/2.0.040/en-US/6b3090fbfef64012a05475a833a7e77a.html)  
