@@ -9,6 +9,8 @@
   * Hardware
     * [NUC](NUC)
     * [AMD](AMD)
+    * [HP](HP)
+    * [DIY](DIY)
   * Virtual Machine
     * [Virtual Machine Manager](Virtual-Machine-Manager)
   * OS
