@@ -1,5 +1,5 @@
 # Azure
-[Azure products][1]
+[Azure products][1]  
 [Azure Cosmos DB](Azure Cosmos DB)
 ## Azure regions
 [Where is East Asia?][5]  
