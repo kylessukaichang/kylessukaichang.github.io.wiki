@@ -7,6 +7,7 @@
              *  assignment  
                 * a policy that has been assigned to take place within a specific scope.
         * Solution: App Service Plan/Location => Southeast Asia.  
+          * The Location seems to depend on user's situation. You have to try to switch different locations.
       * Resource '{Custom DB Server Name}' was disallowed by policy.(Code: Request disallowed by Policy)  
         * Solution: Database Provider => MySQL in App.  
           * Azure Database for MySQL is a first party service that provides a managed database service for app development and deployment that allows you to stand up a MySQL database in minutes and scale on the fly on the cloud you trust most.  
