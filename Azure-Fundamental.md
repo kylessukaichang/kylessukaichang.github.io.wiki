@@ -1,3 +1,5 @@
 * [Azure Fundamentals part 1: Describe core Azure concepts](https://docs.microsoft.com/en-us/learn/paths/az-900-describe-cloud-concepts/)
   * [Describe core Azure architectural components](https://docs.microsoft.com/en-us/learn/modules/azure-architecture-fundamentals/)
-    * To switch Directory first from Default Directory to Microsoft Learn Sandbox vis clicking account link at top right corner.
+    * To switch Directory first from Default Directory to Microsoft Learn Sandbox vis clicking account link at top right corner.  
+      * Resource '' was disallowed by policy.(Code: Request disallowed by Policy)
+        * The client '' with object id '' does not have authorization to perform action 'Microsoft.Authorization/policyAssignments/read' over scope '/providers/Microsoft.Management/managementGroups/triplecrown2/providers/Microsoft.Authorization/policyAssignments/7bb64c0aa90247de8b4491c3' or the scope is invalid. If access was recently granted, please refresh your credentials.
