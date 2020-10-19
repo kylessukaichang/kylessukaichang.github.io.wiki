@@ -3,7 +3,7 @@
     * To switch Directory first from Default Directory to Microsoft Learn Sandbox vis clicking account link at top right corner.  
   
       * Resource '{Custom App Service Plan Name}' was disallowed by policy.(Code: Request disallowed by Policy)
-        * The client '' with object id '' does not have authorization to perform action 'Microsoft.Authorization/policyAssignments/read' over scope '/providers/Microsoft.Management/managementGroups/triplecrown2/providers/Microsoft.Authorization/policyAssignments/7bb64c0aa90247de8b4491c3' or the scope is invalid. If access was recently granted, please refresh your credentials.  
+        * The client '{Client Name}' with object id '{object id}' does not have authorization to perform action 'Microsoft.Authorization/policyAssignments/read' over scope '/providers/Microsoft.Management/managementGroups/triplecrown2/providers/Microsoft.Authorization/policyAssignments/7bb64c0aa90247de8b4491c3' or the scope is invalid. If access was recently granted, please refresh your credentials.  
           *  [Quickstart: Create a policy assignment to identify non-compliant resources](https://docs.microsoft.com/en-us/azure/governance/policy/assign-policy-portal)  
              *  assignment  
                 * a policy that has been assigned to take place within a specific scope.
@@ -12,5 +12,5 @@
 
       * Resource '{Custom DB Server Name}' was disallowed by policy.(Code: Request disallowed by Policy)  
         * Solution: Database Provider => MySQL in App.  
-          * Azure Database for MySQL is a first party service that provides a managed database service for app development and deployment that allows you to stand up a MySQL database in minutes and scale on the fly on the cloud you trust most.  
-          * MySQL in-app is an Azure App Service feature that provides a MySQL database for your web app that shares all resources within your App Service Plan.
+          * **Azure Database for MySQL** is a first party service that provides a managed database service for app development and deployment that allows you to stand up a MySQL database in minutes and scale on the fly on the cloud you trust most.  
+          * **MySQL in-app** is an Azure App Service feature that provides a MySQL database for your web app that shares all resources within your App Service Plan.
