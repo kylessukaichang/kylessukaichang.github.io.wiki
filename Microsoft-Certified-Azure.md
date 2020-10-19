@@ -1,0 +1,2 @@
+[Become Microsoft Certified](https://query.prod.cms.rt.microsoft.com/cms/api/am/binary/RE2PjDI)  
+[Microsoft Training and Certifications](https://query.prod.cms.rt.microsoft.com/cms/api/am/binary/RWtQJJ)  
