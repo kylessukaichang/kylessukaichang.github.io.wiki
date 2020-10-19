@@ -6,9 +6,9 @@
           *  [Quickstart: Create a policy assignment to identify non-compliant resources](https://docs.microsoft.com/en-us/azure/governance/policy/assign-policy-portal)  
              *  assignment  
                 * a policy that has been assigned to take place within a specific scope.
-        * Solution: App Service Plan/Location => Southeast Asia.  
+        * ### Solution: App Service Plan/Location => Southeast Asia.  
           * The Location seems to depend on user's situation. You have to try to switch different locations.
       * Resource '{Custom DB Server Name}' was disallowed by policy.(Code: Request disallowed by Policy)  
-        * Solution: Database Provider => MySQL in App.  
+        * ### Solution: Database Provider => MySQL in App.  
           * Azure Database for MySQL is a first party service that provides a managed database service for app development and deployment that allows you to stand up a MySQL database in minutes and scale on the fly on the cloud you trust most.  
           * MySQL in-app is an Azure App Service feature that provides a MySQL database for your web app that shares all resources within your App Service Plan.
