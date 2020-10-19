@@ -9,3 +9,5 @@
         * Solution: App Service Plan/Location => Southeast Asia.  
       * Resource '{Custom DB Server Name}' was disallowed by policy.(Code: Request disallowed by Policy)  
         * Solution: Database Provider => MySQL in App.  
+          * Azure Database for MySQL is a first party service that provides a managed database service for app development and deployment that allows you to stand up a MySQL database in minutes and scale on the fly on the cloud you trust most.  
+          * MySQL in-app is an Azure App Service feature that provides a MySQL database for your web app that shares all resources within your App Service Plan.
