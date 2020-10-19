@@ -1,6 +1,7 @@
 # Azure
 [Azure products][1]  
 [Azure Cosmos DB](Azure-Cosmos-DB)  
+[Azure Fundamental](Azure-Fundamental)
 ## Azure regions
 [Where is East Asia?][5]  
 It is Hong Kong Special Administrative Region of the People's Republic of China.
