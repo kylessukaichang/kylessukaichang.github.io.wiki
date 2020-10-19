@@ -1,1 +1,6 @@
 * [Azure Fundamentals part 1: Describe core Azure concepts](Azure-Fundamentals-part-1-Describe-core-Azure-concepts)  
+* [Azure Fundamentals part 2: Describe core Azure services](Azure-Fundamentals-part-2-Describe-core-Azure-services)
+* [Azure Fundamentals part 3: Describe core solutions and management tools on Azure](Azure-Fundamentals-part-3-Describe-core-solutions-and-management-tools-on-Azure)
+* [Azure Fundamentals part 4: Describe general security and network security features](Azure-Fundamentals-part-4-Describe-general-security-and-network-security-features)
+* [Azure Fundamentals part 5: Describe identity, governance, privacy, and compliance features](Azure-Fundamentals-part-5-Describe-identity-governance-privacy-and-compliance-features)
+* [Azure Fundamentals part 6: Describe Azure cost management and service level agreements](Azure-Fundamentals-part-6-Describe-Azure-cost-management-and-service-level-agreements)
