@@ -7,4 +7,5 @@
              *  assignment  
                 * a policy that has been assigned to take place within a specific scope.
         * Solution: App Service Plan/Location => Southeast Asia.  
-      * Resource '{Custom DB Server Name}' was disallowed by policy.(Code: Request disallowed by Policy)   
+      * Resource '{Custom DB Server Name}' was disallowed by policy.(Code: Request disallowed by Policy)  
+        * Solution: Database Provider => MySQL in App.  
