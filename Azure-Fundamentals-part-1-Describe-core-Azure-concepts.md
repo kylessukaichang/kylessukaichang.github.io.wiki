@@ -9,6 +9,7 @@
                 * a policy that has been assigned to take place within a specific scope.
         * Solution: App Service Plan/Location => Southeast Asia.  
           * The Location seems to depend on user's situation. You have to try to switch different locations.  
+            * Due to the impact of the global health pandemic, Azure resources are being prioritized towards health and safety organizations. You may experience some issues when you deploy resources used in the exercises. Please try again or choose a different region. For more information, see Azure blog post - Update #3: Business continuity with Azure.  
 
       * Resource '{Custom DB Server Name}' was disallowed by policy.(Code: Request disallowed by Policy)  
         * Solution: Database Provider => MySQL in App.  
