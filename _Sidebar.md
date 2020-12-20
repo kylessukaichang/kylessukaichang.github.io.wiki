@@ -23,6 +23,7 @@
     * [FUSE](FUSE)  
   * Network  
     * [DNS](DNS)  
+    * [BIND](BIND)  
   * Office
     * [MS Office](MS-Office)
     * [LibreOffice](LibreOffice) 
