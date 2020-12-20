@@ -21,7 +21,8 @@
     * [Cisco](Cisco)
   * File System
     * [FUSE](FUSE)  
-  * Network
+  * Network  
+    * [DNS](DNS)  
   * Office
     * [MS Office](MS-Office)
     * [LibreOffice](LibreOffice) 
