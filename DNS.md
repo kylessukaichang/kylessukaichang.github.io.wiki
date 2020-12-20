@@ -3,7 +3,7 @@
     * [Managing a custom domain for your GitHub Pages site][2]  
       * [About custom domain configuration][3]  
         * Make sure you add your custom domain to your GitHub Pages site before configuring your custom domain with your DNS provider.  
-        * Configuring your custom domain with your DNS provider without adding your custom domain to GitHub could result in someone else being able to host a site on one of your subdomains.
+          * Configuring your custom domain with your DNS provider without adding your custom domain to GitHub could result in someone else being able to host a site on one of your subdomains.
 
 
 [1]:https://docs.github.com/en/free-pro-team@latest/github/working-with-github-pages/configuring-a-custom-domain-for-your-github-pages-site
