@@ -1,6 +1,10 @@
 * Ubunut 
   * Hyper-V  
     * [Hyper-V: How to Change Screen Resolution in Ubuntu Virtual Machines][1]  
+      * <code>sudo gedit /etc/default/grub</code>
+      * <code>GRUB_CMDLINE_LINUX_DEFAULT="quiet splash video=hyperv_fb:1024x768"</code>
+      * <code>sudo update-grub</code>
+      * <code>reboot</code>
   * VirtualBox  
     * [How to Increase Screen Resolution for Ubuntu in VirtualBox][2]
   * VMWare  
