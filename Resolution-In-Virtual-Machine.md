@@ -7,7 +7,7 @@
       * <code>reboot</code>
   * VirtualBox  
     * [How to Increase Screen Resolution for Ubuntu in VirtualBox][2]  
-      *<code>sudo apt-get install virtualbox-guest-dkms</code>
+      * <code>sudo apt-get install virtualbox-guest-dkms</code>
   * VMWare  
 
 [1]:<https://www.netometer.com/blog/?p=1695>  
