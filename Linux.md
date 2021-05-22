@@ -5,8 +5,12 @@ Mainline
 End of Live, EOL  
 Longterm  
 ## Linux Distribution  
-RPM  
-DPKG  
+### Ubuntu
+### SUSE
+### Red Hat Enterprise Linux  
+## Package Management System
+### RPM  
+### DPKG  
 ## Tutorial
 * edX
   * [The Linux Foundation](edx#The-Linux-Foundation)
