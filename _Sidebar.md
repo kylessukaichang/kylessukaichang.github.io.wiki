@@ -12,7 +12,8 @@
     * [HP](HP)
     * [DIY](DIY)  
     * [MCU](microcontroller-unit)
-  * Virtual Machine
+  * Virtual Machine  
+    * [Resolution](Resolution-In-Virtual-Machine)
     * [Virtual Machine Manager](Virtual-Machine-Manager)
   * OS
     * [Windows](Windows)  
