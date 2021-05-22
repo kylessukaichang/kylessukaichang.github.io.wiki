@@ -14,7 +14,8 @@
     * [MCU](microcontroller-unit)
   * Virtual Machine  
     * [Shield Virtual Machine](Shield-Virtual-Machine)
-    * [Resolution](Resolution-In-Virtual-Machine)
+    * [Resolution](Resolution-In-Virtual-Machine)  
+    * [Local Resources](VMConnection)
     * [Virtual Machine Manager](Virtual-Machine-Manager)
   * OS
     * [Windows](Windows)  
