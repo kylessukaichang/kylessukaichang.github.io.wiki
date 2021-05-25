@@ -16,5 +16,7 @@
   * <code>apt list --installed</code>  
   * <code>apt list --all-versions</code>  
   * <code>sudo apt autoremove</code>   
+* [Ubuntu Manuals - apt][3]  
 
 [2]:<https://itsfoss.com/apt-command-guide/>
+[3]:<https://manpages.ubuntu.com/manpages/focal/man8/apt.8.html>
