@@ -18,7 +18,7 @@
     * [Local Resources](VMConnection)
     * [Virtual Machine Manager](Virtual-Machine-Manager)
   * OS 
-    * [package-management system][package-management-system]
+    * [package-management system](package-management-system)
     * [Windows](Windows)  
     * [Linux](Linux)
     * iOS/macOS
