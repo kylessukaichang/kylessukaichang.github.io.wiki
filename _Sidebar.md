@@ -17,7 +17,8 @@
     * [Resolution](Resolution-In-Virtual-Machine)  
     * [Local Resources](VMConnection)
     * [Virtual Machine Manager](Virtual-Machine-Manager)
-  * OS
+  * OS 
+    * [package-management system][package-management-system]
     * [Windows](Windows)  
     * [Linux](Linux)
     * iOS/macOS
