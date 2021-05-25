@@ -1,3 +1,7 @@
+* [platforms](package-management-system-)  
+* [tools](package-management-system-tools)    
+* [list](package-management-system-list)    
+
 |PMS|Windows|Ubuntu|Red Hat Enterprise Linux|SUSE|FreeBSD|
 |--|--|--|--|--|--|
 |Zero Install|v|v|v|v|v|
