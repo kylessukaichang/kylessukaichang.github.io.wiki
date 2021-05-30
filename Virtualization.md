@@ -1,7 +1,7 @@
 |Host|Hyper-v|VMware|VirtualBox|KVM|
 |--|--|--|--|--|
-|Windows|Windows  Ubuntu||||
-|Ubuntu|||||
+|Windows|Windows<br/>Ubuntu||||
+|Ubuntu||Windows|||
 |RHCE|||||
 |SUSE|||||
 |FreeBSD|||||
