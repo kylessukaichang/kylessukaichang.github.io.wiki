@@ -1,6 +1,6 @@
-|Host|VM|Guest|
-|Windows|Hyper-V|[Windows][6]|
-|Windows|Hyper-V|[Ubuntu][7]|
+|Host|VM|Guest|  
+|Windows|Hyper-V|[Windows][6]|  
+|Windows|Hyper-V|[Ubuntu][7]|  
 
 * VMware  
 * VirtualBox  
