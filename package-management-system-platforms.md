@@ -2,6 +2,7 @@
 |--|--|--|--|--|--|--|--|  
 |Zero Install|v||v|v|v|v|v|  
 |MSI|v|||||||  
+|PKG||v|||||| 
 |RPM||||v|v|||  
 |DEB|||v|||||  
 |PORTS||||||v||  
