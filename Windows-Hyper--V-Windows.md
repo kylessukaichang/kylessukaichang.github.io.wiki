@@ -1,5 +1,7 @@
-* Ubunut 
-  * Hyper-V  
+Host OS:Windows  
+VM:Hyper-V  
+Guest OS:Windows  
+ 
     * [Changing Ubuntu Screen Resolution in a Hyper-V VM][5]  
     * [Hyper-V: How to Change Screen Resolution in Ubuntu Virtual Machines][1]  
       * <code>sudo gedit /etc/default/grub</code>
