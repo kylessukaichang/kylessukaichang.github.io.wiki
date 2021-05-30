@@ -1,5 +1,5 @@
 |PMS|Windows|IOS|Ubuntu|Red Hat Enterprise Linux|SUSE|FreeBSD|macOS|  
-|--|--||--|--|--|--|--|  
+|--|--|--|--|--|--|--|--|  
 |Zero Install|v||v|v|v|v|v|  
 |MSI|v|||||||  
 |RPM||||v|v|||  
