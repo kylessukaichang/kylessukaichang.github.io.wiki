@@ -1,3 +1,4 @@
 |Host|Virtual Machine|Guest|  
 |---|---|---|  
-|||Ubuntu|  
+|<td rowspan=2>Windows</td>|Hyper-v|Windows|  
+||Ubuntu|  
