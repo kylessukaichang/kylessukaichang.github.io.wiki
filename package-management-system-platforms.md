@@ -6,9 +6,9 @@
 |DEB|||v|||||
 |PORTS||||||v||
 
-data source  
-[Wikipedia][1]
-[Install Versus Bundle Mode][2]  
+reference:   
+[Wikipedia][1]  
+[Install Versus Bundle Mode][2]    
 
 [1]:<https://en.wikipedia.org/wiki/List_of_software_package_management_systems#macOS_(OS_X)>  
 [2]:<https://content.cisco.com/chapter.sjs?uri=/searchable/chapter/c/en/us/td/docs/switches/lan/Denali_16-1/ConfigExamples_Technotes/Config_Examples/Misc/qos/m_install_vs_bundle.html.xml>  
