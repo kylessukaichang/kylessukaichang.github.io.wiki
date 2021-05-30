@@ -8,6 +8,6 @@
 |macOS|||||  
 
 [1]:<Windows-Hyper--V-Windows>  
-[2]:<Windows-VMWare-Ubuntu>  
+[2]:<Windows-Hyper--V-Ubuntu>  
 [3]:<Ubuntu-VMware-Windows> 
 
