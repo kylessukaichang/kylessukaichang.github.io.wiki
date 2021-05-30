@@ -4,7 +4,7 @@
 
 reference:  
 [Cisco UCS PowerTool Suite][1]  
-[Chapter: Install Cisco UCS PowerTool Suite][2] 
+[Chapter: Install Cisco UCS PowerTool Suite][2]  
 [The PowerShell API][3]  
 [PowerShell Gallery][4]  
 
