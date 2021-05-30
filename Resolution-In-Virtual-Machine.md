@@ -1,4 +1,5 @@
 |Host|VM|Guest|  
+|--|--|--|
 |Windows|Hyper-V|[Windows][6]|  
 |Windows|Hyper-V|[Ubuntu][7]|  
 
