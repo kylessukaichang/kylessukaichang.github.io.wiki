@@ -2,6 +2,6 @@
 |--|--|  
 |Host OS|Windows|  
 |VM|Hyper-V|  
-|Guest OS|Ubuntu|  
+|Guest OS|Windows|  
 * Resolution
   * Remote Desktop Connection  
