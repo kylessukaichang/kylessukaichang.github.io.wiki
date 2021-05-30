@@ -2,15 +2,15 @@ Host OS:Windows
 VM:Hyper-V  
 Guest OS:Windows  
  
-    * [Changing Ubuntu Screen Resolution in a Hyper-V VM][5]  
-    * [Hyper-V: How to Change Screen Resolution in Ubuntu Virtual Machines][1]  
-      * <code>sudo gedit /etc/default/grub</code>
-      * <code>GRUB_CMDLINE_LINUX_DEFAULT="quiet splash video=hyperv_fb:1024x768"</code>
-      * <code>sudo update-grub</code>
-      * <code>reboot</code>  
-    * additional info
-      * [Possible to change Hyper-V console resolution?][3]  
-      * [How to Set A Custom Screen Resolution in Ubuntu Desktop][4] 
+* [Changing Ubuntu Screen Resolution in a Hyper-V VM][5]  
+* [Hyper-V: How to Change Screen Resolution in Ubuntu Virtual Machines][1]  
+  * <code>sudo gedit /etc/default/grub</code>
+  * <code>GRUB_CMDLINE_LINUX_DEFAULT="quiet splash video=hyperv_fb:1024x768"</code>
+  * <code>sudo update-grub</code>
+  * <code>reboot</code>  
+* additional info
+  * [Possible to change Hyper-V console resolution?][3]  
+  * [How to Set A Custom Screen Resolution in Ubuntu Desktop][4] 
 
 [1]:<https://www.netometer.com/blog/?p=1695>  
 
