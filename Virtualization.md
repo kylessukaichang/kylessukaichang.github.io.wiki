@@ -7,7 +7,7 @@
 |FreeBSD|||||
 |macOS|||||  
 
-[1]:<Windows-Hyper\-V-Windows>  
+[1]:<Windows-Hyper-V-Windows>  
 [2]:<Windows-VMWare-Ubuntu>  
 [3]:<Ubuntu-VMware-Windows> 
 
