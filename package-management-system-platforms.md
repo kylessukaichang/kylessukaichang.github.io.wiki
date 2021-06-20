@@ -2,6 +2,7 @@
 |--|--|--|--|--|--|--|--|  
 |Zero Install|v||v|v|v|v|v|  
 |MSI|v|||||||  
+|Windows Package Manager|v|||||||  
 |PKG||v|||||| 
 |RPM||||v|v|||  
 |DEB|||v|||||  
