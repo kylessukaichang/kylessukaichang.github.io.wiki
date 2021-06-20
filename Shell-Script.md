@@ -1,3 +1,4 @@
+* Comparation
 |Windows|IOS|Ubuntu|Red Hat Enterprise Linux|SUSE|FreeBSD|macOS|  
 |--|--|--|--|--|--|--|  
 |PowerShell|PowerShell|Bash|Bash|Bash|Bash|Z Shell|  
@@ -8,7 +9,8 @@
 [The PowerShell API][3]  
 [PowerShell Gallery][4]  
 
-* [Microsoft Power Automate][5]  
+* Alternative  
+  * [Microsoft Power Automate][5]  
 
 [1]:<https://community.cisco.com/t5/cisco-developed-ucs-integrations/cisco-ucs-powertool-suite-powershell-modules-for-cisco-ucs/ta-p/3639523>  
 [2]:<https://www.cisco.com/c/en/us/td/docs/unified_computing/ucs/sw/msft_tools/powertools/ucs_powertool_book/3x/b_Pwrtool_Install_and_Config/b_Install_and_Config_chapter_010.html>  
