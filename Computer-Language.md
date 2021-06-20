@@ -1,7 +1,11 @@
-Python  
-Rust  
-TypeScript  
-Deno  
-Julia  
+* Python  
+  * NumPy
+  * SciPy  
+  * Pandas  
+  * Scikit-Learn  
+* Rust  
+* TypeScript  
+* Deno  
+* Julia  
 
 
