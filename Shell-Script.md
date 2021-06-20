@@ -2,7 +2,7 @@
 |--|--|--|--|--|--|--|  
 |PowerShell|PowerShell|Bash|Bash|Bash|Bash|Z Shell|  
 
-reference:  
+* reference:  
 [Cisco UCS PowerTool Suite][1]  
 [Chapter: Install Cisco UCS PowerTool Suite][2]  
 [The PowerShell API][3]  
