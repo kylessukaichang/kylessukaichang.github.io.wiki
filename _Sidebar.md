@@ -3,7 +3,7 @@
 [Shell Script](Shell-Script)  
 [Virtualization](Virtualization)  
 [Computer Language](Computer-Language)  
-[Cryptocurrency](Cryptocurrency)
+[Cryptocurrency](Cryptocurrency)  
 [Miscellaneous](Miscellaneous)  
   
 [Archive](Archive-2021-05-30)  
