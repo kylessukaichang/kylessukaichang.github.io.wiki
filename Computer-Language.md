@@ -4,6 +4,7 @@
   * SciPy  
   * Pandas  
   * Scikit-Learn  
+* R  
 * Rust  
 * TypeScript  
 * Deno  
