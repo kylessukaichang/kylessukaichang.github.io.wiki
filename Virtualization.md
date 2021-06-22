@@ -1,4 +1,4 @@
-|Host|Hyper-V|[VMware][4]|[VirtualBox][5]|KVM|
+|Host|[Hyper-V][6]|[VMware][4]|[VirtualBox][5]|KVM|
 |--|--|--|--|--|
 |Windows|[Windows][1]<br/>[Ubuntu][2]||||
 |Ubuntu||[Windows][3]|||
@@ -12,3 +12,4 @@
 [3]:<Ubuntu-VMware-Windows> 
 [4]:<VMware>  
 [5]:<VirtualBox>  
+[6]:<Hyper-V>
