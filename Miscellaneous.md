@@ -4,6 +4,8 @@
   * Integrated Graphics Processing Unit  
     * Intel
       * [Encode and Decode Capabilities for 7th Generation Intel® Core™ Processors and Newer][5]  
+        * |Processor Graphics|JPEG|MJPEG|MPEG-2 (H.262)|MPEG-4|AVC1 (H.264)8-bit 4K|MVC (H.265)|HEVC1,2(H.265)8 bit 4:2:0|HEVC1,2(H.265)10 bit 4:2:0|HEVC
+(H.265) 12 bit|VC1|VP8|VP9 8 bit 4:2:0|VP9 10 bit 4:2:0|VP9 12 bit|AV1|
   * Discrete Graphics Processing Unit
 * [DRAM][3]  
 * [HDCP][4]
