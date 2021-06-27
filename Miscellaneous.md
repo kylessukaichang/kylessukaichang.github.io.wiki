@@ -4,6 +4,7 @@
   * Integrated Graphics Processing Unit  
     * Intel
       * [Encode and Decode Capabilities for 7th Generation Intel® Core™ Processors and Newer][5]  
+
 |a|n|  
 |---|---|  
 |1|2|  
