@@ -4,9 +4,9 @@
   * Integrated Graphics Processing Unit  
     * Intel
       * [Encode and Decode Capabilities for 7th Generation Intel® Core™ Processors and Newer][5]  
-|||
-|---|---|
-|||
+|||  
+|---|---|  
+|||  
   * Discrete Graphics Processing Unit
 * [DRAM][3]  
 * [HDCP][4]
