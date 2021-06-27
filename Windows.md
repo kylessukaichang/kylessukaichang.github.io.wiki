@@ -1,10 +1,16 @@
-* [Compare Windows 10 editions](https://www.microsoft.com/en-us/windowsforbusiness/compare)  
-  * Windows 10 Home  
-  * Windows 10 Pro  
-  * Windows 10 Pro for Workstations  
-  * Windows 10 Enterprise  
+* Windows  
+  * Windows 10
+    * [Compare Windows 10 editions](https://www.microsoft.com/en-us/windowsforbusiness/compare)  
+      * Windows 10 Home  
+      * Windows 10 Pro  
+      * Windows 10 Pro for Workstations  
+      * Windows 10 Enterprise  
+  * Windows 11
+    * [Windows 11: List of Intel, AMD and Qualcomm Processors Compatible and Official Minimum System Requirements][1]   
 * Microsoft Evaluation Center
   * [Windows products & resources](https://www.microsoft.com/en-us/evalcenter/evaluate-windows-10-enterprise)  
   * [Windows Server products & resources](https://www.microsoft.com/en-us/evalcenter/evaluate-windows-server)  
   
-[Archive](Archive-2021-05-30-Windows)  
+[Archive](Archive-2021-05-30-Windows)   
+
+[1]:<https://www.mysmartprice.com/gear/windows-11-compatible-processors-hardware-requirements/>
