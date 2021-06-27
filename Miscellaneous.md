@@ -7,6 +7,7 @@
 |a|n|  
 |---|---|  
 |1|2|  
+
   * Discrete Graphics Processing Unit
 * [DRAM][3]  
 * [HDCP][4]
