@@ -7,6 +7,8 @@
       * Windows 10 Enterprise  
   * Windows 11
     * [Windows 11: List of Intel, AMD and Qualcomm Processors Compatible and Official Minimum System Requirements][1]   
+* Windows Server
+  * [Failover Cluster](Failover-Cluster)
 * Microsoft Evaluation Center
   * [Windows products & resources](https://www.microsoft.com/en-us/evalcenter/evaluate-windows-10-enterprise)  
   * [Windows Server products & resources](https://www.microsoft.com/en-us/evalcenter/evaluate-windows-server)  
