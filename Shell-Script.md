@@ -12,7 +12,8 @@
     * [PowerShell Gallery][4]  
   * VMware  
     * [用PowerCLI命令列介面 高效率管理vSphere環境][6]  
-    * [VMware {code}][7]
+    * [VMware {code}][7]  
+    * [VMware PowerCLI Cmdlets by Product][8]
 
 * Alternative  
   * [Microsoft Power Automate][5]  
@@ -24,3 +25,4 @@
 [5]:<https://flow.microsoft.com/en-us/> 
 [6]:<https://www.netadmin.com.tw/netadmin/zh-tw/feature/137CB22F74514490B4C7EE497CFE547A>  
 [7]:<https://code.vmware.com/home>  
+[8]:<https://developer.vmware.com/docs/powercli/latest/products/>
