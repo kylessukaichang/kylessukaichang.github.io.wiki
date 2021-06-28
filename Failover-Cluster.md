@@ -2,7 +2,8 @@
   * [System Center Virtual Machine Manager (VMM)][4]  
   * virtual machine (VM) template  
     1. To create a vm, to install windows, and to update.
-    2. To run Sysprep from C:WindowsSystem32Sysprep folder, to select the option to Generalize, and to select Shutdown from the drop down menu.  
+    2. Sysprep (Generalize) a Windows installation  
+       1. To run Sysprep from C:WindowsSystem32Sysprep folder, to select the option to Generalize, and to select Shutdown from the drop down menu.  
     3. To export the VM.
     4. To create new VM without the disks, to Attach a virtual hard disk later. 
     5. To copy template vm, to rename as the default vm, and to move to the default vm folder. 
@@ -15,3 +16,4 @@
 [2]:<https://www.taamneh.com/2017/01/28/nested-virtualized-windows-server-2016-hyper-v-cluster-lab-scenario-1/>
 [3]:<https://www.taamneh.com/2017/01/30/nested-virtualized-windows-server-2016-hyper-v-cluster-lab-scenario-2/>  
 [4]:<https://docs.microsoft.com/en-us/system-center/orchestrator/integration-pack-for-virtual-machine-manager?view=sc-orch-2019>  
+[5]:<>
