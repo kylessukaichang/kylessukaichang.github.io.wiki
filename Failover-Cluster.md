@@ -3,7 +3,9 @@
   * virtual machine (VM) template  
     1. To create a vm, to install windows, and to update.
     2. Sysprep (Generalize) a Windows installation  
-       1. To run Sysprep from C:WindowsSystem32Sysprep folder, to select the option to Generalize, and to select Shutdown from the drop down menu.  
+       1. To run Sysprep from C:WindowsSystem32Sysprep folder
+       2. to select the option to Generalize
+       3. to select Shutdown from the drop down menu.  
     3. To export the VM.
     4. To create new VM without the disks, to Attach a virtual hard disk later. 
     5. To copy template vm, to rename as the default vm, and to move to the default vm folder. 
