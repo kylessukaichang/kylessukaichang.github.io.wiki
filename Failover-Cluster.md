@@ -2,7 +2,7 @@
   * [System Center Virtual Machine Manager (VMM)][4]  
   * virtual machine (VM) template  
     1. To create a vm, to install windows, and to update.
-    2. Sysprep (Generalize) a Windows installation  
+    2. [Sysprep (Generalize) a Windows installation][5]  
        1. To run Sysprep from C:WindowsSystem32Sysprep folder
        2. to select the option to Generalize
        3. to select Shutdown from the drop down menu.  
@@ -18,4 +18,4 @@
 [2]:<https://www.taamneh.com/2017/01/28/nested-virtualized-windows-server-2016-hyper-v-cluster-lab-scenario-1/>
 [3]:<https://www.taamneh.com/2017/01/30/nested-virtualized-windows-server-2016-hyper-v-cluster-lab-scenario-2/>  
 [4]:<https://docs.microsoft.com/en-us/system-center/orchestrator/integration-pack-for-virtual-machine-manager?view=sc-orch-2019>  
-[5]:<>
+[5]:<https://docs.microsoft.com/en-us/windows-hardware/manufacture/desktop/sysprep--generalize--a-windows-installation>  
