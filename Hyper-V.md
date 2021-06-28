@@ -1,5 +1,5 @@
 [實作Hyper-V巢狀虛擬化　測試研發效率大提升][1]  
-(deprecated)[Microsoft Virtual Machine Converter][2]  
+[Microsoft Virtual Machine Converter][2](deprecated)  
 [Hyper-V: Top Free Programs][3]  
 [開機至虛擬硬碟：將 VHDX 或 VHD 新增至開機功能表][4]
 
