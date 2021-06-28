@@ -6,7 +6,9 @@
   * .vmdk
     * This is a virtual disk file, which stores the contents of the virtual machine's hard disk drive.
   * .vmx
-    * This is the primary configuration file, which stores settings chosen in the New Virtual Machine Wizard or virtual machine settings editor. 
+    * This is the primary configuration file, which stores settings chosen in the New Virtual Machine Wizard or virtual machine settings editor.  
+* [Download a Virtual Appliance in Workstation Player][3]  
 
 [1]:<https://blog.csdn.net/blog_szhao/article/details/42553201>
-[2]:<https://www.vmware.com/support/ws55/doc/ws_learning_files_in_a_vm.html>
+[2]:<https://www.vmware.com/support/ws55/doc/ws_learning_files_in_a_vm.html>  
+[3]:<https://docs.vmware.com/en/VMware-Workstation-Player-for-Windows/16.0/com.vmware.player.win.using.doc/GUID-24DD2187-AA37-4D14-A5F8-32D31648E0C4.html>
