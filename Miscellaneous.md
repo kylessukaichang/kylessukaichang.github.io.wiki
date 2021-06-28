@@ -13,7 +13,8 @@
   * Integrated Graphics Processing Unit  
   * Discrete Graphics Processing Unit
 * [DRAM][3]  
-* [HDCP][4]
+* [HDCP][4]  
+* [SAN v.s NAS](https://www.vmware.com/tw/topics/glossary/content/storage-area-network-san.html)  
 
 [1]:<vim>
 [2]:<CPU>  
