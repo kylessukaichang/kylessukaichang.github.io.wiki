@@ -1,23 +1,26 @@
 * [vim][1]  
-* [CPU][2]  
-* GPU
-  * Intel
-    * [Encode and Decode Capabilities for 7th Generation Intel® Core™ Processors and Newer][5]  
-      * AV1  
-        * Decode Only
-          * Intel® Iris® Xe MAX Graphics
-          * 11th Generation Intel® Core™ Processors
-            * Intel® Iris® Xe Graphics  
-            * Intel® UHD Graphics for 11th Gen  
-            * Intel® UHD Graphics 750  
-  * Integrated Graphics Processing Unit  
-  * Discrete Graphics Processing Unit
-* [DRAM][3]  
+* [Device](Device)
+* Part
+* Component
+  * [CPU][2]  
+  * GPU
+    * Intel
+      * [Encode and Decode Capabilities for 7th Generation Intel® Core™ Processors and Newer][5]  
+        * AV1  
+          * Decode Only
+            * Intel® Iris® Xe MAX Graphics
+            * 11th Generation Intel® Core™ Processors
+              * Intel® Iris® Xe Graphics  
+              * Intel® UHD Graphics for 11th Gen  
+              * Intel® UHD Graphics 750  
+    * Integrated Graphics Processing Unit  
+    * Discrete Graphics Processing Unit
+  * [DRAM][3]  
 * DRM
   * [Why can’t I watch Netflix in Ultra HD on my Chrome browser?][6]
   * [HDCP][4]  
 * [SAN v.s NAS](https://www.vmware.com/tw/topics/glossary/content/storage-area-network-san.html)  
-* [Device](Device)
+
 
 [1]:<vim>
 [2]:<CPU>  
