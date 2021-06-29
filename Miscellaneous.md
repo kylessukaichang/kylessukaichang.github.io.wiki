@@ -12,6 +12,7 @@
   * [【產業研究】企業儲存架構--DAS、NAS與SAN簡介][9]  
   * [DAS/NAS/SAN][10]  
   * [資料儲存架構介紹 (DAS、NAS、SAN、Snapshot、AST)][11]
+  * [SAN Data Storage Solutions for Enterprises][12]
 
 
 [1]:<vim>
@@ -22,3 +23,4 @@
 [9]:<https://www.pczone.com.tw/vbb3/archive/t-29813.html>  
 [10]:<https://sites.google.com/site/s9728004/wang-lu-guan-nian/das-nas-san>  
 [11]:<https://home.gamer.com.tw/creationDetail.php?sn=4224169>
+[12]:<https://saitechincorporated.com/enterprise-san-storage-solutions/>
