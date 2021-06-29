@@ -15,7 +15,5 @@
 [1]:<https://www.benq.com/zh-tw/knowledge-center/technology/console-game-4k-tv-recommend-from-cool3c.html>  
 [2]:<https://web.archive.org/web/20111110233016/http://hihd.pts.org.tw/faq.php#q2>  
 [3]:<https://www.gechic.com/tw/how-to-select-a-monitor-based-on-demand-performance/>
-[4]:<https://en.wikipedia.org/wiki/Intel_Graphics_Technology>  
 [5]:<https://benevo.pixnet.net/blog/post/36570101>  
 [6]:<https://anly1111.pixnet.net/blog/post/341061288>
-[7]:<https://downloads.dell.com/manuals/all-products/esuprt_laptop/esuprt_inspiron_laptop/inspiron-14-5458-laptop_reference%20guide_zh-hk.pdf>
