@@ -12,3 +12,7 @@
   * Integrated Graphics Processing Unit  
   * Discrete Graphics Processing Unit
 * [DRAM][3]  
+
+[2]:<CPU>  
+[3]:<DRAM>
+[5]:<https://software.intel.com/content/www/us/en/develop/articles/encode-and-decode-capabilities-for-7th-generation-intel-core-processors-and-newer.html>
