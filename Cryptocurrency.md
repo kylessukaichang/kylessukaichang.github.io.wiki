@@ -1,3 +1,3 @@
 * Bitcoin
 * [Ether](Ether)
-* Chia Coin
+* [Chia Coin](Chia-Coin)
