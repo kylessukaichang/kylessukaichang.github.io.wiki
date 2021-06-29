@@ -2,7 +2,7 @@
 * [市面上有所謂1080i、720p、1080p等規格是什麼意思？][2]  
 * [挑選高CP螢幕看這些關鍵，破解5大高規格的都市傳說！][3]  
 * [Intel Graphics Technology][4]
-  * |Computer|CPU|Code Name|Graphics|New Feature|
+  * |Device|CPU|Code Name|Graphics|New Feature|
     |---|---|---|---|---|  
     |Surface Go|Pentium Gold 4415y|Kaby Lake|UHD Graphics 615|speed increases, support for 4K UHD "premium" (DRM encoded) streaming services, media engine with full hardware acceleration of 8- and 10-bit HEVC and VP9 decode|
     |Surface Go2|Pentium Gold 4425y|Kaby Lake Refresh / Amber Lake / Coffee Lake / Coffee Lake Refresh / Whiskey Lake / Comet Lake|UHD Graphics 625|HDCP 2.2 support|
