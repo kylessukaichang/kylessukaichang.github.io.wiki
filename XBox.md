@@ -4,7 +4,7 @@
 * [Intel Graphics Technology][4]
   * |Device|CPU|Code Name|Graphics|New Feature|
     |---|---|---|---|---|  
-    ||Celeron 3205u|Westmere|Gen5 HD Graphice|decode a H264 1080p video at up to 40 fps|
+    |[Dell Inspiron 5458]|Celeron 3205u|Westmere|Gen5 HD Graphice|decode a H264 1080p video at up to 40 fps|
     |Surface Go|Pentium Gold 4415y|Kaby Lake|UHD Graphics 615|speed increases, support for 4K UHD "premium" (DRM encoded) streaming services, media engine with full hardware acceleration of 8- and 10-bit HEVC and VP9 decode|
     |Surface Go2|Pentium Gold 4425y|Kaby Lake Refresh / Amber Lake / Coffee Lake / Coffee Lake Refresh / Whiskey Lake / Comet Lake|UHD Graphics 625|HDCP 2.2 support|  
     |Dell Precision 3650 Tower|i7-11700|Rocket Lake|UHD Graphics 750|to decode av1|
@@ -26,3 +26,4 @@
 [4]:<https://en.wikipedia.org/wiki/Intel_Graphics_Technology>  
 [5]:<https://benevo.pixnet.net/blog/post/36570101>  
 [6]:<https://anly1111.pixnet.net/blog/post/341061288>
+[7]:<https://downloads.dell.com/manuals/all-products/esuprt_laptop/esuprt_inspiron_laptop/inspiron-14-5458-laptop_reference%20guide_zh-hk.pdf>
