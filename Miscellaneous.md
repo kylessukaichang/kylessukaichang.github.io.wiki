@@ -9,7 +9,7 @@
 * Storage
   * [SAN v.s NAS][7]
   * [NAS vs. SAN vs. DAS: Which Is Right for You?][8]
-  * [產業研究】企業儲存架構--DAS、NAS與SAN簡介][9]
+  * [【產業研究】企業儲存架構--DAS、NAS與SAN簡介][9]
 
 
 [1]:<vim>
