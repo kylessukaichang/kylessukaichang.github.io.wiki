@@ -6,7 +6,7 @@
     |Surface Go2|Pentium Gold 4425y|Kaby Lake Refresh / Amber Lake / Coffee Lake / Coffee Lake Refresh / Whiskey Lake / Comet Lake|UHD Graphics 625|HDCP 2.2 support|  
     |Dell Precision 3650 Tower|i7-11700|Rocket Lake|UHD Graphics 750|to decode av1|
 
-* Xbox(Xbox)
+* [Xbox](Xbox)
 * [Intel Graphics Technology][4]  
 
 [4]:<https://en.wikipedia.org/wiki/Intel_Graphics_Technology>  
