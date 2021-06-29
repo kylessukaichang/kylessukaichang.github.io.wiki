@@ -5,7 +5,8 @@
 * DRM
   * [Why can’t I watch Netflix in Ultra HD on my Chrome browser?][6]
   * [HDCP][4]  
-* [SAN v.s NAS](https://www.vmware.com/tw/topics/glossary/content/storage-area-network-san.html)  
+* [Computer Peripherals](Computer-Peripherals)
+  * [SAN v.s NAS](https://www.vmware.com/tw/topics/glossary/content/storage-area-network-san.html)  
 
 
 [1]:<vim>
