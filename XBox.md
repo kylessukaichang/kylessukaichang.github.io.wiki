@@ -7,10 +7,18 @@
     |Surface Go|Pentium Gold 4415y|Kaby Lake|UHD Graphics 615|speed increases, support for 4K UHD "premium" (DRM encoded) streaming services, media engine with full hardware acceleration of 8- and 10-bit HEVC and VP9 decode|
     |Surface Go2|Pentium Gold 4425y|Kaby Lake Refresh / Amber Lake / Coffee Lake / Coffee Lake Refresh / Whiskey Lake / Comet Lake|UHD Graphics 625|HDCP 2.2 support|  
 
-* [新的HDMI播放器接不上HDMI螢幕，原來是HDCP版本對應不上...][5]
+* HDCP
+  * 版本對應問題
+    * 1.4 vs. 2.2
+      * Scenario
+        * [新的HDMI播放器接不上HDMI螢幕，原來是HDCP版本對應不上...][5]  
+        * [什麼是HDCP 高解析度數位 內容保護][6] 
+      * Solution
+        * 先購買支援HDCP 2.2的螢幕(UHD)，再購買支援HDCP 2.2的線材（HDMI 2.0）與播放裝置。
 
 [1]:<https://www.benq.com/zh-tw/knowledge-center/technology/console-game-4k-tv-recommend-from-cool3c.html>  
 [2]:<https://web.archive.org/web/20111110233016/http://hihd.pts.org.tw/faq.php#q2>  
 [3]:<https://www.gechic.com/tw/how-to-select-a-monitor-based-on-demand-performance/>
 [4]:<https://en.wikipedia.org/wiki/Intel_Graphics_Technology>  
-[5]:<https://benevo.pixnet.net/blog/post/36570101>
+[5]:<https://benevo.pixnet.net/blog/post/36570101>  
+[6]:<https://anly1111.pixnet.net/blog/post/341061288>
