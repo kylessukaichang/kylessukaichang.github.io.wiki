@@ -15,6 +15,8 @@
         * [什麼是HDCP 高解析度數位 內容保護][6] 
       * Solution
         * 先購買支援HDCP 2.2的螢幕(UHD)，再購買支援HDCP 2.2的線材（HDMI 2.0）與播放裝置。
+          * 節省購買轉換器的支出。
+          * 事先確認螢幕是否同時支援HDCP 1.4和2.2。
 
 [1]:<https://www.benq.com/zh-tw/knowledge-center/technology/console-game-4k-tv-recommend-from-cool3c.html>  
 [2]:<https://web.archive.org/web/20111110233016/http://hihd.pts.org.tw/faq.php#q2>  
