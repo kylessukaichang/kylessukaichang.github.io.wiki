@@ -5,9 +5,12 @@
   * |Device|CPU|Code Name|Graphics|New Feature|
     |---|---|---|---|---|  
     |Surface Go|Pentium Gold 4415y|Kaby Lake|UHD Graphics 615|speed increases, support for 4K UHD "premium" (DRM encoded) streaming services, media engine with full hardware acceleration of 8- and 10-bit HEVC and VP9 decode|
-    |Surface Go2|Pentium Gold 4425y|Kaby Lake Refresh / Amber Lake / Coffee Lake / Coffee Lake Refresh / Whiskey Lake / Comet Lake|UHD Graphics 625|HDCP 2.2 support|
+    |Surface Go2|Pentium Gold 4425y|Kaby Lake Refresh / Amber Lake / Coffee Lake / Coffee Lake Refresh / Whiskey Lake / Comet Lake|UHD Graphics 625|HDCP 2.2 support|  
+
+* [新的HDMI播放器接不上HDMI螢幕，原來是HDCP版本對應不上...][5]
 
 [1]:<https://www.benq.com/zh-tw/knowledge-center/technology/console-game-4k-tv-recommend-from-cool3c.html>  
 [2]:<https://web.archive.org/web/20111110233016/http://hihd.pts.org.tw/faq.php#q2>  
 [3]:<https://www.gechic.com/tw/how-to-select-a-monitor-based-on-demand-performance/>
-[4]:<https://en.wikipedia.org/wiki/Intel_Graphics_Technology>
+[4]:<https://en.wikipedia.org/wiki/Intel_Graphics_Technology>  
+[5]:<https://benevo.pixnet.net/blog/post/36570101>
