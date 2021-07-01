@@ -1,4 +1,9 @@
 * Exteranl Hard Drive
+  * Western Digital
+    * WD Elements
+      * WD Elements Portable
+      * WD Elements Desktop 
+      * WD Elements SE
   * WD Elements Portable drive
     * [WD Elements Portable drive review: Large, affordable and versatile][10] 
       * [WD 5TB Elements Portable External Hard Drive HDD, USB 3.0, Compatible with PC, Mac, PS4 & Xbox - WDBU6Y0050BBK-WESN][5]  
