@@ -17,9 +17,3 @@
 [2]:<https://www.chia.net>
 [3]:<https://www.chia.net/faq/>
 [4]:<https://www.chia.net/assets/ChiaGreenPaper.pdf>  
-[5]:<https://www.amazon.com/dp/B07X41PWTY/ref=twister_B08SKFSXMG?_encoding=UTF8&th=1>  
-[6]:<https://www.amazon.com/Sabrent-Aluminum-Switches-Included-HB-PU16/dp/B07KHRLSTT/ref=sr_1_1_sspa?dchild=1&keywords=sabrent+16+port+usb&qid=1625119374&sr=8-1-spons&psc=1&smid=A29Y8OP2GPR7PE&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUExTEpFWU02T1JUMlAmZW5jcnlwdGVkSWQ9QTJVUktYTVM4TEJKRkEmZW5jcnlwdGVkQWRJZD1BMDg3NDU0MTJDOE5HNThWMVlLVEcmd2lkZ2V0TmFtZT1zcF9hdGYmYWN0aW9uPWNsaWNrUmVkaXJlY3QmZG9Ob3RMb2dDbGljaz10cnVl>
-[7]:<https://www.tomshardware.com/reviews/usb-3-uas-turbo,3215.html> 
-[8]:<https://24h.pchome.com.tw/prod/DRAA1V-A900B4H0A?fq=/S/DRAAB6> 
-[9]:<https://www.adata.com/us/consumer/613> 
-[10]:<https://www.cnet.com/reviews/wd-elements-portable-review/>
