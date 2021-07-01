@@ -9,6 +9,7 @@
 
 * [WD 5TB Elements Portable External Hard Drive HDD, USB 3.0, Compatible with PC, Mac, PS4 & Xbox - WDBU6Y0050BBK-WESN][5]  
 * [Sabrent 16-Port USB 3.0 Data HUB and Charger with Individual switches [90 Watts] (HB-PU16)][6]  
+* [Faster USB 3.0 Performance: Examining UASP And Turbo Mode][7]
 
 
 [1]:<https://www.backblaze.com/blog/experimenting-cloud-storage-for-chia-mining/>
@@ -17,3 +18,4 @@
 [4]:<https://www.chia.net/assets/ChiaGreenPaper.pdf>  
 [5]:<https://www.amazon.com/dp/B07X41PWTY/ref=twister_B08SKFSXMG?_encoding=UTF8&th=1>  
 [6]:<https://www.amazon.com/Sabrent-Aluminum-Switches-Included-HB-PU16/dp/B07KHRLSTT/ref=sr_1_1_sspa?dchild=1&keywords=sabrent+16+port+usb&qid=1625119374&sr=8-1-spons&psc=1&smid=A29Y8OP2GPR7PE&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUExTEpFWU02T1JUMlAmZW5jcnlwdGVkSWQ9QTJVUktYTVM4TEJKRkEmZW5jcnlwdGVkQWRJZD1BMDg3NDU0MTJDOE5HNThWMVlLVEcmd2lkZ2V0TmFtZT1zcF9hdGYmYWN0aW9uPWNsaWNrUmVkaXJlY3QmZG9Ob3RMb2dDbGljaz10cnVl>
+[7]:<https://www.tomshardware.com/reviews/usb-3-uas-turbo,3215.html>
