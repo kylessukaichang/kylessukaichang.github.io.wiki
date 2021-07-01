@@ -6,4 +6,4 @@
   5. service httpd start
   6. Firewall
   7. /etc/selinux/config/  
-     SELINUX = disabled
+       SELINUX = disabled
