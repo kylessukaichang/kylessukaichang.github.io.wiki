@@ -1,6 +1,6 @@
 * Exteranl Hard Drive
   * Western Digital
-    * WD Elements  
+    * [WD Elements][12]
       * [WD Elements Portable uses USB Mini cables and WD Elements Portable SE uses USB micro cables][11]
       * WD Elements Portable
       * WD Elements Desktop 
@@ -21,4 +21,5 @@
 [8]:<https://24h.pchome.com.tw/prod/DRAA1V-A900B4H0A?fq=/S/DRAAB6> 
 [9]:<https://www.adata.com/us/consumer/613> 
 [10]:<https://www.cnet.com/reviews/wd-elements-portable-review/>
-[11]:<https://support-en.wd.com/app/answers/detail/a_id/5587>
+[11]:<https://support-en.wd.com/app/answers/detail/a_id/5587>  
+[12]:<https://support-en.wd.com/app/products/product-detail/p/262>
