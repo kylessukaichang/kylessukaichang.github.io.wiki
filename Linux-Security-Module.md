@@ -1,7 +1,7 @@
 [Linux Security Module Usage][1]  
 |Security Module|Distribution|
 |---|---|
-|AppArmor|<li><ul>Ubuntu</ul><ul>SUSE</ul><li>|
+|AppArmor|<ul><li>Ubuntu</li><li>SUSE</li></ul>|
 |LoadPin||
 |SELinux|RHEL|
 |Smack||
