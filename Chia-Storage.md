@@ -10,7 +10,7 @@
       * WD Elements Desktop 
       * WD Elements SE
   * ADATA
-    * [ADATA HM800 External Hard Drive][9]
+    * [HM800 External Hard Drive][9]
       * [ADATA威剛 HM800 6TB 3.5吋外接硬碟][8]
 * USB Hub
   * [Sabrent 16-Port USB 3.0 Data HUB and Charger with Individual switches [90 Watts] (HB-PU16)][6]  
