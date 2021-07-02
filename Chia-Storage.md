@@ -12,7 +12,8 @@
   * ADATA
     * [HM800 External Hard Drive][9]
       * [ADATA威剛 HM800 6TB 3.5吋外接硬碟][8]
-* USB Hub
+* USB Hub  
+  * [Using USB 3.1’S Multiple INs To Reach 10 Gbps Data Rates][15]  
   * [Sabrent 16-Port USB 3.0 Data HUB and Charger with Individual switches [90 Watts] (HB-PU16)][6]  
 * Additional  
   * [Faster USB 3.0 Performance: Examining UASP And Turbo Mode][7]  
@@ -26,4 +27,5 @@
 [11]:<https://support-en.wd.com/app/answers/detail/a_id/5587>  
 [12]:<https://support-en.wd.com/app/products/product-detail/p/262>  
 [13]:<https://3edition.com/how-to/214>
-[14]:<https://www.wikiwand.com/zh-tw/USB>
+[14]:<https://www.wikiwand.com/zh-tw/USB>  
+[15]:<https://semiengineering.com/using-usb-3-1s-multiple-ins-to-reach-10-gbps-data-rates/>
