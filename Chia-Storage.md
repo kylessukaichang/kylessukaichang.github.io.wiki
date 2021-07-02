@@ -11,9 +11,12 @@
       * WD Elements Desktop  
     * WD Red
       * [WD推出Red Plus系列硬碟，主打CMR記錄技術][18]  
-      * WD Red
-      * WD Red Plus
-      * WD Red Pro
+      * WD Red  
+        * SMR（Shingled Magnetic Recording，疊瓦式磁紀錄）
+      * WD Red Plus 
+        * CMR（Conventional Magnetic Recording，傳統式磁紀錄）
+      * WD Red Pro 
+        * CMR（Conventional Magnetic Recording，傳統式磁紀錄）
   * ADATA
     * [HM800 External Hard Drive][9]
       * [ADATA威剛 HM800 6TB 3.5吋外接硬碟][8]
