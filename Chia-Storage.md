@@ -8,7 +8,12 @@
       * WD Elements Portable
         * [WD Elements Portable drive review: Large, affordable and versatile][10] 
           * [WD 5TB Elements Portable External Hard Drive HDD, USB 3.0, Compatible with PC, Mac, PS4 & Xbox - WDBU6Y0050BBK-WESN][5] 
-      * WD Elements Desktop 
+      * WD Elements Desktop  
+    * WD Red
+      * [WD推出Red Plus系列硬碟，主打CMR記錄技術][18]  
+      * WD Red
+      * WD Red Plus
+      * WD Red Pro
   * ADATA
     * [HM800 External Hard Drive][9]
       * [ADATA威剛 HM800 6TB 3.5吋外接硬碟][8]
@@ -32,4 +37,5 @@
 [14]:<https://www.wikiwand.com/zh-tw/USB>  
 [15]:<https://semiengineering.com/using-usb-3-1s-multiple-ins-to-reach-10-gbps-data-rates/>  
 [16]:<https://www.akitio.com/information-center/achieve-best-transfer-speeds-external-drives>  
-[17]:<https://www.synopsys.com/designware-ip/technical-bulletin/achieving-10-gbps.html>
+[17]:<https://www.synopsys.com/designware-ip/technical-bulletin/achieving-10-gbps.html>  
+[18]:<https://www.techbang.com/posts/79476-wd-launches-red-plus-series-of-hard-drives-featuring-cmr-recording-technology>
