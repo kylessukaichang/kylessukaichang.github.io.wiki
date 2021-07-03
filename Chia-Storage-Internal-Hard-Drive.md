@@ -16,6 +16,6 @@
       * WD Red Pro 
         * CMR（Conventional Magnetic Recording，傳統式磁紀錄）  　
         * 7200 rpm 
-        * NAS: 24 bays
+        * NAS: larger 24 bays
 
 [18]:<https://www.techbang.com/posts/79476-wd-launches-red-plus-series-of-hard-drives-featuring-cmr-recording-technology>
