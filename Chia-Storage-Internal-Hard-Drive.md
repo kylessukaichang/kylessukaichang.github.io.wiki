@@ -9,8 +9,13 @@
         * Acoutstics(dBA)　　　
           * Idle:23
           * Seek(Average):27
-      * WD Red Plus 
-        [Western Digital Changes Its Reported Drive Speeds to Reflect Reality][19]
+      * WD Red Plus  
+        * [Western Digital Changes Its Reported Drive Speeds to Reflect Reality][19]  
+          * 5400 RPM class vs. 7200 RPM  
+            * 8 TByte: WD80EFBX (-68AZZN0) instead of WD80EFAX (-68KNBN0)
+            * 10 TByte: WD101EFBX (-68B0AN0) instead of WD101EFAX (-68LDBN0)
+            * 12 Tbytes: WD120EFBX (-68B0EN0) instead of WD120EFAX (-68UNTN0)
+            * 14 TByte: WD140EFGX (-68B0GN0) instead of WD140EFFX (-68VBXN0)
         * CMR（Conventional Magnetic Recording，傳統式磁紀錄）  
         * 5400 rpm  
         * NAS: 9~24 bays
