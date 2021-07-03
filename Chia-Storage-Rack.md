@@ -2,8 +2,8 @@
   * 美商維達  
     [minercase DISKCASE Chia主機殼][26]  
 * Sata 3.5" to USB  
-  * Neeyer  
-    [SATA to USB 3.0][2]
+  * Neeyer
+    * [SATA to USB 3.0][2]
   * Unitek
     * [SATA to USB 3.0, Include 12V/2A Power Adapter][1]  
       * 體積小
