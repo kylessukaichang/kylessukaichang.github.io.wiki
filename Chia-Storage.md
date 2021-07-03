@@ -1,7 +1,7 @@
 * [NAS](Chia-Storage-NAS)
 * [Rack](Chia-Storage-Rack)
 * [Exteranl Hard Drive](Chia-Storage-Exteranl-Hard-Drive)
-* [Internal Hard Drive](Chia-Internal-Hard-Drive) 
+* [Internal Hard Drive](Chia-Storage-Internal-Hard-Drive) 
 * USB Hub  
   * Sabrent
     * [16-Port USB 3.0 Data HUB and Charger with Individual switches [90 Watts] (HB-PU16)][6]  
