@@ -3,7 +3,8 @@
     [minercase DISKCASE Chia主機殼][26]  
 * Sata to USB 
   * Unitek
-    * [SATA to USB 3.0, Include 12V/2A Power Adapter][1]
+    * [SATA to USB 3.0, Include 12V/2A Power Adapter][1]  
+      * 體積小
   * 台灣霓虹 
     * [SATA轉USB3.0硬碟傳輸線][21]
       * 附12V2A電源線
