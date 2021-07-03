@@ -39,7 +39,9 @@
       * WD Elements Portable
         * [WD Elements Portable drive review: Large, affordable and versatile][10] 
           * [WD 5TB Elements Portable External Hard Drive HDD, USB 3.0, Compatible with PC, Mac, PS4 & Xbox - WDBU6Y0050BBK-WESN][5] 
-      * WD Elements Desktop  
+      * WD Elements Desktop
+* Internal Hard Drive
+  * Western Digital  
     * WD Red
       * [WD推出Red Plus系列硬碟，主打CMR記錄技術][18]  
       * WD Red  
