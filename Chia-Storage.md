@@ -1,3 +1,10 @@
+* NAS
+  * asustor 
+    * [AS1102T][20]
+      * 7*24
+      * noise
+        * standby: 19 decibels
+        * operation: 32 decibels
 * Exteranl Hard Drive
   * Western Digital  
     * [WD® SATA 3.5-inch Form Factor Mounting and Screw Locations and Depths][19]  
@@ -54,3 +61,4 @@
 [17]:<https://www.synopsys.com/designware-ip/technical-bulletin/achieving-10-gbps.html>  
 [18]:<https://www.techbang.com/posts/79476-wd-launches-red-plus-series-of-hard-drives-featuring-cmr-recording-technology>  
 [19]:<https://support.wdc.com/images/kb/2579-771970-A02.pdf>
+[20]:<https://www.asustor.com/en-gb/product?p_id=70>
