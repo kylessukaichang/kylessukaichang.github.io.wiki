@@ -10,6 +10,7 @@
           * Idle:23
           * Seek(Average):27
       * WD Red Plus 
+        [Western Digital Changes Its Reported Drive Speeds to Reflect Reality][19]
         * CMR（Conventional Magnetic Recording，傳統式磁紀錄）  
         * 5400 rpm  
         * NAS: 9~24 bays
@@ -18,4 +19,5 @@
         * 7200 rpm 
         * NAS: larger 24 bays
 
-[18]:<https://www.techbang.com/posts/79476-wd-launches-red-plus-series-of-hard-drives-featuring-cmr-recording-technology>
+[18]:<https://www.techbang.com/posts/79476-wd-launches-red-plus-series-of-hard-drives-featuring-cmr-recording-technology>  
+[19]:<https://www.extremetech.com/extreme/317327-western-digital-changes-its-reported-drive-speeds-to-reflect-reality>
