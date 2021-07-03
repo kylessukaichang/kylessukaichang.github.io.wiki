@@ -7,7 +7,8 @@
         * operation: 32 decibels  
         * Maximum Raw Capacity with Expansion Units: 180 TB  (18 TB HDD X 10, Capacity may vary by RAID types)
       * Expansion Unit
-        * [AS6004U][22]
+        * [AS6004U][22]  
+          * Maximum Internal Raw Capacity: 64 TB  (16 TB HDD X 4, Capacity may vary by RAID types)
 * Rack
   * [][]
   * 台灣霓虹 
