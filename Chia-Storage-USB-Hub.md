@@ -1,0 +1,6 @@
+* Sabrent
+  * [16-Port USB 3.0 Data HUB and Charger with Individual switches [90 Watts] (HB-PU16)][6]  
+  * [4-Port USB-C to USB 3.0 Mini Portable Hub][25] 
+
+[6]:<https://www.amazon.com/Sabrent-Aluminum-Switches-Included-HB-PU16/dp/B07KHRLSTT/ref=sr_1_1_sspa?dchild=1&keywords=sabrent+16+port+usb&qid=1625119374&sr=8-1-spons&psc=1&smid=A29Y8OP2GPR7PE&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUExTEpFWU02T1JUMlAmZW5jcnlwdGVkSWQ9QTJVUktYTVM4TEJKRkEmZW5jcnlwdGVkQWRJZD1BMDg3NDU0MTJDOE5HNThWMVlLVEcmd2lkZ2V0TmFtZT1zcF9hdGYmYWN0aW9uPWNsaWNrUmVkaXJlY3QmZG9Ob3RMb2dDbGljaz10cnVl>
+[25]:<https://www.amazon.com/Sabrent-4-Port-Portable-Smallest-HB-MNCB/dp/B078JZQD7R/ref=sr_1_7?dchild=1&keywords=sabrent+4+port+hub&qid=1625284011&sr=8-7>
