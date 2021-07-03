@@ -1,23 +1,7 @@
 * [NAS](Chia-Storage-NAS)
 * [Rack](Chia-Storage-Rack)
 * [Exteranl Hard Drive](Chia-Storage-Exteranl-Hard-Drive)
-* Internal Hard Drive
-  * Western Digital  
-    * WD Red
-      * [WD推出Red Plus系列硬碟，主打CMR記錄技術][18]  
-      * WD Red  
-        * SMR（Shingled Magnetic Recording，疊瓦式磁紀錄）  
-        * 5400 rpm
-        * Power: 12VDC ±5% (A peak:1.75)
-        * Acoutstics(dBA)　　　
-          * Idle:23
-          * Seek(Average):27
-      * WD Red Plus 
-        * CMR（Conventional Magnetic Recording，傳統式磁紀錄）  
-        * 5400 rpm  
-      * WD Red Pro 
-        * CMR（Conventional Magnetic Recording，傳統式磁紀錄）  　
-        * 7200 rpm  
+* [Internal Hard Drive](Chia-Internal-Hard-Drive) 
 * USB Hub  
   * Sabrent
     * [16-Port USB 3.0 Data HUB and Charger with Individual switches [90 Watts] (HB-PU16)][6]  
