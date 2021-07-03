@@ -2,15 +2,6 @@
     * [WD® SATA 3.5-inch Form Factor Mounting and Screw Locations and Depths][19]  
     * [WD Elements][12]
       * [WD Elements Portable uses USB Mini cables and WD Elements Portable SE uses USB micro cables][11]  
-        * [USB 種類總整理，一篇看完標準與歷史][13]  
-        * [USB][14]  
-          * HCD (Host Controller Driver)
-            * OHCI
-            * UHCI
-            * EHCI
-          * Transport Protocol
-            * BOT
-            * UASP
       * WD Elements SE（Early Products）
       * WD Elements Portable
         * [WD Elements Portable drive review: Large, affordable and versatile][10] 
@@ -25,7 +16,5 @@
 [9]:<https://www.adata.com/us/consumer/613> 
 [10]:<https://www.cnet.com/reviews/wd-elements-portable-review/>
 [11]:<https://support-en.wd.com/app/answers/detail/a_id/5587>  
-[12]:<https://support-en.wd.com/app/products/product-detail/p/262>  
-[13]:<https://3edition.com/how-to/214>
-[14]:<https://www.wikiwand.com/zh-tw/USB>  
+[12]:<https://support-en.wd.com/app/products/product-detail/p/262>    
 [19]:<https://support.wdc.com/images/kb/2579-771970-A02.pdf>
