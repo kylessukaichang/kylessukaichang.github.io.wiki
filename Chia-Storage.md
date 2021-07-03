@@ -39,7 +39,10 @@
       * WD Elements Portable
         * [WD Elements Portable drive review: Large, affordable and versatile][10] 
           * [WD 5TB Elements Portable External Hard Drive HDD, USB 3.0, Compatible with PC, Mac, PS4 & Xbox - WDBU6Y0050BBK-WESN][5] 
-      * WD Elements Desktop
+      * WD Elements Desktop  
+  * ADATA
+    * [HM800 External Hard Drive][9]
+      * [ADATA威剛 HM800 6TB 3.5吋外接硬碟][8]
 * Internal Hard Drive
   * Western Digital  
     * WD Red
@@ -57,9 +60,6 @@
       * WD Red Pro 
         * CMR（Conventional Magnetic Recording，傳統式磁紀錄）  　
         * 7200 rpm  
-  * ADATA
-    * [HM800 External Hard Drive][9]
-      * [ADATA威剛 HM800 6TB 3.5吋外接硬碟][8]
 * USB Hub  
   * [Using USB 3.1’S Multiple INs To Reach 10 Gbps Data Rates][15]  
     * [Achieving 10 Gbps Data Rates in USB 3.1 Using Multiple INs and Hub Payload Buffering][17]
