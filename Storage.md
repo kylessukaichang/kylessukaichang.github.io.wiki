@@ -1,2 +1,2 @@
 * [USB](USB)  
-* [Architecture][Storage-Architecture]
+* [Architecture](Storage-Architecture)
