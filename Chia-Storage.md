@@ -70,10 +70,9 @@
 [17]:<https://www.synopsys.com/designware-ip/technical-bulletin/achieving-10-gbps.html>  
 [18]:<https://www.techbang.com/posts/79476-wd-launches-red-plus-series-of-hard-drives-featuring-cmr-recording-technology>  
 [19]:<https://support.wdc.com/images/kb/2579-771970-A02.pdf>
-[20]:<https://www.asustor.com/en-gb/product?p_id=70>  
+
 [21]:<https://24h.pchome.com.tw/prod/DCACQH-A9009T6QT> 
-[22]:<https://www.asustor.com/product/AS6004U>  
-[23]:<https://www.asustor.com/product/spec?p_id=71>
+
 [24]:<https://resources.pcb.cadence.com/blog/2020-what-are-the-maximum-power-output-and-data-transfer-rates-for-the-usb-standards#:~:text=Also%2C%20with%20a%20USB%203.0%2C%20it%20can%20provide,mA%20or%201.5A%2C%20which%20translates%20into%207.5%20watts.>  
-[25]:<https://shop.westerndigital.com/en-us/products/network-attached-storage/wd-my-cloud-expert-series-ex2-ultra#WDBVBZ0000NCH-NESN>  
+ 
 [26]:<https://24h.pchome.com.tw/prod/DRAE4J-A900BI76K?fq=/S/DRAEDN>
