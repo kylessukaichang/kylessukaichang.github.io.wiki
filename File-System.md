@@ -4,5 +4,7 @@
 
 
 [轉換文件係統NTFS – > EXT4？][1]  
+[What is ZFS? Why are People Crazy About it?][2]
 
 [1]:<https://ubuntuqa.com/zh-tw/article/6625.html>
+[2]:<https://itsfoss.com/what-is-zfs/>
