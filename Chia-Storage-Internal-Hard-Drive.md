@@ -12,10 +12,13 @@
       * WD Red Plus  
         * [Western Digital Changes Its Reported Drive Speeds to Reflect Reality][19]  
           * 5400 RPM class vs. 7200 RPM  
-            * 8 TByte: WD80EFBX (-68AZZN0) instead of WD80EFAX (-68KNBN0)
-            * 10 TByte: WD101EFBX (-68B0AN0) instead of WD101EFAX (-68LDBN0)
-            * 12 Tbytes: WD120EFBX (-68B0EN0) instead of WD120EFAX (-68UNTN0)
-            * 14 TByte: WD140EFGX (-68B0GN0) instead of WD140EFFX (-68VBXN0)
+            * 8TB and larger are 7200 RPM
+            * 6TB and less are around 5400 RPM
+            * the suffix -AX: ID device may report 5400 RPM to reflect previous Performance Class designation(Actual: 7200 RPM)-[2579-810354-A02 January 2021][1]
+              * 8 TByte: WD80EFBX (-68AZZN0) instead of WD80EFAX (-68KNBN0)
+              * 10 TByte: WD101EFBX (-68B0AN0) instead of WD101EFAX (-68LDBN0)
+              * 12 Tbytes: WD120EFBX (-68B0EN0) instead of WD120EFAX (-68UNTN0)
+              * 14 TByte: WD140EFGX (-68B0GN0) instead of WD140EFFX (-68VBXN0)
         * CMR（Conventional Magnetic Recording，傳統式磁紀錄）  
         * 5400 rpm  
         * NAS: 9~24 bays
@@ -24,5 +27,6 @@
         * 7200 rpm 
         * NAS: larger 24 bays
 
+[1]:<https://documents.westerndigital.com/content/dam/doc-library/en_us/assets/public/western-digital/product/internal-drives/wd-red-plus-hdd/product-brief-western-digital-wd-red-plus-hdd.pdf>
 [18]:<https://www.techbang.com/posts/79476-wd-launches-red-plus-series-of-hard-drives-featuring-cmr-recording-technology>  
 [19]:<https://www.extremetech.com/extreme/317327-western-digital-changes-its-reported-drive-speeds-to-reflect-reality>
