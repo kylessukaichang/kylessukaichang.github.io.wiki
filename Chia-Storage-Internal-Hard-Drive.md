@@ -11,6 +11,7 @@
           * Seek(Average):27
       * WD Red Plus  
         * [Western Digital Changes Its Reported Drive Speeds to Reflect Reality][19]  
+        * [After criticism of "5400 RPM Class": Western Digital brings new WD Red Plus HDDs][2]
           * 5400 RPM class vs. 7200 RPM  
             * 8TB and larger are 7200 RPM
             * 6TB and less are around 5400 RPM
@@ -28,5 +29,6 @@
         * NAS: larger 24 bays
 
 [1]:<https://documents.westerndigital.com/content/dam/doc-library/en_us/assets/public/western-digital/product/internal-drives/wd-red-plus-hdd/product-brief-western-digital-wd-red-plus-hdd.pdf>
+[2]:<https://www.heise.de/news/Nach-Kritik-an-5400-RPM-Class-Western-Digital-bringt-neue-WD-Red-Plus-HDDs-4954777.html>
 [18]:<https://www.techbang.com/posts/79476-wd-launches-red-plus-series-of-hard-drives-featuring-cmr-recording-technology>  
 [19]:<https://www.extremetech.com/extreme/317327-western-digital-changes-its-reported-drive-speeds-to-reflect-reality>
