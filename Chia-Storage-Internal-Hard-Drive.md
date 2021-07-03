@@ -1,7 +1,7 @@
   * Western Digital  
     * WD Red
-      * [WD推出Red Plus系列硬碟，主打CMR記錄技術][18]  
-      * WD Red  
+      * [On WD Red NAS Drives][3]
+      * WD Red NAS Drives
         * SMR（Shingled Magnetic Recording，疊瓦式磁紀錄）  
         * 5400 rpm
         * NAS: 8 bays
@@ -10,6 +10,7 @@
           * Idle:23
           * Seek(Average):27
       * WD Red Plus  
+        * [WD推出Red Plus系列硬碟，主打CMR記錄技術][18]  
         * [Western Digital Changes Its Reported Drive Speeds to Reflect Reality][19]  
         * [After criticism of "5400 RPM Class": Western Digital brings new WD Red Plus HDDs][2]
           * 5400 RPM class vs. 7200 RPM  
@@ -30,5 +31,6 @@
 
 [1]:<https://documents.westerndigital.com/content/dam/doc-library/en_us/assets/public/western-digital/product/internal-drives/wd-red-plus-hdd/product-brief-western-digital-wd-red-plus-hdd.pdf>
 [2]:<https://www.heise.de/news/Nach-Kritik-an-5400-RPM-Class-Western-Digital-bringt-neue-WD-Red-Plus-HDDs-4954777.html>
+[3]:<https://blog.westerndigital.com/wd-red-nas-drives/>
 [18]:<https://www.techbang.com/posts/79476-wd-launches-red-plus-series-of-hard-drives-featuring-cmr-recording-technology>  
 [19]:<https://www.extremetech.com/extreme/317327-western-digital-changes-its-reported-drive-speeds-to-reflect-reality>
