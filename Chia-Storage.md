@@ -1,5 +1,6 @@
 * Exteranl Hard Drive
-  * Western Digital
+  * Western Digital  
+    * [WD® SATA 3.5-inch Form Factor Mounting and Screw Locations and Depths][19]  
     * [WD Elements][12]
       * [WD Elements Portable uses USB Mini cables and WD Elements Portable SE uses USB micro cables][11]  
         * [USB 種類總整理，一篇看完標準與歷史][13]
@@ -41,4 +42,5 @@
 [15]:<https://semiengineering.com/using-usb-3-1s-multiple-ins-to-reach-10-gbps-data-rates/>  
 [16]:<https://www.akitio.com/information-center/achieve-best-transfer-speeds-external-drives>  
 [17]:<https://www.synopsys.com/designware-ip/technical-bulletin/achieving-10-gbps.html>  
-[18]:<https://www.techbang.com/posts/79476-wd-launches-red-plus-series-of-hard-drives-featuring-cmr-recording-technology>
+[18]:<https://www.techbang.com/posts/79476-wd-launches-red-plus-series-of-hard-drives-featuring-cmr-recording-technology>  
+[19]:<https://support.wdc.com/images/kb/2579-771970-A02.pdf>
