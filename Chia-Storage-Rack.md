@@ -1,4 +1,5 @@
-  * [維達minercase DISKCASE Chia主機殼][26]
+  * 美商維達
+    [minercase DISKCASE Chia主機殼][26]
   * 台灣霓虹 
     * [SATA轉USB3.0硬碟傳輸線][21]
       * 附12V2A電源線
