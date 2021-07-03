@@ -4,14 +4,16 @@
   * UHCI
   * EHCI
 * [Transport Protocol][14]
+  * [Faster USB 3.0 Performance: Examining UASP And Turbo Mode][7]  
   * BOT
   * UASP  
-* [Using USB 3.1’S Multiple INs To Reach 10 Gbps Data Rates][15]  
-  * [Achieving 10 Gbps Data Rates in USB 3.1 Using Multiple INs and Hub Payload Buffering][17]
-* [How to achieve the best transfer speeds with external drives][16]
-* [What are the Maximum Power Output and Data Transfer Rates for the USB Standards?][24]  
-* Additional  
-  * [Faster USB 3.0 Performance: Examining UASP And Turbo Mode][7]  
+* Hub
+  * [Using USB 3.1’S Multiple INs To Reach 10 Gbps Data Rates][15]  
+    * [Achieving 10 Gbps Data Rates in USB 3.1 Using Multiple INs and Hub Payload Buffering][17]
+  * [How to achieve the best transfer speeds with external drives][16]
+* Power
+  * [What are the Maximum Power Output and Data Transfer Rates for the USB Standards?][24]   
+
 
 [13]:<https://3edition.com/how-to/214>
 [14]:<https://www.wikiwand.com/zh-tw/USB>
