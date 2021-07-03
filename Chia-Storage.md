@@ -13,7 +13,8 @@
       * Expansion Unit
         * [AS6004U][22]  
   * Western Digital
-    * [My Cloud Expert Series EX2 Ultra][25]
+    * [My Cloud Expert Series EX2 Ultra][25]  
+      * My Cloud EX2 Ultra comes pre-configured with WD Red hard drives, specifically built for NAS systems to provide improved performance within 24x7 environments.
 * Rack
   * [][]
   * 台灣霓虹 
