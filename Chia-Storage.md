@@ -4,7 +4,13 @@
       * 7*24
       * noise
         * standby: 19 decibels
-        * operation: 32 decibels
+        * operation: 32 decibels  
+* Rack
+  * [][]
+  * 台灣霓虹 
+    * [SATA轉USB3.0硬碟傳輸線][21]
+      * 附12V2A電源線
+        * 延長線插頭
 * Exteranl Hard Drive
   * Western Digital  
     * [WD® SATA 3.5-inch Form Factor Mounting and Screw Locations and Depths][19]  
@@ -29,11 +35,15 @@
       * WD Red  
         * SMR（Shingled Magnetic Recording，疊瓦式磁紀錄）  
         * 5400 rpm
+        * Power: 12VDC ±5% (A peak:1.75)
+        * Acoutstics(dBA)　　　
+          * Idle:23
+          * Seek(Average):27
       * WD Red Plus 
         * CMR（Conventional Magnetic Recording，傳統式磁紀錄）  
         * 5400 rpm  
       * WD Red Pro 
-        * CMR（Conventional Magnetic Recording，傳統式磁紀錄）  
+        * CMR（Conventional Magnetic Recording，傳統式磁紀錄）  　
         * 7200 rpm  
   * ADATA
     * [HM800 External Hard Drive][9]
@@ -45,6 +55,8 @@
   * [Sabrent 16-Port USB 3.0 Data HUB and Charger with Individual switches [90 Watts] (HB-PU16)][6]  
 * Additional  
   * [Faster USB 3.0 Performance: Examining UASP And Turbo Mode][7]  
+
+
 
 [5]:<https://www.amazon.com/dp/B07X41PWTY/ref=twister_B08SKFSXMG?_encoding=UTF8&th=1>  
 [6]:<https://www.amazon.com/Sabrent-Aluminum-Switches-Included-HB-PU16/dp/B07KHRLSTT/ref=sr_1_1_sspa?dchild=1&keywords=sabrent+16+port+usb&qid=1625119374&sr=8-1-spons&psc=1&smid=A29Y8OP2GPR7PE&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUExTEpFWU02T1JUMlAmZW5jcnlwdGVkSWQ9QTJVUktYTVM4TEJKRkEmZW5jcnlwdGVkQWRJZD1BMDg3NDU0MTJDOE5HNThWMVlLVEcmd2lkZ2V0TmFtZT1zcF9hdGYmYWN0aW9uPWNsaWNrUmVkaXJlY3QmZG9Ob3RMb2dDbGljaz10cnVl>
@@ -61,4 +73,5 @@
 [17]:<https://www.synopsys.com/designware-ip/technical-bulletin/achieving-10-gbps.html>  
 [18]:<https://www.techbang.com/posts/79476-wd-launches-red-plus-series-of-hard-drives-featuring-cmr-recording-technology>  
 [19]:<https://support.wdc.com/images/kb/2579-771970-A02.pdf>
-[20]:<https://www.asustor.com/en-gb/product?p_id=70>
+[20]:<https://www.asustor.com/en-gb/product?p_id=70>  
+[21]:<https://24h.pchome.com.tw/prod/DCACQH-A9009T6QT>
