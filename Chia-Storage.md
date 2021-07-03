@@ -29,20 +29,14 @@
 
 
 
-[5]:<https://www.amazon.com/dp/B07X41PWTY/ref=twister_B08SKFSXMG?_encoding=UTF8&th=1>  
+
+  
 [6]:<https://www.amazon.com/Sabrent-Aluminum-Switches-Included-HB-PU16/dp/B07KHRLSTT/ref=sr_1_1_sspa?dchild=1&keywords=sabrent+16+port+usb&qid=1625119374&sr=8-1-spons&psc=1&smid=A29Y8OP2GPR7PE&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUExTEpFWU02T1JUMlAmZW5jcnlwdGVkSWQ9QTJVUktYTVM4TEJKRkEmZW5jcnlwdGVkQWRJZD1BMDg3NDU0MTJDOE5HNThWMVlLVEcmd2lkZ2V0TmFtZT1zcF9hdGYmYWN0aW9uPWNsaWNrUmVkaXJlY3QmZG9Ob3RMb2dDbGljaz10cnVl>
 [7]:<https://www.tomshardware.com/reviews/usb-3-uas-turbo,3215.html> 
-[8]:<https://24h.pchome.com.tw/prod/DRAA1V-A900B4H0A?fq=/S/DRAAB6> 
-[9]:<https://www.adata.com/us/consumer/613> 
-[10]:<https://www.cnet.com/reviews/wd-elements-portable-review/>
-[11]:<https://support-en.wd.com/app/answers/detail/a_id/5587>  
-[12]:<https://support-en.wd.com/app/products/product-detail/p/262>  
-[13]:<https://3edition.com/how-to/214>
-[14]:<https://www.wikiwand.com/zh-tw/USB>  
 [15]:<https://semiengineering.com/using-usb-3-1s-multiple-ins-to-reach-10-gbps-data-rates/>  
 [16]:<https://www.akitio.com/information-center/achieve-best-transfer-speeds-external-drives>  
 [17]:<https://www.synopsys.com/designware-ip/technical-bulletin/achieving-10-gbps.html>  
 [18]:<https://www.techbang.com/posts/79476-wd-launches-red-plus-series-of-hard-drives-featuring-cmr-recording-technology>  
-[19]:<https://support.wdc.com/images/kb/2579-771970-A02.pdf>
+
 [24]:<https://resources.pcb.cadence.com/blog/2020-what-are-the-maximum-power-output-and-data-transfer-rates-for-the-usb-standards#:~:text=Also%2C%20with%20a%20USB%203.0%2C%20it%20can%20provide,mA%20or%201.5A%2C%20which%20translates%20into%207.5%20watts.>  
  
