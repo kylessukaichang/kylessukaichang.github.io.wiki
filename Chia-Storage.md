@@ -1,6 +1,6 @@
 * [NAS](Chia-Storage-NAS)
 * [Rack](Chia-Storage-Rack)
-* Exteranl Hard Drive
+* [Exteranl Hard Drive](Chia-Storage-Exteranl-Hard-Drive)
   * Western Digital  
     * [WD® SATA 3.5-inch Form Factor Mounting and Screw Locations and Depths][19]  
     * [WD Elements][12]
