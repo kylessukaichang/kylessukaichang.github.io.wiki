@@ -10,7 +10,7 @@
   * 台灣霓虹 
     * [SATA轉USB3.0硬碟傳輸線][21]
       * 附12V2A電源線
-        * 延長線插頭
+        * 延長線插頭:不占插座位置
 * Exteranl Hard Drive
   * Western Digital  
     * [WD® SATA 3.5-inch Form Factor Mounting and Screw Locations and Depths][19]  
