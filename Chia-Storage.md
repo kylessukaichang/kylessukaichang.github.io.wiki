@@ -16,7 +16,7 @@
     * [My Cloud Expert Series EX2 Ultra][25]  
       * My Cloud EX2 Ultra comes pre-configured with WD Red hard drives, specifically built for NAS systems to provide improved performance within 24x7 environments.
 * Rack
-  * [][]
+  * [維達minercase DISKCASE Chia主機殼][26]
   * 台灣霓虹 
     * [SATA轉USB3.0硬碟傳輸線][21]
       * 附12V2A電源線
@@ -89,4 +89,5 @@
 [22]:<https://www.asustor.com/product/AS6004U>  
 [23]:<https://www.asustor.com/product/spec?p_id=71>
 [24]:<https://resources.pcb.cadence.com/blog/2020-what-are-the-maximum-power-output-and-data-transfer-rates-for-the-usb-standards#:~:text=Also%2C%20with%20a%20USB%203.0%2C%20it%20can%20provide,mA%20or%201.5A%2C%20which%20translates%20into%207.5%20watts.>  
-[25]:<https://shop.westerndigital.com/en-us/products/network-attached-storage/wd-my-cloud-expert-series-ex2-ultra#WDBVBZ0000NCH-NESN>
+[25]:<https://shop.westerndigital.com/en-us/products/network-attached-storage/wd-my-cloud-expert-series-ex2-ultra#WDBVBZ0000NCH-NESN>  
+[26]:<https://24h.pchome.com.tw/prod/DRAE4J-A900BI76K?fq=/S/DRAEDN>
