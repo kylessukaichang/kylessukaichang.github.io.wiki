@@ -5,6 +5,9 @@
       * noise
         * standby: 19 decibels
         * operation: 32 decibels  
+        * Maximum Raw Capacity with Expansion Units: 180 TB  (18 TB HDD X 10, Capacity may vary by RAID types)
+      * Expansion Unit
+        * [AS6004U][22]
 * Rack
   * [][]
   * 台灣霓虹 
@@ -74,4 +77,5 @@
 [18]:<https://www.techbang.com/posts/79476-wd-launches-red-plus-series-of-hard-drives-featuring-cmr-recording-technology>  
 [19]:<https://support.wdc.com/images/kb/2579-771970-A02.pdf>
 [20]:<https://www.asustor.com/en-gb/product?p_id=70>  
-[21]:<https://24h.pchome.com.tw/prod/DCACQH-A9009T6QT>
+[21]:<https://24h.pchome.com.tw/prod/DCACQH-A9009T6QT> 
+[22]:<https://www.asustor.com/product/AS6004U>
