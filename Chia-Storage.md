@@ -3,9 +3,6 @@
 * [Exteranl Hard Drive](Chia-Storage-Exteranl-Hard-Drive)
 * [Internal Hard Drive](Chia-Storage-Internal-Hard-Drive) 
 * [USB Hub](Chia-Storage-USB-Hub)  
-  * Sabrent
-    * [16-Port USB 3.0 Data HUB and Charger with Individual switches [90 Watts] (HB-PU16)][6]  
-    * [4-Port USB-C to USB 3.0 Mini Portable Hub][25] 
 * Electronic power
   * USB to DC 
     * Blind SPOT
