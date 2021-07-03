@@ -1,0 +1,18 @@
+  * Western Digital  
+    * WD Red
+      * [WD推出Red Plus系列硬碟，主打CMR記錄技術][18]  
+      * WD Red  
+        * SMR（Shingled Magnetic Recording，疊瓦式磁紀錄）  
+        * 5400 rpm
+        * Power: 12VDC ±5% (A peak:1.75)
+        * Acoutstics(dBA)　　　
+          * Idle:23
+          * Seek(Average):27
+      * WD Red Plus 
+        * CMR（Conventional Magnetic Recording，傳統式磁紀錄）  
+        * 5400 rpm  
+      * WD Red Pro 
+        * CMR（Conventional Magnetic Recording，傳統式磁紀錄）  　
+        * 7200 rpm 
+
+[18]:<https://www.techbang.com/posts/79476-wd-launches-red-plus-series-of-hard-drives-featuring-cmr-recording-technology>
