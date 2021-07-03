@@ -7,6 +7,7 @@
 [Network](Network)  
 [Computer Language](Computer-Language)  
 [Cryptocurrency](Cryptocurrency)  
+  [Chia Storage](Chia-Storage)
 [Miscellaneous](Miscellaneous)  
   
 [Archive](Archive-2021-05-30)  
