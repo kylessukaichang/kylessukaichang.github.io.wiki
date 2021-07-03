@@ -9,7 +9,9 @@
       * Expansion Unit
         * [AS6004U][22]  
           * Maximum Internal Raw Capacity: 64 TB  (16 TB HDD X 4, Capacity may vary by RAID types)
-   * [AS1104T][23]
+    * [AS1104T][23]  
+      * Expansion Unit
+        * [AS6004U][22]  
 * Rack
   * [][]
   * 台灣霓虹 
