@@ -4,10 +4,10 @@
 * Sata 3.5" to USB  
   * Neeyer
     * [SATA to USB 3.0][2]  
-      * 可更換線材
   * Unitek
     * [SATA to USB 3.0, Include 12V/2A Power Adapter][1]  
       * 體積小
+      * 可更換線材
   * 台灣霓虹 
     * [SATA轉USB3.0硬碟傳輸線][21]
       * 附12V2A電源線
