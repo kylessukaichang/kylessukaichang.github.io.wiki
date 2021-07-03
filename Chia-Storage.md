@@ -1,5 +1,5 @@
 * [NAS](Chia-Storage-NAS)
-* Rack
+* [Rack](Chia-Storage-Rack)
   * [維達minercase DISKCASE Chia主機殼][26]
   * 台灣霓虹 
     * [SATA轉USB3.0硬碟傳輸線][21]
