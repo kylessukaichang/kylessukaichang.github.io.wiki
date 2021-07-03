@@ -4,6 +4,7 @@
       * WD Red  
         * SMR（Shingled Magnetic Recording，疊瓦式磁紀錄）  
         * 5400 rpm
+        * NAS: 8 bays
         * Power: 12VDC ±5% (A peak:1.75)
         * Acoutstics(dBA)　　　
           * Idle:23
@@ -11,8 +12,10 @@
       * WD Red Plus 
         * CMR（Conventional Magnetic Recording，傳統式磁紀錄）  
         * 5400 rpm  
+        * NAS: 9~24 bays
       * WD Red Pro 
         * CMR（Conventional Magnetic Recording，傳統式磁紀錄）  　
         * 7200 rpm 
+        * NAS: 24 bays
 
 [18]:<https://www.techbang.com/posts/79476-wd-launches-red-plus-series-of-hard-drives-featuring-cmr-recording-technology>
