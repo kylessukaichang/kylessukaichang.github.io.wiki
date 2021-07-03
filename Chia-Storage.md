@@ -60,6 +60,7 @@
     * [Achieving 10 Gbps Data Rates in USB 3.1 Using Multiple INs and Hub Payload Buffering][17]
   * [How to achieve the best transfer speeds with external drives][16]
   * [Sabrent 16-Port USB 3.0 Data HUB and Charger with Individual switches [90 Watts] (HB-PU16)][6]  
+* [What are the Maximum Power Output and Data Transfer Rates for the USB Standards?][24]  
 * Additional  
   * [Faster USB 3.0 Performance: Examining UASP And Turbo Mode][7]  
 
@@ -84,3 +85,4 @@
 [21]:<https://24h.pchome.com.tw/prod/DCACQH-A9009T6QT> 
 [22]:<https://www.asustor.com/product/AS6004U>  
 [23]:<https://www.asustor.com/product/spec?p_id=71>
+[24]:<https://resources.pcb.cadence.com/blog/2020-what-are-the-maximum-power-output-and-data-transfer-rates-for-the-usb-standards#:~:text=Also%2C%20with%20a%20USB%203.0%2C%20it%20can%20provide,mA%20or%201.5A%2C%20which%20translates%20into%207.5%20watts.>
