@@ -12,6 +12,8 @@
     * [AS1104T][23]  
       * Expansion Unit
         * [AS6004U][22]  
+  * Western Digital
+    * My Cloud Expert Series EX2 Ultra
 * Rack
   * [][]
   * 台灣霓虹 
