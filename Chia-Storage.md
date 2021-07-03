@@ -1,5 +1,5 @@
 * NAS
-  * asustor 
+  * asustor  
     * [AS1102T][20]
       * 7*24
       * noise
@@ -9,6 +9,7 @@
       * Expansion Unit
         * [AS6004U][22]  
           * Maximum Internal Raw Capacity: 64 TB  (16 TB HDD X 4, Capacity may vary by RAID types)
+   * [AS1104T][23]
 * Rack
   * [][]
   * 台灣霓虹 
@@ -79,4 +80,5 @@
 [19]:<https://support.wdc.com/images/kb/2579-771970-A02.pdf>
 [20]:<https://www.asustor.com/en-gb/product?p_id=70>  
 [21]:<https://24h.pchome.com.tw/prod/DCACQH-A9009T6QT> 
-[22]:<https://www.asustor.com/product/AS6004U>
+[22]:<https://www.asustor.com/product/AS6004U>  
+[23]:<https://www.asustor.com/product/spec?p_id=71>
