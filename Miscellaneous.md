@@ -7,7 +7,7 @@
   * [HDCP][4]  
 * Computer Peripherals  
 * [System Sleeping States][5] 
-
+* [Cooling](Cooling)
 
 
 [1]:<vim>
