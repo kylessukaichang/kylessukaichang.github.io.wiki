@@ -12,8 +12,8 @@
 |NAS|OS|File System|Low Power|Target|
 |---|---|---|---|---|
 |FreeNAS|FreeBSD|OpenZFS|False||
-|OpenMediaVault|Debian||True||
-|Amahi|Fedora|True|||
+|OpenMediaVault|Debian|ext4|True||
+|Amahi|Fedora||True||
 
 [1]:<https://www.makeuseof.com/tag/freenas-openmediavault-amahi-nas-software/>  
 [2]:<https://www.ixsystems.com/blog/freenas-truenas-unification/>  
