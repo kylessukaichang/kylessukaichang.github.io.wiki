@@ -9,10 +9,11 @@
 * [System Sleeping States][5] 
 * [Cooling](Cooling) 
 * [Charging](Charging)
+* [掌握趨勢練就新技能　培訓課程反映需求領域][7]
 
 
 [1]:<vim>
 [4]:<HDCP>
 [5]:<https://docs.microsoft.com/en-us/windows-hardware/drivers/kernel/system-sleeping-states>
 [6]:<https://medium.com/pallycon/why-cant-i-watch-netflix-in-ultra-hd-on-my-chrome-browser-525933dad5bb>  
-
+[7]:<https://www.netadmin.com.tw/netadmin/zh-tw/viewpoint/A2F570824A0C42D78D06A90CA74809AF>
