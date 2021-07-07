@@ -3,9 +3,9 @@
   * OpenMediaVault  
   * Amahi  
 
-|NAS|OS||
+|NAS|OS|File System|
 |---|---|---|
-|FreeNAS|FreeBSD||
+|FreeNAS|FreeBSD|OpenZFS|
 |OpenMediaVault|Debian||
 |Amahi|Fedora||
 
