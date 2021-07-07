@@ -13,7 +13,7 @@
 |---|---|---|---|---|
 |FreeNAS|FreeBSD|OpenZFS|High|* enterprise users<br/>* home users with lots of storage|
 |OpenMediaVault|Debian|ext4|Low|low powered equipmenta|
-|Amahi|Fedora|ext4/XFS|True|a full media server experience with NAS features included.|
+|Amahi|Fedora|ext4/XFS||a full media server experience with NAS features included.|
 
 [1]:<https://www.makeuseof.com/tag/freenas-openmediavault-amahi-nas-software/>  
 [2]:<https://www.ixsystems.com/blog/freenas-truenas-unification/>  
