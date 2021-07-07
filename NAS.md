@@ -13,7 +13,7 @@
 |---|---|---|---|---|
 |FreeNAS|FreeBSD|OpenZFS|High||
 |OpenMediaVault|Debian|ext4|Low||
-|Amahi|Fedora||True|ext4/XFS|
+|Amahi|Fedora|ext4/XFS|True||
 
 [1]:<https://www.makeuseof.com/tag/freenas-openmediavault-amahi-nas-software/>  
 [2]:<https://www.ixsystems.com/blog/freenas-truenas-unification/>  
