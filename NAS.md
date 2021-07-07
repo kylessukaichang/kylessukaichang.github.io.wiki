@@ -3,10 +3,10 @@
   * OpenMediaVault  
   * Amahi  
 
-|NAS|OS|File System|
-|---|---|---|
-|FreeNAS|FreeBSD|OpenZFS|
-|OpenMediaVault|Debian||
-|Amahi|Fedora||
+|NAS|OS|File System|Low Power|
+|---|---|---|---|
+|FreeNAS|FreeBSD|OpenZFS|False|
+|OpenMediaVault|Debian|||
+|Amahi|Fedora|True|True|
 
 [1]:<https://www.makeuseof.com/tag/freenas-openmediavault-amahi-nas-software/>
