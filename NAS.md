@@ -1,4 +1,4 @@
-[NAS機能朝五大面向提升 擴充性最為關鍵][4]
+* [NAS機能朝五大面向提升 擴充性最為關鍵][4]
   * VAAI（vStorage APIs for Array Integration）
   * ODX（Offloaded Data Transfer，卸載式資料傳輸）
 
