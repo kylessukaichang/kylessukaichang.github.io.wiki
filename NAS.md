@@ -1,5 +1,6 @@
 * [FreeNAS vs. OpenMediaVault vs. Amahi: Which Is Best for a DIY NAS?][1]  
-  * FreeNAS 
+  * FreeNAS  
+    * [FreeNAS and TrueNAS are Unifying][2]  
   * OpenMediaVault  
   * Amahi  
 
@@ -9,4 +10,5 @@
 |OpenMediaVault|Debian||True||
 |Amahi|Fedora|True|||
 
-[1]:<https://www.makeuseof.com/tag/freenas-openmediavault-amahi-nas-software/>
+[1]:<https://www.makeuseof.com/tag/freenas-openmediavault-amahi-nas-software/>  
+[2]:<https://www.ixsystems.com/blog/freenas-truenas-unification/>
