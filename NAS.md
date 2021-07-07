@@ -11,7 +11,7 @@
 
 |NAS|OS|File System|System Requirement|Target|
 |---|---|---|---|---|
-|FreeNAS|FreeBSD|OpenZFS|High|for enterprise users<br/>home users with lots of storage|
+|FreeNAS|FreeBSD|OpenZFS|High|* for enterprise users<br/>* home users with lots of storage|
 |OpenMediaVault|Debian|ext4|Low||
 |Amahi|Fedora|ext4/XFS|True||
 
