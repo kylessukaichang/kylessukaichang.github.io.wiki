@@ -12,7 +12,7 @@
 |NAS|OS|File System|System Requirement|Target|
 |---|---|---|---|---|
 |FreeNAS|FreeBSD|OpenZFS|High|* enterprise users<br/>* home users with lots of storage|
-|OpenMediaVault|Debian|ext4|Low|low powered equipmenta|
+|OpenMediaVault|Debian|ext4|Low|low powered equipment|
 |Amahi|Fedora|ext4/XFS||a full media server experience with NAS features included.|
 
 [1]:<https://www.makeuseof.com/tag/freenas-openmediavault-amahi-nas-software/>  
