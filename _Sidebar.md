@@ -8,6 +8,7 @@
 * [Computer Language](Computer-Language)  
 * [Cryptocurrency](Cryptocurrency)    
   * [Chia Storage](Chia-Storage)  
+* [Security](Security)
 * [Miscellaneous](Miscellaneous)  
   
 [Archive](Archive-2021-05-30)  
