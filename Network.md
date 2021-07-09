@@ -34,6 +34,10 @@
         * [How to Setup HTTPS for Apache 2.4 on Ubuntu 16.04LTS][7]  
         * [How to enable https on Apache CentOS][8]  
 
+* SSL  
+  * [How to Install and Update OpenSSL on CentOS 6 / CentOS 7][9]
+* Firewall
+  * [How To Set Up a Basic Iptables Firewall on Centos 6][10]
     
 
 
@@ -44,4 +48,6 @@
 [5]:<https://en.wikipedia.org/wiki/Tor_(network)>  
 [6]:<https://www3.ntu.edu.sg/home/ehchua/programming/howto/Apache_HowToConfigure.html#zz-4.>
 [7]:<https://www3.ntu.edu.sg/home/ehchua/programming/howto/Ubuntu_HowTo.html#https>
-[8]:<https://www.techrepublic.com/article/how-to-enable-https-on-apache-centos/>
+[8]:<https://www.techrepublic.com/article/how-to-enable-https-on-apache-centos/>  
+[9]:<https://webhostinggeeks.com/howto/how-to-install-and-update-openssl-on-centos-6-centos-7/> 
+[10]:<https://www.digitalocean.com/community/tutorials/how-to-set-up-a-basic-iptables-firewall-on-centos-6>
