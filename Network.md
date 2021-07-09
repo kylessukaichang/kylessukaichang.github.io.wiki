@@ -27,6 +27,10 @@
 
 * Apache
   * [Directory Access Control][3]  
+    * SSL
+      * [Setup HTTPS for Apache Server (Windows)][6]  
+      * [How to Setup HTTPS for Apache 2.4 on Ubuntu 16.04LTS][7]  
+      * [How to enable https on Apache CentOS][8]  
     
 
 
@@ -34,4 +38,7 @@
 [2]:<http://blog.asiantuntijakaveri.fi/2014/12/enable-userdir-with-centos-6-and-selinux.html>  
 [3]:<https://www3.ntu.edu.sg/home/ehchua/programming/howto/Apache_HowToConfigure.html#zz-2.1>
 [4]:<https://en.wikipedia.org/wiki/Proxy_server#Tor_onion_proxy_software>  
-[5]:<https://en.wikipedia.org/wiki/Tor_(network)>
+[5]:<https://en.wikipedia.org/wiki/Tor_(network)>  
+[6]:<https://www3.ntu.edu.sg/home/ehchua/programming/howto/Apache_HowToConfigure.html#zz-4.>
+[7]:<https://www3.ntu.edu.sg/home/ehchua/programming/howto/Ubuntu_HowTo.html#https>
+[8]:<https://www.techrepublic.com/article/how-to-enable-https-on-apache-centos/>
