@@ -3,7 +3,7 @@
 |Dell|Business PC|Optiplex|||
 ||Workstation|Precision|5000 series<br/>[5820][2]|512 GB的2666 MHZ RDIMM ECC記憶體(不適用於Core X CPU系統)|
 ||Server|PowerEdge|||
-||DAS|Dell Storage|[MD1400][3]||
+||DAS|Dell Storage|[MD1400][3]|每部伺服器最多可連接 8 個 MD1400 機櫃，最大容量為 960TB <br/>(每個機櫃可配備 12 個 10TB 7200RPM 3.5 吋 SAS 硬碟)|
 |HP|Business PC|ProDesk||Scalability|
 |||EliteDesk||Reliability|
 ||Workstation|Z|||
