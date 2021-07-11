@@ -6,7 +6,7 @@
 |||||
 |HP|Business PC|ProDesk||
 |||EliteDesk||
-||Workstation|||
-||Server|||
+||Workstation|Z||
+||Server|Proliant Microserver||
 |||||
 |||||
