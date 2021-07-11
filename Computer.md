@@ -3,7 +3,7 @@
 |Dell|Business PC|Optiplex|||
 ||Workstation|Precision|5000 series<br/>[5820][2]|512 GB的2666 MHZ RDIMM ECC記憶體(不適用於Core X CPU系統)|
 ||Server|PowerEdge|||
-||DAS||||
+||DAS|Dell Storage|MD1400||
 |HP|Business PC|ProDesk||Scalability|
 |||EliteDesk||Reliability|
 ||Workstation|Z|||
