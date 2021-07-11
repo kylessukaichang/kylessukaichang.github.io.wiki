@@ -1,7 +1,7 @@
 |Brand|||||
 |---|---|---|---|---|
-|Dell|Business PC||||
-||Workstation||||
+|Dell|Business PC|Optiplex|||
+||Workstation|Precision|||
 ||Server||||
 ||||||
 |HP|Business PC|ProDesk||Scalability|
