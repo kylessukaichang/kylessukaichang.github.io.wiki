@@ -4,7 +4,8 @@
 ||Workstation|||
 ||Server|||
 |||||
-|HP|Business PC|||
+|HP|Business PC|ProDesk||
+|||EliteDesk||
 ||Workstation|||
 ||Server|||
 |||||
