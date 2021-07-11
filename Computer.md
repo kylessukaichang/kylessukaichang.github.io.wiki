@@ -1,17 +1,17 @@
-|Brand||||
-|---|---|---|---|
-|Dell|Business PC|||
-||Workstation|||
-||Server|||
-|||||
-|HP|Business PC|ProDesk||
-|||EliteDesk||
-||Workstation|Z||
-||Server|Proliant|Microserver|
-||||DL|
-||||ML|
-||||XL|
-|||||  
+|Brand|||||
+|---|---|---|---|---|
+|Dell|Business PC||||
+||Workstation||||
+||Server||||
+||||||
+|HP|Business PC|ProDesk|||
+|||EliteDesk|||
+||Workstation|Z|||
+||Server|Proliant|Microserver||
+||||DL||
+||||ML||
+||||XL||
+||||||
 
 * [Difference between Rack and Blade Servers][1]  
 
