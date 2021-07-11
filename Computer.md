@@ -9,4 +9,8 @@
 ||Workstation|Z||
 ||Server|Proliant|Microserver|
 |||||
-|||||
+|||||  
+
+* [Difference between Rack and Blade Servers][1]  
+
+[1]:<http://www.differencebetween.info/difference-between-rack-and-blade-servers#:~:text=Difference%20between%20Rack%20and%20Blade%20Servers%20Key%20Difference%3A,server%20that%20is%20based%20on%20a%20modular%20design.>
