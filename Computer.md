@@ -7,10 +7,10 @@
 |HP|Business PC|ProDesk|||
 |||EliteDesk|||
 ||Workstation|Z|||
-||Server|Proliant|Microserver||
-||||DL||
-||||ML||
-||||XL||
+||Server|Proliant|Microserver|Tower|
+||||DL|Rack|
+||||ML|Tower|
+||||XL|Data Center|
 ||||||
 
 * [Difference between Rack and Blade Servers][1]  
