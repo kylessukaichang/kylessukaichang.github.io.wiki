@@ -1,7 +1,7 @@
 |Brand|||||
 |---|---|---|---|---|
 |Dell|Business PC|Optiplex|||
-||Workstation|Precision|5000 series<br/>[5820][2]|DRAM 512 GB|
+||Workstation|Precision|5000 series<br/>[5820][2]|512 GB的2666 MHZ RDIMM ECC記憶體(不適用於Core X CPU系統)|
 ||Server|PowerEdge|||
 ||||||
 |HP|Business PC|ProDesk||Scalability|
