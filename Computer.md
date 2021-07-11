@@ -1,7 +1,11 @@
 |Brand||||
 |---|---|---|---|
-|Dell||||
+|Dell|Business PC|||
+||Workstation|||
+||Server|||
 |||||
-|HP||||
+|HP|Business PC|||
+||Workstation|||
+||Server|||
 |||||
 |||||
