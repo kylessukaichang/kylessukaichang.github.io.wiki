@@ -3,7 +3,7 @@
 |Dell|Business PC|Optiplex|||
 ||Workstation|Precision|5000 series<br/>[5820][2]|512 GB的2666 MHZ RDIMM ECC記憶體(不適用於Core X CPU系統)|
 ||Server|PowerEdge|||
-||DAS|Dell Storage|MD1400||
+||DAS|Dell Storage|[MD1400][3]||
 |HP|Business PC|ProDesk||Scalability|
 |||EliteDesk||Reliability|
 ||Workstation|Z|||
@@ -17,3 +17,4 @@
 
 [1]:<http://www.differencebetween.info/difference-between-rack-and-blade-servers#:~:text=Difference%20between%20Rack%20and%20Blade%20Servers%20Key%20Difference%3A,server%20that%20is%20based%20on%20a%20modular%20design.>
 [2]:<https://www.dell.com/zh-tw/work/shop/%E5%B7%A5%E4%BD%9C%E7%AB%99%E7%9A%84-isv-%E8%AA%8D%E8%AD%89%E8%88%87%E6%9C%80%E4%BD%B3%E5%8C%96/precision-5820-%E7%AB%8B%E5%BC%8F/spd/precision-5820-workstation>
+[3]:<https://www.dell.com/zh-tw/work/shop/povw/storage-md1420>
