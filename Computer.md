@@ -4,8 +4,8 @@
 ||Workstation||||
 ||Server||||
 ||||||
-|HP|Business PC|ProDesk|||
-|||EliteDesk|||
+|HP|Business PC|ProDesk||Scalability|
+|||EliteDesk||Reliability|
 ||Workstation|Z|||
 ||Server|Proliant|Microserver|Tower|
 ||||DL|Rack|
