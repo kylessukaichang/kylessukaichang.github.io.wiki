@@ -1,7 +1,7 @@
 |Brand|||||
 |---|---|---|---|---|
 |Dell|Business PC|Optiplex|||
-||Workstation|Precision|||
+||Workstation|Precision|5820|DRAM 521 GB|
 ||Server|PowerEdge|||
 ||||||
 |HP|Business PC|ProDesk||Scalability|
