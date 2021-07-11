@@ -2,7 +2,7 @@
     * [WD® SATA 3.5-inch Form Factor Mounting and Screw Locations and Depths][19]  
     * [WD Elements][12]
       * [WD Elements Portable uses USB Mini cables and WD Elements Portable SE uses USB micro cables][11]  
-      * WD Elements SE（Early Products）
+      * WD Elements SE（Earlier Products）
       * WD Elements Portable
         * [WD Elements Portable drive review: Large, affordable and versatile][10] 
           * [WD 5TB Elements Portable External Hard Drive HDD, USB 3.0, Compatible with PC, Mac, PS4 & Xbox - WDBU6Y0050BBK-WESN][5] 
