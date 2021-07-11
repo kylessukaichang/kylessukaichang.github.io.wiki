@@ -2,7 +2,7 @@
 |---|---|---|---|---|
 |Dell|Business PC|Optiplex|||
 ||Workstation|Precision|5000 series<br/>[5820][2]|512 GB的2666 MHZ RDIMM ECC記憶體(不適用於Core X CPU系統)|
-||Server|PowerEdge|||
+||Server|PowerEdge|[T440][4]||
 ||DAS|Dell Storage|[MD1400][3]|每部伺服器最多可連接 8 個 MD1400 機櫃，最大容量為 960TB <br/>(每個機櫃可配備 12 個 10TB 7200RPM 3.5 吋 SAS 硬碟)|
 |HP|Business PC|ProDesk||Scalability|
 |||EliteDesk||Reliability|
@@ -17,4 +17,5 @@
 
 [1]:<http://www.differencebetween.info/difference-between-rack-and-blade-servers#:~:text=Difference%20between%20Rack%20and%20Blade%20Servers%20Key%20Difference%3A,server%20that%20is%20based%20on%20a%20modular%20design.>
 [2]:<https://www.dell.com/zh-tw/work/shop/%E5%B7%A5%E4%BD%9C%E7%AB%99%E7%9A%84-isv-%E8%AA%8D%E8%AD%89%E8%88%87%E6%9C%80%E4%BD%B3%E5%8C%96/precision-5820-%E7%AB%8B%E5%BC%8F/spd/precision-5820-workstation>
-[3]:<https://www.dell.com/zh-tw/work/shop/povw/storage-md1420>
+[3]:<https://www.dell.com/zh-tw/work/shop/povw/storage-md1420> 
+[4]:<https://www.dell.com/zh-tw/work/shop/enterprise-products/t440-two-socket-5u-%E4%BC%BA%E6%9C%8D%E5%99%A8-intel/spd/poweredge-t440>
