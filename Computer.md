@@ -2,7 +2,7 @@
 |---|---|---|---|---|
 |Dell|Business PC|Optiplex|||
 ||Workstation|Precision|||
-||Server||||
+||Server|PowerEdge|||
 ||||||
 |HP|Business PC|ProDesk||Scalability|
 |||EliteDesk||Reliability|
