@@ -16,7 +16,8 @@
 * vSwitch  
   * Standard Virtual Switch  
   * Distributed Virtual Switch  
-    * [Introducing VMware Distributed Switch: What, Why, and How][8]
+    * [Introducing VMware Distributed Switch: What, Why, and How][8]  
+    * [vSphere Distributed Switch 架構][9]
 * vMotion
 
 [1]:<https://blog.csdn.net/blog_szhao/article/details/42553201>
@@ -27,3 +28,4 @@
 [6]:<https://www.vmware.com/tw/products/esxi-and-esx.html>
 [7]:<https://www.vmware.com/tw/products/vsphere-hypervisor.html>
 [8]:<https://www.nakivo.com/vmware-backup/vmware-distributed-switch-configuration/>
+[9]:<https://docs.vmware.com/tw/VMware-vSphere/7.0/com.vmware.vsphere.networking.doc/GUID-B15C6A13-797E-4BCB-B9D9-5CBC5A60C3A6.html>
