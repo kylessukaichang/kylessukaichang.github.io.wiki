@@ -2,7 +2,7 @@
 |---|---|---|---|---|
 |Dell|Business PC|Optiplex|||
 ||Workstation|Precision|5000 series<br/>[5820][2]|512 GB的2666 MHZ RDIMM ECC記憶體(不適用於Core X CPU系統)|
-||Server|PowerEdge|[T440][4]|最大 RAM RDIMM 512 GB LRDIMM 1 TB<br/>電源 450 W 金級 495 W 白金級<br/>[Sub NUMA Cluster][5]|
+||Server|PowerEdge|[T440][4]|[Xeon® Processor Scalable Family][6]<br/>[Sub NUMA Cluster][5]<br/>最大 RAM RDIMM 512 GB LRDIMM 1 TB<br/>電源 450 W 金級 495 W 白金級<br/>|
 ||DAS|Dell Storage|[MD1400][3]|每部伺服器最多可連接 8 個 MD1400 機櫃，最大容量為 960TB <br/>(每個機櫃可配備 12 個 10TB 7200RPM 3.5 吋 SAS 硬碟)|
 |HP|Business PC|ProDesk||Scalability|
 |||EliteDesk||Reliability|
@@ -20,3 +20,4 @@
 [3]:<https://www.dell.com/zh-tw/work/shop/povw/storage-md1420> 
 [4]:<https://www.dell.com/zh-tw/work/shop/enterprise-products/t440-two-socket-5u-%E4%BC%BA%E6%9C%8D%E5%99%A8-intel/spd/poweredge-t440>
 [5]:<https://qrl.dell.com/Files/en-us/Html/Manuals/T440/ProcessorSettings_ScreenDetails=GUID-AC6A729A-E608-44B1-AFFC-E024F94B28C9=4=en-us=.html>
+[6]:<https://software.intel.com/content/www/us/en/develop/articles/intel-xeon-processor-scalable-family-technical-overview.html>
