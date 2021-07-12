@@ -11,7 +11,12 @@
 * [Install VMware Tools][4]   
 * [VMware vCenter Converter][5]  
 * [VMware ESXi：量身打造的裸機虛擬化管理程序][6]  
-* [Sphere Hypervisor][7]
+* [Sphere Hypervisor][7]  
+
+* vSwitch 
+  * VMware Standard Switch  
+  * VMware Distributed Switch
+* vMotion
 
 [1]:<https://blog.csdn.net/blog_szhao/article/details/42553201>
 [2]:<https://www.vmware.com/support/ws55/doc/ws_learning_files_in_a_vm.html>  
