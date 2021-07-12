@@ -13,9 +13,10 @@
 * [VMware ESXi：量身打造的裸機虛擬化管理程序][6]  
 * [Sphere Hypervisor][7]  
 
-* vSwitch 
-  * VMware Standard Switch  
-  * VMware Distributed Switch
+* vSwitch  
+  * Standard Virtual Switch  
+  * Distributed Virtual Switch  
+    * [Introducing VMware Distributed Switch: What, Why, and How][8]
 * vMotion
 
 [1]:<https://blog.csdn.net/blog_szhao/article/details/42553201>
@@ -25,3 +26,4 @@
 [5]:<https://www.vmware.com/tw/products/converter.html> 
 [6]:<https://www.vmware.com/tw/products/esxi-and-esx.html>
 [7]:<https://www.vmware.com/tw/products/vsphere-hypervisor.html>
+[8]:<https://www.nakivo.com/vmware-backup/vmware-distributed-switch-configuration/>
