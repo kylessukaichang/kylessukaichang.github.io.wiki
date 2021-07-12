@@ -7,9 +7,12 @@
 |FreeBSD|||||
 |macOS|||||  
 
+* [Difference between VMware and Hyper-V: A Complete guide][7]
+
 [1]:<Windows-Hyper--V-Windows>  
 [2]:<Windows-Hyper--V-Ubuntu>  
 [3]:<Ubuntu-VMware-Windows> 
 [4]:<VMware>  
 [5]:<VirtualBox>  
 [6]:<Hyper-V>
+[7]:<https://www.vembu.com/blog/hyper-v-vs-vmware/>
