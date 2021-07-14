@@ -10,7 +10,7 @@
         * Acoutstics(dBA)　　　
           * Idle:23
           * Seek(Average):27
-      * WD Red Plus  
+      * [WD Red Plus][21]  
         * [WD推出Red Plus系列硬碟，主打CMR記錄技術][18]  
         * [Western Digital Changes Its Reported Drive Speeds to Reflect Reality][19]  
         * [After criticism of "5400 RPM Class": Western Digital brings new WD Red Plus HDDs][2]
@@ -38,4 +38,5 @@
 [3]:<https://blog.westerndigital.com/wd-red-nas-drives/>
 [18]:<https://www.techbang.com/posts/79476-wd-launches-red-plus-series-of-hard-drives-featuring-cmr-recording-technology>  
 [19]:<https://www.extremetech.com/extreme/317327-western-digital-changes-its-reported-drive-speeds-to-reflect-reality>  
-[20]:<https://documents.westerndigital.com/content/dam/doc-library/zh_tw/assets/public/western-digital/product/internal-drives/wd-red-hdd/product-brief-western-digital-wd-red-hdd.pdf>
+[20]:<https://documents.westerndigital.com/content/dam/doc-library/zh_tw/assets/public/western-digital/product/internal-drives/wd-red-hdd/product-brief-western-digital-wd-red-hdd.pdf>  
+[21]:<https://documents.westerndigital.com/content/dam/doc-library/zh_tw/assets/public/western-digital/product/internal-drives/wd-red-plus-hdd/product-brief-western-digital-wd-red-plus-hdd.pdf>
