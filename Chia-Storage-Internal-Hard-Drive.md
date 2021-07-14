@@ -1,6 +1,6 @@
   * Western Digital  
     * WD Red
-      * [On WD Red NAS Drives][3]
+      * [On WD Red NAS Drives][3]  
       * WD Red NAS Drives
         * SMR（Shingled Magnetic Recording，疊瓦式磁紀錄）  
         * 5400 rpm
@@ -30,7 +30,9 @@
         * CMR（Conventional Magnetic Recording，傳統式磁紀錄）  　
         * 7200 rpm 
         * NAS: larger 24 bays
-        * Watt:0.4~8.8
+        * Watt:0.4~8.8  
+
+
 [1]:<https://documents.westerndigital.com/content/dam/doc-library/en_us/assets/public/western-digital/product/internal-drives/wd-red-plus-hdd/product-brief-western-digital-wd-red-plus-hdd.pdf>
 [2]:<https://www.heise.de/news/Nach-Kritik-an-5400-RPM-Class-Western-Digital-bringt-neue-WD-Red-Plus-HDDs-4954777.html>
 [3]:<https://blog.westerndigital.com/wd-red-nas-drives/>
