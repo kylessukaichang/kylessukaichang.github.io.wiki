@@ -6,6 +6,7 @@
         * 5400 rpm
         * NAS: 8 bays
         * Power: 12VDC ±5% (A peak:1.75)
+        * Watt:0.4~4.8
         * Acoutstics(dBA)　　　
           * Idle:23
           * Seek(Average):27
@@ -24,11 +25,12 @@
         * CMR（Conventional Magnetic Recording，傳統式磁紀錄）  
         * 5400 rpm  
         * NAS: 9~24 bays
+        * Watt:0.2~8.8
       * WD Red Pro 
         * CMR（Conventional Magnetic Recording，傳統式磁紀錄）  　
         * 7200 rpm 
         * NAS: larger 24 bays
-
+        * Watt:0.4~8.8
 [1]:<https://documents.westerndigital.com/content/dam/doc-library/en_us/assets/public/western-digital/product/internal-drives/wd-red-plus-hdd/product-brief-western-digital-wd-red-plus-hdd.pdf>
 [2]:<https://www.heise.de/news/Nach-Kritik-an-5400-RPM-Class-Western-Digital-bringt-neue-WD-Red-Plus-HDDs-4954777.html>
 [3]:<https://blog.westerndigital.com/wd-red-nas-drives/>
