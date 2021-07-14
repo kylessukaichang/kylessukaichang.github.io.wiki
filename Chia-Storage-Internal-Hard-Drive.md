@@ -26,7 +26,7 @@
         * 5400 rpm  
         * NAS: 9~24 bays
         * Watt:0.2~8.8
-      * WD Red Pro 
+      * [WD Red Pro][22] 
         * CMR（Conventional Magnetic Recording，傳統式磁紀錄）  　
         * 7200 rpm 
         * NAS: larger 24 bays
@@ -39,4 +39,5 @@
 [18]:<https://www.techbang.com/posts/79476-wd-launches-red-plus-series-of-hard-drives-featuring-cmr-recording-technology>  
 [19]:<https://www.extremetech.com/extreme/317327-western-digital-changes-its-reported-drive-speeds-to-reflect-reality>  
 [20]:<https://documents.westerndigital.com/content/dam/doc-library/zh_tw/assets/public/western-digital/product/internal-drives/wd-red-hdd/product-brief-western-digital-wd-red-hdd.pdf>  
-[21]:<https://documents.westerndigital.com/content/dam/doc-library/zh_tw/assets/public/western-digital/product/internal-drives/wd-red-plus-hdd/product-brief-western-digital-wd-red-plus-hdd.pdf>
+[21]:<https://documents.westerndigital.com/content/dam/doc-library/zh_tw/assets/public/western-digital/product/internal-drives/wd-red-plus-hdd/product-brief-western-digital-wd-red-plus-hdd.pdf>  
+[22]:<https://documents.westerndigital.com/content/dam/doc-library/zh_tw/assets/public/western-digital/product/internal-drives/wd-red-pro-hdd/product-brief-western-digital-wd-red-pro-hdd.pdf>
