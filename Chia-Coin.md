@@ -1,4 +1,6 @@
-* [Pooling FAQ][6]
+* Pooling
+  * [Pooling FAQ][6]  
+  * [Pooling User Guide][9]
 * Principle
   * [Chia][2] - [FAQ][3]
     * >How does Proof of Space and Proof of Time work?
@@ -34,3 +36,4 @@
 [6]:<https://github.com/Chia-Network/chia-blockchain/wiki/Pooling-FAQ>
 [7]:<https://www.tomshardware.com/news/even-free-chia-farming-wouldnt-be-profitable-at-scale-cloud-storage-provider-finds>
 [8]:<https://www.ixsystems.com/wp-content/uploads/2017/08/TrueRack_Datasheet_WEB.pdf>
+[9]:<https://github.com/Chia-Network/chia-blockchain/wiki/Pooling-User-Guide>
