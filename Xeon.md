@@ -16,10 +16,18 @@
       * Silver
         * [4309Y][6]
         * [4310][7] 
-        * [4310T][8]https://www.intel.com.tw/content/dam/www/public/us/en/images/charts/2nd-gen-xeon-scalable-processors-sku-numbering-rwd.png.rendition.intel.web.1920.1080.png
+        * [4310T][8]
         * [4314][9]
         * [4316][10] 
-
+      * SKU
+        * Y SKUs, support the new Intel SST – Performance Profile 2.0 (Intel SST-PP), with additional core count, frequency, profile, and power configuration opportunities.
+        * N SKUs, are designed to support diverse network environments. 
+        * P SKU: IaaS optimized for orchestration efficiency in high-frequency VM environments
+        * V SKU: SaaS optimized SKU for orchestration efficiency in high-density, lower-power VM environments
+        * Q SKUs, optimized for liquid-cooled systems, provide HPC customers with max core count and frequencies delivering enhanced top-bin performance. 
+        * T SKU = Up to 10-year usability on select SKUs, support for higher case temperature (TCase)
+        * non-H/HL SKUs, are supported on a unique 1 or 2 socket platform. 
+        * H and HL SKUs are only supported on a unique 4 or 8-socket platform. 
 
 
 [2]:<Intel-Xeon-Processor-Scalable-Family>
