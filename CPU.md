@@ -20,6 +20,8 @@
           * [1st][3]
           * [2nd][4]
           * [3rd][5]
+        * naming rule
+          * ![Product Numbering Convention for Intel Xeon Scalable Processors](https://s4.itho.me/sites/default/files/images/%EF%BC%A0BOX1_%E5%9C%96%E6%AA%94_CPU%E5%9C%96%E7%89%87%E4%BE%86%E6%BA%90_%E8%8B%B1%E7%89%B9%E7%88%BE.jpg)
 
 Reference:  
 [Intel、AMD 處理器型號數字怎麼看？處理器怎麼挑選？核心數、時脈、執行緒數代表什麼？][1]  
