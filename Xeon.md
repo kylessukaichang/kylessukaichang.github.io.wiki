@@ -78,5 +78,5 @@ Reliability and serviceability for small business and storage server solutions.�
 [13]:<https://www.intel.com/content/www/us/en/products/docs/processors/xeon/2nd-gen-xeon-scalable-processors-brief.html>
 [14]:<https://www.intel.com/content/www/us/en/products/docs/processors/xeon/3rd-gen-xeon-scalable-processors-brief.html>
 [15]:<https://www.intel.com/content/www/us/en/support/articles/000055173/processors.html>
-[16]:<https://www.intel.com/content/www/us/en/products/details/processors/xeon/w.html>
+[16]:<Intel®-Xeon®-W-Processors>
 [17]:<https://www.intel.com/content/www/us/en/products/details/processors/xeon/scalable.html>
