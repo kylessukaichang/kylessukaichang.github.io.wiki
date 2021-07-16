@@ -12,6 +12,8 @@
     * F
     * Y
     * T
+  * Xeon
+    * [Scalable](Intel-Xeon-Processor-Scalable-Family)
 
 Reference:  
 [Intel、AMD 處理器型號數字怎麼看？處理器怎麼挑選？核心數、時脈、執行緒數代表什麼？][1]  
