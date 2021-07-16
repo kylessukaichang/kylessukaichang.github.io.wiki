@@ -1,3 +1,21 @@
+# Intel® Xeon® W Processors
+Intel® Xeon® W processors are designed for a wide range of creative professionals. Platforms featuring Intel® Xeon® W processors are the ultimate professional creator platforms, delivering outstanding performance, security, and reliability along with expanded platform capabilities for VFX, 3D rendering, complex 3D CAD, and AI development & edge deployments. 
+
+# Intel® Xeon® Scalable Familiy Processors
+
+## Intel® Xeon® Platinum Processors
+Advanced 2, 4 & 8 socket performance, designed for the most demanding workloads & services from the edge to cloud
+
+## Intel® Xeon® Gold Processors
+Up to 4 socket scalable performance, advanced reliability, and advanced security solutions.
+
+## Intel® Xeon® Silver Processors
+Performance and power efficiency for entry compute, network and storage.
+
+## Intel® Xeon® Bronze Processors
+Reliability and serviceability for small business and storage server solutions.”
+
+
 * [Scalable][2] 
   * Gen 
     * [1st][3]
