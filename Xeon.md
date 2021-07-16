@@ -15,6 +15,7 @@ Performance and power efficiency for entry compute, network and storage.
 ## Intel® Xeon® Bronze Processors
 Reliability and serviceability for small business and storage server solutions.”
 
+## Details
 
 * [Scalable][2] 
   * Gen 
