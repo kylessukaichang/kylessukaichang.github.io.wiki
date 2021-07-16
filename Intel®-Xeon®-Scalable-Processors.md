@@ -1,4 +1,4 @@
-*[Intel® Xeon® Scalable Processors][1]  
+* [Intel® Xeon® Scalable Processors][1]  
   * Gen 
     * [1st][3]
       * socket
