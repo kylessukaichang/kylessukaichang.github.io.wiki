@@ -18,7 +18,7 @@ Performance and power efficiency for entry compute, network and storage.
 Reliability and serviceability for small business and storage server solutions.”  
 
 
-* [Sockets Supported by Intel® Xeon® Processors][15]
+# [Sockets Supported by Intel® Xeon® Processors][15]
 
 
 [15]:<https://www.intel.com/content/www/us/en/support/articles/000055173/processors.html>
