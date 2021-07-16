@@ -19,6 +19,11 @@
         * [3206R][12](Refresh)
     * [3rd][5]
       * [Brief][14]
+      * socket
+        * without the H suffix
+          * FCLGA4189-4
+        * with the H suffix
+          * FCLGA4189-5
       * naming rule
         * SKU
           * Y SKUs, support the new Intel SST – Performance Profile 2.0 (Intel SST-PP), with additional core count, frequency, profile, and power configuration opportunities.
