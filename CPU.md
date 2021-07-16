@@ -21,12 +21,15 @@
             * naming rule  
 ![Product Numbering Convention for Intel Xeon Scalable Processors](https://s4.itho.me/sites/default/files/images/%EF%BC%A0BOX1_%E5%9C%96%E6%AA%94_CPU%E5%9C%96%E7%89%87%E4%BE%86%E6%BA%90_%E8%8B%B1%E7%89%B9%E7%88%BE.jpg)
           * [2nd][4]
+            * [Brief][13]
             * naming rule
 ![SKU Numbering](https://www.intel.com.tw/content/dam/www/public/us/en/images/charts/2nd-gen-xeon-scalable-processors-sku-numbering-rwd.png.rendition.intel.web.1920.1080.png)
             * Bronze
               * [3204][11]
               * [3206R][12](Refresh)
           * [3rd][5]
+            * [Brief][14]
+            * naming rule
             * Silver
               * [4309Y][6](低電壓)
               * [4310][7] 
@@ -50,3 +53,5 @@ Reference:
 [10]:<https://ark.intel.com/content/www/tw/zh/ark/products/215270/intel-xeon-silver-4316-processor-30m-cache-2-30-ghz.html>
 [11]:<https://ark.intel.com/content/www/tw/zh/ark/products/193381/intel-xeon-bronze-3204-processor-8-25m-cache-1-90-ghz.html>
 [12]:<https://ark.intel.com/content/www/tw/zh/ark/products/197101/intel-xeon-bronze-3206r-processor-11m-cache-1-90-ghz.html>
+[13]:<https://www.intel.com/content/www/us/en/products/docs/processors/xeon/2nd-gen-xeon-scalable-processors-brief.html>
+[14]:<https://www.intel.com/content/www/us/en/products/docs/processors/xeon/3rd-gen-xeon-scalable-processors-brief.html>
