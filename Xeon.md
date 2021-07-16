@@ -14,9 +14,9 @@
       * [Brief][14]
       * naming rule
       * Silver
-        * [4309Y][6](低電壓)
+        * [4309Y][6]
         * [4310][7] 
-        * [4310T][8]（省電）https://www.intel.com.tw/content/dam/www/public/us/en/images/charts/2nd-gen-xeon-scalable-processors-sku-numbering-rwd.png.rendition.intel.web.1920.1080.png
+        * [4310T][8]https://www.intel.com.tw/content/dam/www/public/us/en/images/charts/2nd-gen-xeon-scalable-processors-sku-numbering-rwd.png.rendition.intel.web.1920.1080.png
         * [4314][9]
         * [4316][10] 
 
