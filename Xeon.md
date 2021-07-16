@@ -41,7 +41,7 @@
         * [4314][9]
         * [4316][10] 
 
-
+* [Sockets Supported by Intel® Xeon® Processors][15]
 
 [2]:<Intel-Xeon-Processor-Scalable-Family>
 [3]:<https://ark.intel.com/content/www/tw/zh/ark/products/series/125191/intel-xeon-scalable-processors.html>
@@ -56,3 +56,4 @@
 [12]:<https://ark.intel.com/content/www/tw/zh/ark/products/197101/intel-xeon-bronze-3206r-processor-11m-cache-1-90-ghz.html>
 [13]:<https://www.intel.com/content/www/us/en/products/docs/processors/xeon/2nd-gen-xeon-scalable-processors-brief.html>
 [14]:<https://www.intel.com/content/www/us/en/products/docs/processors/xeon/3rd-gen-xeon-scalable-processors-brief.html>
+[15]:<https://www.intel.com/content/www/us/en/support/articles/000055173/processors.html>
