@@ -19,6 +19,9 @@
         * Gen 
           * [1st][3]
           * [2nd][4]
+            * Bronze
+              * [3204][11]
+              * [3206R][12]
           * [3rd][5]
             * Silver
               * [4309Y][6](低電壓)
@@ -42,3 +45,5 @@ Reference:
 [8]:<https://ark.intel.com/content/www/tw/zh/ark/products/215283/intel-xeon-silver-4310t-processor-15m-cache-2-30-ghz.html>
 [9]:<https://ark.intel.com/content/www/tw/zh/ark/products/215269/intel-xeon-silver-4314-processor-24m-cache-2-40-ghz.html>
 [10]:<https://ark.intel.com/content/www/tw/zh/ark/products/215270/intel-xeon-silver-4316-processor-30m-cache-2-30-ghz.html>
+[11]:<https://ark.intel.com/content/www/tw/zh/ark/products/193381/intel-xeon-bronze-3204-processor-8-25m-cache-1-90-ghz.html>
+[12]:<https://ark.intel.com/content/www/tw/zh/ark/products/197101/intel-xeon-bronze-3206r-processor-11m-cache-1-90-ghz.html>
