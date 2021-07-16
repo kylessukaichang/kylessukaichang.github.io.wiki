@@ -1,8 +1,4 @@
-[Intel® Xeon® Scalable Processors][1]  
-
-## Details
-
-* [Scalable][2] 
+*[Intel® Xeon® Scalable Processors][1]  
   * Gen 
     * [1st][3]
       * socket
@@ -52,7 +48,6 @@
 
 
 [1]:<https://www.intel.com/content/www/us/en/products/details/processors/xeon/scalable.html>
-[2]:<Intel-Xeon-Processor-Scalable-Family>
 [3]:<https://ark.intel.com/content/www/tw/zh/ark/products/series/125191/intel-xeon-scalable-processors.html>
 [4]:<https://ark.intel.com/content/www/tw/zh/ark/products/series/192283/2nd-generation-intel-xeon-scalable-processors.html>
 [5]:<https://ark.intel.com/content/www/tw/zh/ark/products/series/204098/3rd-generation-intel-xeon-scalable-processors.html>
