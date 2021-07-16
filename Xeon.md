@@ -14,7 +14,7 @@ Up to 4 socket scalable performance, advanced reliability, and advanced security
 ### Intel® Xeon® Silver Processors
 Performance and power efficiency for entry compute, network and storage.
 
-＃## Intel® Xeon® Bronze Processors
+### Intel® Xeon® Bronze Processors
 Reliability and serviceability for small business and storage server solutions.”
 
 ## Details
