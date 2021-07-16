@@ -20,5 +20,5 @@
 [3]:<https://www.dell.com/zh-tw/work/shop/povw/storage-md1420> 
 [4]:<https://www.dell.com/zh-tw/work/shop/enterprise-products/t440-two-socket-5u-%E4%BC%BA%E6%9C%8D%E5%99%A8-intel/spd/poweredge-t440>
 [5]:<https://qrl.dell.com/Files/en-us/Html/Manuals/T440/ProcessorSettings_ScreenDetails=GUID-AC6A729A-E608-44B1-AFFC-E024F94B28C9=4=en-us=.html>
-[6]:<https://software.intel.com/content/www/us/en/develop/articles/intel-xeon-processor-scalable-family-technical-overview.html>
+[6]:<Intel-Xeon-Processor-Scalable-Family>
 [7]:<https://docs.vmware.com/tw/VMware-vSphere/7.0/com.vmware.vsphere.resmgmt.doc/GUID-1DAB8F35-BA86-4063-8459-55D2979B593E.html>
