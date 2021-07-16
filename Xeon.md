@@ -1,24 +1,24 @@
-      * [Scalable][2] 
-        * Gen 
-          * [1st][3]
-            * naming rule  
+* [Scalable][2] 
+  * Gen 
+    * [1st][3]
+      * naming rule  
 ![Product Numbering Convention for Intel Xeon Scalable Processors](https://s4.itho.me/sites/default/files/images/%EF%BC%A0BOX1_%E5%9C%96%E6%AA%94_CPU%E5%9C%96%E7%89%87%E4%BE%86%E6%BA%90_%E8%8B%B1%E7%89%B9%E7%88%BE.jpg)
-          * [2nd][4]
-            * [Brief][13]
-            * naming rule
+    * [2nd][4]
+      * [Brief][13]
+      * naming rule
 ![SKU Numbering](https://www.intel.com.tw/content/dam/www/public/us/en/images/charts/2nd-gen-xeon-scalable-processors-sku-numbering-rwd.png.rendition.intel.web.1920.1080.png)
-            * Bronze
-              * [3204][11]
-              * [3206R][12](Refresh)
-          * [3rd][5]
-            * [Brief][14]
-            * naming rule
-            * Silver
-              * [4309Y][6](低電壓)
-              * [4310][7] 
-              * [4310T][8]（省電）https://www.intel.com.tw/content/dam/www/public/us/en/images/charts/2nd-gen-xeon-scalable-processors-sku-numbering-rwd.png.rendition.intel.web.1920.1080.png
-              * [4314][9]
-              * [4316][10] 
+      * Bronze
+        * [3204][11]
+        * [3206R][12](Refresh)
+    * [3rd][5]
+      * [Brief][14]
+      * naming rule
+      * Silver
+        * [4309Y][6](低電壓)
+        * [4310][7] 
+        * [4310T][8]（省電）https://www.intel.com.tw/content/dam/www/public/us/en/images/charts/2nd-gen-xeon-scalable-processors-sku-numbering-rwd.png.rendition.intel.web.1920.1080.png
+        * [4314][9]
+        * [4316][10] 
 
 
 
