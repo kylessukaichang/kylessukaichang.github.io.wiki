@@ -20,11 +20,12 @@
           * [1st][3]
           * [2nd][4]
           * [3rd][5]
-            * [4309Y][6]
-            * [4310][7] 
-            * [4310T][8]
-            * [4314][9]
-            * [4316][10] 
+            * Silver
+              * [4309Y][6](低電壓)
+              * [4310][7] 
+              * [4310T][8]（省電）
+              * [4314][9]
+              * [4316][10] 
         * naming rule  
 ![Product Numbering Convention for Intel Xeon Scalable Processors](https://s4.itho.me/sites/default/files/images/%EF%BC%A0BOX1_%E5%9C%96%E6%AA%94_CPU%E5%9C%96%E7%89%87%E4%BE%86%E6%BA%90_%E8%8B%B1%E7%89%B9%E7%88%BE.jpg)
 
