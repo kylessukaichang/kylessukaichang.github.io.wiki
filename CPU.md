@@ -20,6 +20,11 @@
           * [1st][3]
           * [2nd][4]
           * [3rd][5]
+            * [4309Y][6]
+            * [4310][7] 
+            * [4310T][8]
+            * [4314][9]
+            * [4316][10] 
         * naming rule  
 ![Product Numbering Convention for Intel Xeon Scalable Processors](https://s4.itho.me/sites/default/files/images/%EF%BC%A0BOX1_%E5%9C%96%E6%AA%94_CPU%E5%9C%96%E7%89%87%E4%BE%86%E6%BA%90_%E8%8B%B1%E7%89%B9%E7%88%BE.jpg)
 
@@ -31,3 +36,8 @@ Reference:
 [3]:<https://ark.intel.com/content/www/tw/zh/ark/products/series/125191/intel-xeon-scalable-processors.html>
 [4]:<https://ark.intel.com/content/www/tw/zh/ark/products/series/192283/2nd-generation-intel-xeon-scalable-processors.html>
 [5]:<https://ark.intel.com/content/www/tw/zh/ark/products/series/204098/3rd-generation-intel-xeon-scalable-processors.html>
+[6]:<https://ark.intel.com/content/www/tw/zh/ark/products/215275/intel-xeon-silver-4309y-processor-12m-cache-2-80-ghz.html>
+[7]:<https://ark.intel.com/content/www/tw/zh/ark/products/215277/intel-xeon-silver-4310-processor-18m-cache-2-10-ghz.html>
+[8]:<https://ark.intel.com/content/www/tw/zh/ark/products/215283/intel-xeon-silver-4310t-processor-15m-cache-2-30-ghz.html>
+[9]:<https://ark.intel.com/content/www/tw/zh/ark/products/215269/intel-xeon-silver-4314-processor-24m-cache-2-40-ghz.html>
+[10]:<https://ark.intel.com/content/www/tw/zh/ark/products/215270/intel-xeon-silver-4316-processor-30m-cache-2-30-ghz.html>
