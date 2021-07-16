@@ -1,10 +1,17 @@
 * [Scalable][2] 
   * Gen 
     * [1st][3]
+      * socket
+        * FCLGA3647
       * naming rule  
 ![Product Numbering Convention for Intel Xeon Scalable Processors](https://s4.itho.me/sites/default/files/images/%EF%BC%A0BOX1_%E5%9C%96%E6%AA%94_CPU%E5%9C%96%E7%89%87%E4%BE%86%E6%BA%90_%E8%8B%B1%E7%89%B9%E7%88%BE.jpg)
     * [2nd][4]
       * [Brief][13]
+      * socket 
+        * except the Intel® Xeon® 9200 Processors
+          * FCLGA3647
+        * Intel® Xeon® 9200 Processors	
+          * Not Applicable (BGA packaging)
       * naming rule
 ![SKU Numbering](https://www.intel.com.tw/content/dam/www/public/us/en/images/charts/2nd-gen-xeon-scalable-processors-sku-numbering-rwd.png.rendition.intel.web.1920.1080.png)
       * Bronze
