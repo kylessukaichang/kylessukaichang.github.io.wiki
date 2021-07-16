@@ -24,8 +24,8 @@
         * N SKUs, are designed to support diverse network environments. 
         * P SKU: IaaS optimized for orchestration efficiency in high-frequency VM environments
         * V SKU: SaaS optimized SKU for orchestration efficiency in high-density, lower-power VM environments
-        * Q SKUs, optimized for liquid-cooled systems, provide HPC customers with max core count and frequencies delivering enhanced top-bin performance. 
-        * T SKU = Up to 10-year usability on select SKUs, support for higher case temperature (TCase)
+        * **Q SKUs, optimized for liquid-cooled systems, provide HPC customers with max core count and frequencies delivering enhanced top-bin performance. **
+        * **T SKU = Up to 10-year usability on select SKUs, support for higher case temperature (TCase)**
         * non-H/HL SKUs, are supported on a unique 1 or 2 socket platform. 
         * H and HL SKUs are only supported on a unique 4 or 8-socket platform. 
 
