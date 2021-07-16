@@ -1,7 +1,7 @@
-# Intel® Xeon® W Processors
+# [Intel® Xeon® W Processors][16]
 Intel® Xeon® W processors are designed for a wide range of creative professionals. Platforms featuring Intel® Xeon® W processors are the ultimate professional creator platforms, delivering outstanding performance, security, and reliability along with expanded platform capabilities for VFX, 3D rendering, complex 3D CAD, and AI development & edge deployments. 
 
-# Intel® Xeon® Scalable Familiy Processors
+# [Intel® Xeon® Scalable Familiy Processors][17]
 
 ## Intel® Xeon® Platinum Processors
 Advanced 2, 4 & 8 socket performance, designed for the most demanding workloads & services from the edge to cloud
@@ -76,3 +76,5 @@ Reliability and serviceability for small business and storage server solutions.�
 [13]:<https://www.intel.com/content/www/us/en/products/docs/processors/xeon/2nd-gen-xeon-scalable-processors-brief.html>
 [14]:<https://www.intel.com/content/www/us/en/products/docs/processors/xeon/3rd-gen-xeon-scalable-processors-brief.html>
 [15]:<https://www.intel.com/content/www/us/en/support/articles/000055173/processors.html>
+[16]:<https://www.intel.com/content/www/us/en/products/details/processors/xeon/w.html>
+[17]:<https://www.intel.com/content/www/us/en/products/details/processors/xeon/scalable.html>
