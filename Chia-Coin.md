@@ -28,7 +28,7 @@
 
 [Storage](Chia-Storage)  
 [Air Condition](Air-Condition)
-
+[Electronic power](Electronic-power)
 
 
 [1]:<https://www.backblaze.com/blog/experimenting-cloud-storage-for-chia-mining/>
