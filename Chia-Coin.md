@@ -26,7 +26,7 @@
   * [Chia奇亞幣礦災 硬碟繼續喊漲 廠商有2大新理由][10]  
   * [Chia全網有效算力30.97EiB 挖礦產出1210664枚][11]
 
-[Storage](Chia-Storage)
+[Storage](Chia-Storage)  
 [Air Condition](Air-Condition)
 
 
