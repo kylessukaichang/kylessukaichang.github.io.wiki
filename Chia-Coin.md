@@ -22,7 +22,9 @@
         * Chia Analysis: To Farm, or Not to Farm?   
   * [iXsystems TrueRack Series][8]
     * Flexible: Grow to multi-PB and virtualize
-    * Economical: Save 70% over AWS    
+    * Economical: Save 70% over AWS   
+  * [Chia奇亞幣礦災 硬碟繼續喊漲 廠商有2大新理由][10]  
+  * [Chia全網有效算力30.97EiB 挖礦產出1210664枚][11]
 
 [Storage](Chia-Storage)
 
@@ -37,3 +39,5 @@
 [7]:<https://www.tomshardware.com/news/even-free-chia-farming-wouldnt-be-profitable-at-scale-cloud-storage-provider-finds>
 [8]:<https://www.ixsystems.com/wp-content/uploads/2017/08/TrueRack_Datasheet_WEB.pdf>
 [9]:<https://github.com/Chia-Network/chia-blockchain/wiki/Pooling-User-Guide>
+[10]:<https://news.xfastest.com/others/98250/chia-hdd-ssd-price/>
+[11]:<https://news.cnyes.com/news/id/4684814>
