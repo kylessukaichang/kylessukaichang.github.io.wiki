@@ -7,6 +7,7 @@
   * [RAID 10(Redundant Array of Independent Disks Mode 10)][4]  
     * Performance + Redundant
   * [RAID 2][10] 
+    * Most of what RAID 2 offers is now is available in modern hard disks as a standard like ECC, so there's no reason to use it.
   * [RAID 3][8] 
     * [Techopedia Explains RAID 3][11]
       * The disks must spin in sync
