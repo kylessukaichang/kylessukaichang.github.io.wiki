@@ -13,6 +13,7 @@
       * The disks must spin in sync
         * so sequential read/write (R/W) operations achieve good performance. 
       * However, random R/W operations may take heavy hits in performance.
+    * [RAID-3 on the cheap -- is it possible?][12]
   * [RAID 4][9]
     * like RAID 3, but block level, not bit level.
   * [RAID 5][5]  
@@ -35,3 +36,4 @@
 [9]:<https://www.pcmag.com/encyclopedia/term/raid-3>
 [10]:<https://www.techopedia.com/definition/17275/raid-2>
 [11]:<https://www.techopedia.com/definition/17274/raid-3>
+[12]:<https://answers.microsoft.com/en-us/windows/forum/windows_10-hardware/raid-3-on-the-cheap-is-it-possible/bd40344e-6f1b-4e93-aab1-d781ad275f32>
