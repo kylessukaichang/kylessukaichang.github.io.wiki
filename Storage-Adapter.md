@@ -11,7 +11,12 @@
           * SATA擴充卡
           * RAID擴充卡
     * RAID 0
-      * 7000MB/s
+      * 7000MB/s 
+      * [RAID 0 Probability of Failure][4]
+        * The more drives in a RAID 0 array, the higher the probability of array failure.
+        * The formula: 
+          * if the probability of failure of each of n drives is p for a given period, then the probability of not failing is (1-p). 
+          * The probability of all drives functioning is (1-p)^n, and the probability that at least one drive will fail, causing the array to fail, is [1-(1-p)^n].
 
 * More Info   
   * [Apex Storage推出超狂轉接卡，大肚量可裝16組M.2 SATA固態硬碟，價格約台幣14000元][1] 
