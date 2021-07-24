@@ -1,6 +1,7 @@
 * Apex Storage
   * Storage Scaler
-    * M.2 SATA＊16
+    * Capacity
+      * M.2 SATA＊16
     * Electronic power
       * PCIe or PCIe 6pin
     * Data
