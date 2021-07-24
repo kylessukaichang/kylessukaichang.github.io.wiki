@@ -13,6 +13,7 @@
         * so sequential read/write (R/W) operations achieve good performance. 
       * However, random R/W operations may take heavy hits in performance.
   * [RAID 4][9]
+    * like RAID 3, but block level, not bit level.
   * [RAID 5][5]  
     * Performance + Redundant
   * [RAID 6][6]  
