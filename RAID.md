@@ -1,4 +1,4 @@
-[RAID][7]
+[RAID][7]  
 [Just a Bunch Of Disks,JBOD][1]  
 [RAID 0][2]  
 [RAID 1][3]  
