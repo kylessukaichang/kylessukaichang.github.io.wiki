@@ -17,9 +17,11 @@
   * [RAID 5][5]  
     * Performance + Redundant
     * one parity computation
+    * to recover from one failed drives.
   * [RAID 6][6]  
     * Performance + Redundant
     * either two parity computations instead of one or it performs the same parity computation on overlapping subsets of the data.
+    * to recover from two failed drives.
 
 [1]:<https://www.pcmag.com/encyclopedia/term/jbod>
 [2]:<https://www.pcmag.com/encyclopedia/term/raid-0>
