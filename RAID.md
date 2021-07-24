@@ -8,6 +8,9 @@
     * Performance + Redundant
   * [RAID 2][10] 
   * [RAID 3][8] 
+    * [Techopedia Explains RAID 3][11]
+      * The disks must spin in sync, so sequential read/write (R/W) operations achieve good performance. 
+      * However, random R/W operations may take heavy hits in performance.
   * [RAID 4][9]
   * [RAID 5][5]  
     * Performance + Redundant
@@ -24,3 +27,4 @@
 [8]:<https://www.pcmag.com/encyclopedia/term/raid-3>
 [9]:<https://www.pcmag.com/encyclopedia/term/raid-3>
 [10]:<https://www.techopedia.com/definition/17275/raid-2>
+[11]:<https://www.techopedia.com/definition/17274/raid-3>
