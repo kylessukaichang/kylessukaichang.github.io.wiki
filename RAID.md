@@ -14,7 +14,7 @@
         * so sequential read/write (R/W) operations achieve good performance. 
       * However, random R/W operations may take heavy hits in performance.
     * [RAID-3 on the cheap -- is it possible?][12]  
-      * Reply from Rob B. (Independent) Independent Advisor
+      * Replied from Rob B. (Independent) Independent Advisor
         * Personally I think the Software and Hybrid are a waste of time and misleading when claims of reliability are usually made. In most cases an effective backup plan is better than these. 
         * All too often the RAID software and/or Hybrid model actually cause a failure. Or what is supposed to protect the system in drive crashes and failures ends up being the cause of them. 
         * Hardware RAID is by far the best.
