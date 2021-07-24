@@ -6,9 +6,13 @@
       * ZFS
     * Developer
       * Facebook
-      * SUSE
+      * SUSE 
+        * SUSE Linux Enterprise
+          * 預設檔案系統
       * Fujitsu
       * Oracle
+  * Silent Data Corruption
+    *  
 
 
 
