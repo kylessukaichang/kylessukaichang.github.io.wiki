@@ -12,7 +12,12 @@
       * Fujitsu
       * Oracle
   * Silent Data Corruption  
-    *  
+    * 儲存裝置資料錯誤
+      * 硬碟運作時的震動
+      * 資料當初就到寫入錯誤的位置（Misdirected Write）
+      * 不完全寫入（Torn Write）
+      * 儲存單元不斷縮小造成的訊噪比下降
+      * 高速讀寫
 
 
 
