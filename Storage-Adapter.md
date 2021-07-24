@@ -11,10 +11,11 @@
           * RAID擴充卡
     * RAID 0
       * 7000MB/s
-   
-* [Apex Storage推出超狂轉接卡，大肚量可裝16組M.2 SATA固態硬碟，價格約台幣14000元][1] 
-* [The Storage Scaler Adds Up to 16 M.2 SATA Drives to Your Desktop, Workstation, or NAS][2]
-* [NVMe vs. M.2 vs. SATA – What’s the Difference?][3]
+
+* More Info   
+  * [Apex Storage推出超狂轉接卡，大肚量可裝16組M.2 SATA固態硬碟，價格約台幣14000元][1] 
+  * [The Storage Scaler Adds Up to 16 M.2 SATA Drives to Your Desktop, Workstation, or NAS][2]
+  * [NVMe vs. M.2 vs. SATA – What’s the Difference?][3]
 
 [1]:<https://www.hackster.io/news/the-storage-scaler-adds-up-to-16-m-2-sata-drives-to-your-desktop-workstation-or-nas-2144e4396d89>
 [2]:<https://www.hackster.io/news/the-storage-scaler-adds-up-to-16-m-2-sata-drives-to-your-desktop-workstation-or-nas-2144e4396d89>
