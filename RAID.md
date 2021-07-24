@@ -16,8 +16,10 @@
     * like RAID 3, but block level, not bit level.
   * [RAID 5][5]  
     * Performance + Redundant
+    * one parity computation
   * [RAID 6][6]  
     * Performance + Redundant
+    * either two parity computations instead of one or it performs the same parity computation on overlapping subsets of the data.
 
 [1]:<https://www.pcmag.com/encyclopedia/term/jbod>
 [2]:<https://www.pcmag.com/encyclopedia/term/raid-0>
