@@ -13,7 +13,11 @@
       * The disks must spin in sync
         * so sequential read/write (R/W) operations achieve good performance. 
       * However, random R/W operations may take heavy hits in performance.
-    * [RAID-3 on the cheap -- is it possible?][12]
+    * [RAID-3 on the cheap -- is it possible?][12]  
+      * Reply
+        * Personally I think the Software and Hybrid are a waste of time and misleading when claims of reliability are usually made. In most cases an effective backup plan is better than these. 
+        * All too often the RAID software and/or Hybrid model actually cause a failure. Or what is supposed to protect the system in drive crashes and failures ends up being the cause of them. 
+        * Hardware RAID is by far the best.
   * [RAID 4][9]
     * like RAID 3, but block level, not bit level.
   * [RAID 5][5]  
