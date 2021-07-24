@@ -10,5 +10,5 @@
 [2]:<https://www.pcmag.com/encyclopedia/term/raid-0>
 [3]:<https://www.pcmag.com/encyclopedia/term/raid-1>
 [4]:<https://www.pcmag.com/encyclopedia/term/raid-10>
-[5]:<>
-[6]:<>
+[5]:<https://www.pcmag.com/encyclopedia/term/raid-5>
+[6]:<https://www.pcmag.com/encyclopedia/term/raid-5>
