@@ -9,7 +9,8 @@
   * [RAID 2][10] 
   * [RAID 3][8] 
     * [Techopedia Explains RAID 3][11]
-      * The disks must spin in sync, so sequential read/write (R/W) operations achieve good performance. 
+      * The disks must spin in sync
+        * so sequential read/write (R/W) operations achieve good performance. 
       * However, random R/W operations may take heavy hits in performance.
   * [RAID 4][9]
   * [RAID 5][5]  
