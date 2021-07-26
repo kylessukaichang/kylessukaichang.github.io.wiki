@@ -6,7 +6,8 @@
 * [Internal Hard Drive](Chia-Storage-Internal-Hard-Drive) 
 * [USB Hub](Chia-Storage-USB-Hub)  
 * [USB Y-Cable](USB-Y-Cable)
-* [Electronic power](Chia-Storage-Electronic-power)
+* [Electronic power](Chia-Storage-Electronic-power)  
+* [USB Maximum Power](USB-Maximum-Power)
 
 
 
