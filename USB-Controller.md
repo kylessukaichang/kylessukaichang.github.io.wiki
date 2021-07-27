@@ -8,6 +8,8 @@
     * [USB endpoint][3] 
 * [on most Intel XHCI controllers][6]
   * There is a hardware limit of 96 endpoints 
+* [Windows – How to increase the maximum number of USB devices that can be connected at one time in Windows 7][7]
+  *One can connect up to 127 devices, including the hub devices, to a single USB host controller. 
 * [USBView][5]
 
 
@@ -17,3 +19,4 @@
 [4]:<https://helpdeskgeek.com/help-desk/how-to-fix-not-enough-usb-controller-resources-on-windows-10/>
 [5]:<https://docs.microsoft.com/en-us/windows-hardware/drivers/debugger/usbview?redirectedfrom=MSDN>
 [6]:<https://serverfault.com/questions/683404/intel-usb-3-0-extensible-host-controller-exceeded-number-of-supported-devices>
+[7]:<https://itectec.com/superuser/how-to-increase-the-maximum-number-of-usb-devices-that-can-be-connected-at-one-time-in-windows-7/>
