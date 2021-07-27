@@ -3,7 +3,12 @@
     * 3.5" * 8
     * 2.5" * 2
     * ODD * 1 
-    * Water-cooling
+    * Water-cooling  
+* Thermaltake 
+    * [Core W200][2]
+      * XL-ATX 
+      * CA-1F5-00F1WN-00
 
 
-[1]:<https://24h.pchome.com.tw/prod/DRAE10-A9009LHPI?fq=/S/DRAE10>
+[1]:<https://24h.pchome.com.tw/prod/DRAE10-A9009LHPI?fq=/S/DRAE10> 
+[2]:<https://pangoly.com/en/review/thermaltake-core-w200>
