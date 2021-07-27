@@ -6,6 +6,7 @@
   * a total of 254 endpoints per USB 3.0 controller, a massive improvement over current Intel and older AMD architecture. 
     * [Endpoints][2]
     * [USB endpoint][3] 
+    * [Endpoint limitations][10]
 * [on most Intel XHCI controllers][6]
   * There is a hardware limit of 96 endpoints 
 * [Windows – How to increase the maximum number of USB devices that can be connected at one time in Windows 7][7]  
@@ -26,3 +27,4 @@
 [7]:<https://itectec.com/superuser/how-to-increase-the-maximum-number-of-usb-devices-that-can-be-connected-at-one-time-in-windows-7/>
 [8]:<https://www.quora.com/What-is-the-max-number-of-USB-3-0-ports-you-can-have-on-a-single-USB-hub>
 [9]:<https://appuals.com/fix-not-enough-usb-controller-resources/>
+[10]:<https://www.cambrionix.com/help_pages/connecting-devices/endpoint-limitation>
