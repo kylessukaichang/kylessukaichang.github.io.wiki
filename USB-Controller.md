@@ -16,7 +16,7 @@
   * The theoretical maximum for an xHCI USB controller (the type used for USB 3.0) is 255 devices, but most controllers only support 96 or 127.
 * [Fix: Not Enough USB Controller Resources][9]
 * [USBView][5]
-
+* [USB Topology][11]
 
 [1]:<https://www.raspberrypi.org/documentation/hardware/raspberrypi/usb/README.md>
 [2]:<https://www.beyondlogic.org/usbnutshell/usb3.shtml#Endpoints>
@@ -28,3 +28,4 @@
 [8]:<https://www.quora.com/What-is-the-max-number-of-USB-3-0-ports-you-can-have-on-a-single-USB-hub>
 [9]:<https://appuals.com/fix-not-enough-usb-controller-resources/>
 [10]:<https://www.cambrionix.com/help_pages/connecting-devices/endpoint-limitation>
+[11]:<http://www.usblyzer.com/usb-topology.htm>
