@@ -6,6 +6,8 @@
   * a total of 254 endpoints per USB 3.0 controller, a massive improvement over current Intel and older AMD architecture. 
     * [Endpoints][2]
     * [USB endpoint][3] 
+* [on most Intel XHCI controllers][6]
+  * There is a hardware limit of 96 endpoints 
 * [USBView][5]
 
 
@@ -14,3 +16,4 @@
 [3]:<https://docs.microsoft.com/zh-tw/windows-hardware/drivers/usbcon/usb-endpoints-and-their-pipes> 
 [4]:<https://helpdeskgeek.com/help-desk/how-to-fix-not-enough-usb-controller-resources-on-windows-10/>
 [5]:<https://docs.microsoft.com/en-us/windows-hardware/drivers/debugger/usbview?redirectedfrom=MSDN>
+[6]:<https://serverfault.com/questions/683404/intel-usb-3-0-extensible-host-controller-exceeded-number-of-supported-devices>
