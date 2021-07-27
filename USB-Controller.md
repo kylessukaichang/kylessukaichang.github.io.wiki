@@ -5,10 +5,12 @@
 * [AM4 based systems][4]
   * a total of 254 endpoints per USB 3.0 controller, a massive improvement over current Intel and older AMD architecture. 
     * [Endpoints][2]
-    * [USB endpoint][3]
+    * [USB endpoint][3] 
+* [USBView][5]
 
 
 [1]:<https://www.raspberrypi.org/documentation/hardware/raspberrypi/usb/README.md>
 [2]:<https://www.beyondlogic.org/usbnutshell/usb3.shtml#Endpoints>
 [3]:<https://docs.microsoft.com/zh-tw/windows-hardware/drivers/usbcon/usb-endpoints-and-their-pipes> 
 [4]:<https://helpdeskgeek.com/help-desk/how-to-fix-not-enough-usb-controller-resources-on-windows-10/>
+[5]:<https://docs.microsoft.com/en-us/windows-hardware/drivers/debugger/usbview?redirectedfrom=MSDN>
