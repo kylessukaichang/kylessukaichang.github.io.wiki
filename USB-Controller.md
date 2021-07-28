@@ -14,6 +14,14 @@
 * [What is the max number of USB 3.0 ports you can have on a single USB hub?][8]
   * Theoretically speaking, this limit is actually determined by the USB controller in your system.
   * The theoretical maximum for an xHCI USB controller (the type used for USB 3.0) is 255 devices, but most controllers only support 96 or 127.
+* [HOW MANY USB DEVICES CAN I CONNECT?][12]  
+  * Maximum tiers
+    * The tier number for any USB device is the number of non-root hubs in the connection chain plus 2. 
+    * The USB specification is limited to a maximum of 7 tiers. 
+    * Therefore, for there is a hard limit of 5 daisy-chained hubs (not counting the root hub).
+  * Controller v.s hub
+    *Keep in mind that many low-cost USB expansion cards just add an internal hub.
+  *
 * [Fix: Not Enough USB Controller Resources][9]
 * [USBView][5]
 * [USB Topology][11]
@@ -29,3 +37,4 @@
 [9]:<https://appuals.com/fix-not-enough-usb-controller-resources/>
 [10]:<https://www.cambrionix.com/help_pages/connecting-devices/endpoint-limitation>
 [11]:<http://www.usblyzer.com/usb-topology.htm>
+[12]:<https://acroname.com/blog/how-many-usb-devices-can-i-connect>
