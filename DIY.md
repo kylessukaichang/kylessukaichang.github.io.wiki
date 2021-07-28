@@ -14,7 +14,7 @@
         * [Athena /雅典娜][2]
       * 【荷蘭STREACOM】
         * [BC1 Benchtable 1.1 裸測平台 黑 （BC1.1新版）][3]
-      * Thermaltake 曜越 
+      * Thermaltake 曜越  
         [Core P5壁掛式ATX機殼][4]
     * Motherboard
       * 微星 
