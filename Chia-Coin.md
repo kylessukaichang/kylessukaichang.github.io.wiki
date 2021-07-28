@@ -27,9 +27,10 @@
   * [缺料...燒向伺服器鏈][13]
   * [Chia全網有效算力30.97EiB 挖礦產出1210664枚][11]
 
-[Storage](Chia-Storage)  
-[Air Condition](Air-Condition)  
-[Electronic power](Electronic-power)  
+* [Storage](Chia-Storage)  
+* [Air Condition](Air-Condition)  
+* [Electronic power](Electronic-power)  
+* [DIY](DIY)
 
 
 [1]:<https://www.backblaze.com/blog/experimenting-cloud-storage-for-chia-mining/>
