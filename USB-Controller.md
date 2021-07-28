@@ -21,7 +21,11 @@
     * Therefore, for there is a hard limit of 5 daisy-chained hubs (not counting the root hub).
   * Controller v.s hub
     * Keep in mind that many low-cost USB expansion cards just add an internal hub.
-  *
+  * USB ENDPOINTS
+    * Each USB device can define up to 32 endpoints (16 inputs and 16 outputs though one must be a control endpoint)
+      * most devices only define 2 or 3 endpoints (e.g. data in, data out, and a control endpoint).
+      * Hubs themselves also define at least a control endpoint. 
+    * 
 * [Fix: Not Enough USB Controller Resources][9]
 * [USBView][5]
 * [USB Topology][11]
