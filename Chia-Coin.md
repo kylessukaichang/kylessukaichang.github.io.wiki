@@ -24,6 +24,7 @@
     * Flexible: Grow to multi-PB and virtualize
     * Economical: Save 70% over AWS   
   * [Chia奇亞幣礦災 硬碟繼續喊漲 廠商有2大新理由][10]  
+  * [缺料...燒向伺服器鏈][13]
   * [Chia全網有效算力30.97EiB 挖礦產出1210664枚][11]
 
 [Storage](Chia-Storage)  
@@ -43,3 +44,4 @@
 [10]:<https://news.xfastest.com/others/98250/chia-hdd-ssd-price/>
 [11]:<https://news.cnyes.com/news/id/4684814>
 [12]:<https://www.coinbase.com/price/chia-network>
+[13]:<https://udn.com/news/story/7240/5560448>
