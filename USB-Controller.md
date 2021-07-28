@@ -25,7 +25,8 @@
     * Each USB device can define up to 32 endpoints (16 inputs and 16 outputs though one must be a control endpoint)
       * most devices only define 2 or 3 endpoints (e.g. data in, data out, and a control endpoint).
       * Hubs themselves also define at least a control endpoint. 
-    * 
+    * The XHCI specification allows for a massive 7,906 enpoints! 
+      * However, common implementations of the XHCI controllers impose their own limit on the total number of endpoints to 96. 
 * [Fix: Not Enough USB Controller Resources][9]
 * [USBView][5]
 * [USB Topology][11]
