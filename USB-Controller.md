@@ -20,7 +20,7 @@
     * The USB specification is limited to a maximum of 7 tiers. 
     * Therefore, for there is a hard limit of 5 daisy-chained hubs (not counting the root hub).
   * Controller v.s hub
-    *Keep in mind that many low-cost USB expansion cards just add an internal hub.
+    * Keep in mind that many low-cost USB expansion cards just add an internal hub.
   *
 * [Fix: Not Enough USB Controller Resources][9]
 * [USBView][5]
