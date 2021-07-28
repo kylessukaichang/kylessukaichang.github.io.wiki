@@ -15,7 +15,8 @@
       * 【荷蘭STREACOM】
         * [BC1 Benchtable 1.1 裸測平台 黑 （BC1.1新版）][3]
       * Thermaltake 曜越  
-        [Core P5壁掛式ATX機殼][4]
+        [Core P5壁掛式ATX機殼][4]  
+        [Core P5 tg ti][7]
     * Motherboard
       * 微星 
         * [Z590-A PRO][5] 
@@ -33,3 +34,4 @@
 [4]:<https://24h.pchome.com.tw/prod/DRAE29-A9006NFSM?fq=/S/DRAE9Y>
 [5]:<https://24h.pchome.com.tw/prod/DSAJ28-A900B569L?fq=/S/DSAJ9V>
 [6]:<https://www.amazon.com/FebSmart-Superspeed-Self-Powered-Technology-FS-4C-U8S-Pro/dp/B07WCQ64RN/ref=sr_1_7_sspa?dchild=1&keywords=Protronix+4-Port+USB+3.0+PCI+Express+PCIe+Host+Controller+Card&qid=1627467799&sr=8-7-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUEzU0lVWks1NkNQTjVUJmVuY3J5cHRlZElkPUEwOTk2OTc4MTdFSzIzVE5WWkpIWCZlbmNyeXB0ZWRBZElkPUEwNDc5OTU1Q1kxVTNWMk01WFNVJndpZGdldE5hbWU9c3BfbXRmJmFjdGlvbj1jbGlja1JlZGlyZWN0JmRvTm90TG9nQ2xpY2s9dHJ1ZQ==>
+[7]:<https://24h.pchome.com.tw/prod/DRAE9Y-A9009QU82?fq=/S/DRAE0P>
