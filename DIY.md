@@ -26,7 +26,10 @@
           * 4 Dedicated 5Gbps Channels 
             * 20Gbps Total Banwidth
           * Build in Self-Powered Technology
-            * No Need Additional Power Supply 
+            * No Need Additional Power Supply
+    * Fan
+      * TITAN
+        * [防水防塵風扇(14025)][8] 
 
 [1]:<https://www.pcworld.com/article/3572335/when-should-you-replace-your-pc-ask-an-expert.html?utm_campaign=subscribers-NaN&utm_medium=subscribers_push_notification&utm_source=subscribers>
 [2]:<https://24h.pchome.com.tw/prod/DRAE5M-A900ALFBX?fq=/S/DRAE1K>
@@ -35,3 +38,4 @@
 [5]:<https://24h.pchome.com.tw/prod/DSAJ28-A900B569L?fq=/S/DSAJ9V>
 [6]:<https://www.amazon.com/FebSmart-Superspeed-Self-Powered-Technology-FS-4C-U8S-Pro/dp/B07WCQ64RN/ref=sr_1_7_sspa?dchild=1&keywords=Protronix+4-Port+USB+3.0+PCI+Express+PCIe+Host+Controller+Card&qid=1627467799&sr=8-7-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUEzU0lVWks1NkNQTjVUJmVuY3J5cHRlZElkPUEwOTk2OTc4MTdFSzIzVE5WWkpIWCZlbmNyeXB0ZWRBZElkPUEwNDc5OTU1Q1kxVTNWMk01WFNVJndpZGdldE5hbWU9c3BfbXRmJmFjdGlvbj1jbGlja1JlZGlyZWN0JmRvTm90TG9nQ2xpY2s9dHJ1ZQ==>
 [7]:<https://24h.pchome.com.tw/prod/DRAE9Y-A9009QU82?fq=/S/DRAE0P>
+[8]:<https://24h.pchome.com.tw/prod/DRAE2O-A79263270?fq=/S/DRAE2I>
