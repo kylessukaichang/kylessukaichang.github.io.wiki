@@ -15,7 +15,7 @@
         * [BC1 Benchtable 1.1 裸測平台 黑 （BC1.1新版）][3]
       * Thermaltake 曜越  
         [Core P5壁掛式ATX機殼][4]  
-        [Core P5 tg ti][7]
+        [Core P5 tg ti][7]  
     * Motherboard
       * 微星 
         * [Z590-A PRO][5] 
