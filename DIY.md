@@ -12,7 +12,14 @@
       * Xigmatek 
         * [Athena /雅典娜][2]
       * 【荷蘭STREACOM】
-        * [BC1 Benchtable 1.1 裸測平台 黑 （BC1.1新版）][3]
+        * [BC1 Benchtable 1.1 裸測平台 黑 （BC1.1新版）][3]  
+      * 美國維達
+        * [全鋁大氣式主機殼-高效能版][]
+          * DIY
+          * 個性
+          * 水冷
+          * atx
+          * 電競遊戲雙顯示卡
       * Thermaltake 曜越  
         [Core P5壁掛式ATX機殼][4]  
         [Core P5 tg ti][7]  
@@ -46,3 +53,4 @@
 [8]:<https://24h.pchome.com.tw/prod/DRAE2O-A79263270?fq=/S/DRAE2I>
 [9]:<https://www.techbang.com/posts/55453-no-fan-power-supply-new-selection-seasonic-launch-prime-600w-titanium-fanless>
 [10]:<https://www.isunfar.com.tw/product/?prodseq=290398#/bcNo=21&ept=67>
+[11]:<https://24h.pchome.com.tw/prod/DRAE17-A900BA638>
