@@ -1,5 +1,4 @@
-      * Thermaltake 曜越 
-        [Core P5壁掛式ATX機殼][4]* [When should you replace your PC? | Ask an expert][1]
+* [When should you replace your PC? | Ask an expert][1]
   * The groundwork was laid at the time of purchase for milking the heck out of this PC:  
     * overclockable CPU  
     * motherboard with four RAM slots  
