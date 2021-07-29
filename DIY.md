@@ -20,6 +20,10 @@
           * 水冷
           * atx
           * 電競遊戲雙顯示卡
+      * darkFlash 
+        * [Blade-X(DF01-0015)][12]
+          * 開放式機箱/電腦機殼
+          * 黑橘色(不含風扇)
       * Thermaltake 曜越  
         [Core P5壁掛式ATX機殼][4]  
         [Core P5 tg ti][7]  
@@ -54,3 +58,4 @@
 [9]:<https://www.techbang.com/posts/55453-no-fan-power-supply-new-selection-seasonic-launch-prime-600w-titanium-fanless>
 [10]:<https://www.isunfar.com.tw/product/?prodseq=290398#/bcNo=21&ept=67>
 [11]:<https://24h.pchome.com.tw/prod/DRAE17-A900BA638>
+[12]:<https://24h.pchome.com.tw/prod/DRAECR-A900AVN43>
