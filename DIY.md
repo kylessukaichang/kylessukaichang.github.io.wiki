@@ -31,7 +31,10 @@
         * [防水防塵風扇(14025)][8] 
     * Power Supply
       * Seasonic 海韻 
-        * [PRIME 600 Titanium Fanless][9]
+        * [PRIME 600 Titanium Fanless][9]  
+          * 適用規格：ATX
+          * 輸出瓦特數：600W
+          * [保固期限：10年][10]
 
 [1]:<https://www.pcworld.com/article/3572335/when-should-you-replace-your-pc-ask-an-expert.html?utm_campaign=subscribers-NaN&utm_medium=subscribers_push_notification&utm_source=subscribers>
 [2]:<https://24h.pchome.com.tw/prod/DRAE5M-A900ALFBX?fq=/S/DRAE1K>
@@ -42,3 +45,4 @@
 [7]:<https://24h.pchome.com.tw/prod/DRAE9Y-A9009QU82?fq=/S/DRAE0P>
 [8]:<https://24h.pchome.com.tw/prod/DRAE2O-A79263270?fq=/S/DRAE2I>
 [9]:<https://www.techbang.com/posts/55453-no-fan-power-supply-new-selection-seasonic-launch-prime-600w-titanium-fanless>
+[10]:<https://www.isunfar.com.tw/product/?prodseq=290398#/bcNo=21&ept=67>
