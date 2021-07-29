@@ -2,9 +2,11 @@
   * 美商維達  
     * [minercase DISKCASE Chia主機殼][26]  
   * NetShelter
-    * [2 Post Rack 45U(AR201)][27]
-    * [Fixed Shelf 50lbs/22.7kg Black(AR8105BLK)][28]
-    * [Fixed Shelf 250lbs/114kg Black(AR8122BLK)][29]
+    * Open Frame Racks
+      * [2 Post Rack 45U(AR201)][27]
+    * Shelving
+      * [Fixed Shelf 50lbs/22.7kg Black(AR8105BLK)][28]
+      * [Fixed Shelf 250lbs/114kg Black(AR8122BLK)][29]
 * Sata 3.5" to USB  
   * Neeyer
     * [SATA to USB 3.0][2]  
