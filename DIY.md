@@ -49,6 +49,9 @@
          * [ToughArmor MB516SP-B][16]
            * Rugged Full Metal 
            * 16 Bay 2.5" SAS/SATA SSD/HDD Backplane 
+    * 3.5 to 2 X 2.5-Inch Bay Converter
+      * SILVERSTONE 
+        * [SDP08][17]
     * Fan
       * TITAN
         * [防水防塵風扇(14025)][8] 
@@ -79,3 +82,4 @@
 [14]:<https://www.tomshardware.com/how-to/use-external-hard-drive-internal>
 [15]:<https://www.amazon.com/HELOIA-Multiple-Drive-Mining-Frame/dp/B097MBNZBG/ref=sr_1_57?dchild=1&keywords=OPEN-AIR+computer+case&qid=1627561265&sr=8-57>
 [16]:<https://www.newegg.com/icy-dock-mb516sp-b/p/17-994-215>
+[17]:<https://www.amazon.com/SILVERSTONE-SDP08-3-5-2-5-Inch-Converter/dp/B002BH3Z8E>
