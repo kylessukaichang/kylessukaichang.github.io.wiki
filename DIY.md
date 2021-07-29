@@ -39,7 +39,11 @@
           * 4 Dedicated 5Gbps Channels 
             * 20Gbps Total Banwidth
           * Build in Self-Powered Technology
-            * No Need Additional Power Supply
+            * No Need Additional Power Supply 
+    * Hard Drive Cage
+      * TSKF
+        * Stainless Steel Cage Hard Drive Tray Rack with Fan Space
+          * Adapter Rack Bracket SATA 5.25" to 5X 3.5 Rack PC Supplies for Computer SAS
     * Fan
       * TITAN
         * [防水防塵風扇(14025)][8] 
