@@ -27,6 +27,9 @@
       * Thermaltake 曜越  
         [Core P5壁掛式ATX機殼][4]  
         [Core P5 tg ti][7]  
+      * HELOIA 
+        * [Open Air Mining Rig Frame][15]
+          * 12/24/34 Multiple Hard Drive 
     * Motherboard
       * 微星 
         * [Z590-A PRO][5] 
@@ -65,3 +68,4 @@
 [12]:<https://24h.pchome.com.tw/prod/DRAECR-A900AVN43>
 [13]:<https://www.crucial.tw/support/articles-faq-ssd/dangerous-molex-to-sata-cables>
 [14]:<https://www.tomshardware.com/how-to/use-external-hard-drive-internal>
+[15]:<https://www.amazon.com/HELOIA-Multiple-Drive-Mining-Frame/dp/B097MBNZBG/ref=sr_1_57?dchild=1&keywords=OPEN-AIR+computer+case&qid=1627561265&sr=8-57>
