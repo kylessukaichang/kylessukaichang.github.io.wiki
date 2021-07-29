@@ -46,8 +46,10 @@
           * 適用規格：ATX
           * 輸出瓦特數：600W
           * [保固期限：10年][10]
-      * Security
-        * [Molex對SATA轉接線可能會危害SSD][13]
+    * Security
+      * [Molex對SATA轉接線可能會危害SSD][13]
+    * Miscellaneous
+      * [How to Use an External Drive for Internal Storage][14]
 
 [1]:<https://www.pcworld.com/article/3572335/when-should-you-replace-your-pc-ask-an-expert.html?utm_campaign=subscribers-NaN&utm_medium=subscribers_push_notification&utm_source=subscribers>
 [2]:<https://24h.pchome.com.tw/prod/DRAE5M-A900ALFBX?fq=/S/DRAE1K>
@@ -62,3 +64,4 @@
 [11]:<https://24h.pchome.com.tw/prod/DRAE17-A900BA638>
 [12]:<https://24h.pchome.com.tw/prod/DRAECR-A900AVN43>
 [13]:<https://www.crucial.tw/support/articles-faq-ssd/dangerous-molex-to-sata-cables>
+[14]:<https://www.tomshardware.com/how-to/use-external-hard-drive-internal>
