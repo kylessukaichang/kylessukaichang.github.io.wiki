@@ -13,4 +13,5 @@
 * [USB Controller/Root Port](USB-Controller/Root-Port])  
   * [USB Controller PCIe Expansion Card](USB-Controller-PCIe-Expansion-Card) 
 * [Computer Case](Computer-Case)
+* [Power Supply](Power-Supply)
  
