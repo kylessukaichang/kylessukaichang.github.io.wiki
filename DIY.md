@@ -44,6 +44,11 @@
       * TSKF
         * Stainless Steel Cage Hard Drive Tray Rack with Fan Space
           * Adapter Rack Bracket SATA 5.25" to 5X 3.5 Rack PC Supplies for Computer SAS
+    * Backplane Cage for 2x External 5.25" Bay
+       * ICY DOCK 
+         * [ToughArmor MB516SP-B][16]
+           * Rugged Full Metal 
+           * 16 Bay 2.5" SAS/SATA SSD/HDD Backplane 
     * Fan
       * TITAN
         * [防水防塵風扇(14025)][8] 
@@ -73,3 +78,4 @@
 [13]:<https://www.crucial.tw/support/articles-faq-ssd/dangerous-molex-to-sata-cables>
 [14]:<https://www.tomshardware.com/how-to/use-external-hard-drive-internal>
 [15]:<https://www.amazon.com/HELOIA-Multiple-Drive-Mining-Frame/dp/B097MBNZBG/ref=sr_1_57?dchild=1&keywords=OPEN-AIR+computer+case&qid=1627561265&sr=8-57>
+[16]:<https://www.newegg.com/icy-dock-mb516sp-b/p/17-994-215>
