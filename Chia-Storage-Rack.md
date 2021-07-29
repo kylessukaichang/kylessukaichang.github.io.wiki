@@ -1,6 +1,10 @@
 * Rack
   * 美商維達  
-    [minercase DISKCASE Chia主機殼][26]  
+    * [minercase DISKCASE Chia主機殼][26]  
+  * NetShelter
+    * [2 Post Rack 45U(AR201)][27]
+    * [Fixed Shelf 50lbs/22.7kg Black(AR8105BLK)][28]
+    * [Fixed Shelf 250lbs/114kg Black(AR8122BLK)][29]
 * Sata 3.5" to USB  
   * Neeyer
     * [SATA to USB 3.0][2]  
@@ -22,3 +26,6 @@
 [4]:<https://www.ebay.com/itm/SEAGATE-Expansion-STEB8000100-ASM1153-94V-0-PCB-Sata-USB-Replacement-Board/293098894236>
 [21]:<https://24h.pchome.com.tw/prod/DCACQH-A9009T6QT> 
 [26]:<https://24h.pchome.com.tw/prod/DRAE4J-A900BI76K?fq=/S/DRAEDN>
+[27]:<https://www.apc.com/shop/us/en/products/NetShelter-2-Post-Rack-45U-12-24-Threaded-Holes-Black/P-AR201>
+[28]:<https://www.apc.com/shop/us/en/products/Fixed-Shelf-50lbs-22-7kg-Black/P-AR8105BLK#>
+[29]:<https://www.apc.com/shop/us/en/products/Fixed-Shelf-250lbs-114kg-Black/P-AR8122BLK>
