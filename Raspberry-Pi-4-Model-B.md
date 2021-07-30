@@ -8,6 +8,9 @@
           * 使用 Micron 的 LPDDR4 SDRAM 記憶體 8GB，而 BCM2711 可定址到 16GB。
         * [32GB][4]
           * When running in 32-bit mode, the ARM uses LPAE mode to enable it to access the full 32GB address space
+  * OS
+    * [8G 版本][6]
+      * 可搭配 64-bit 的作業系統，例如 Ubuntu 20.04 LTS
   * [additional][2]
     * USB 
       * VL805
