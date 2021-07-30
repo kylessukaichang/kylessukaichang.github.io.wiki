@@ -1,12 +1,21 @@
 * Raspberry Pi 4 Model B
   * Broadcom chip
     * [BCM2711][1]
+      * Maximum DRAM
+        * 32GB
   * [additional][2]
     * USB 
       * VL805
     * Ethernet 
-      * BCM54213PE
+      * BCM54213PE 
+  * Package
+    * Raspberry Pi 4 Model B/8G
+    * SanDisk 32G microSD卡
+    * [鋁合金散熱外殼帶雙風扇][3]
+    * 官方原廠5.1V/3A電源
+    * 官方原廠HDMI線(1M)
 
 
 [1]:<https://www.raspberrypi.org/documentation/hardware/raspberrypi/bcm2711/README.md>
 [2]:<https://www.raspberrypi.com.tw/28040/raspberry-pi-4-model-b/>
+[3]:<https://www.raspberrypi.com.tw/27244/raspberry-pi-aluminum-case-with-dual-cooling-fan-for-pi-4-model-b/>
