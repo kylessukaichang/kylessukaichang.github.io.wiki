@@ -1,3 +1,4 @@
+* [建制指南][18]
 * [When should you replace your PC? | Ask an expert][1]
   * The groundwork was laid at the time of purchase for milking the heck out of this PC:  
     * overclockable CPU  
@@ -83,3 +84,4 @@
 [15]:<https://www.amazon.com/HELOIA-Multiple-Drive-Mining-Frame/dp/B097MBNZBG/ref=sr_1_57?dchild=1&keywords=OPEN-AIR+computer+case&qid=1627561265&sr=8-57>
 [16]:<https://www.newegg.com/icy-dock-mb516sp-b/p/17-994-215>
 [17]:<https://www.amazon.com/SILVERSTONE-SDP08-3-5-2-5-Inch-Converter/dp/B002BH3Z8E>
+[18]:<https://www.intel.com.tw/content/www/tw/zh/gaming/resources/overview.html>
