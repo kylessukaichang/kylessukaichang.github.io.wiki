@@ -2,7 +2,8 @@
   * Broadcom chip
     * [BCM2711][1]
       * Maximum DRAM
-        * 32GB
+        * [32GB][4]
+          * When running in 32-bit mode, the ARM uses LPAE mode to enable it to access the full 32GB address space
   * [additional][2]
     * USB 
       * VL805
@@ -19,3 +20,4 @@
 [1]:<https://www.raspberrypi.org/documentation/hardware/raspberrypi/bcm2711/README.md>
 [2]:<https://www.raspberrypi.com.tw/28040/raspberry-pi-4-model-b/>
 [3]:<https://www.raspberrypi.com.tw/27244/raspberry-pi-aluminum-case-with-dual-cooling-fan-for-pi-4-model-b/>
+[4]:<https://datasheets.raspberrypi.org/bcm2711/bcm2711-peripherals.pdf>
