@@ -1,5 +1,6 @@
 * [建制指南][18]  
-  * [How to Use Raspberry Pi to Farm Chia Coin][23]
+  * [How to Use Raspberry Pi to Farm Chia Coin][23]  
+    * [byobu][24]
 * [When should you replace your PC? | Ask an expert][1]
   * The groundwork was laid at the time of purchase for milking the heck out of this PC:  
     * overclockable CPU  
@@ -110,3 +111,4 @@
 [21]:<https://www.amazon.com/dp/B08KQCDHW8/ref=twister_B08ZS2R1BY?_encoding=UTF8&th=1>
 [22]:<https://24h.pchome.com.tw/prod/DRAC0H-A900B3UTJ?fq=/S/DRAC9O>
 [23]:<https://www.tomshardware.com/how-to/raspberry-pi-chia-coin>
+[24]:<https://en.wikipedia.org/wiki/Byobu_(software)>
