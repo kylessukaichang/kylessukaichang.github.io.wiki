@@ -46,7 +46,9 @@
           * TEAMGROUP
             * T-CREATE
               * Expert
-                *
+                * [PCIe SSD][20]
+                  * 12年超長保固
+                    * [Amazon][21]
     * Motherboard
       * 微星 
         * [Z590-A PRO][5] 
@@ -102,3 +104,5 @@
 [17]:<https://www.amazon.com/SILVERSTONE-SDP08-3-5-2-5-Inch-Converter/dp/B002BH3Z8E>
 [18]:<https://www.intel.com.tw/content/www/tw/zh/gaming/resources/overview.html>
 [19]:<https://www.teamgroupinc.com/tw/product/class-10l>
+[20]:<https://www.teamgroupinc.com/tw/product/expert-pcie-ssd>
+[21]:<https://www.amazon.com/dp/B08KQCDHW8/ref=twister_B08ZS2R1BY?_encoding=UTF8&th=1>
