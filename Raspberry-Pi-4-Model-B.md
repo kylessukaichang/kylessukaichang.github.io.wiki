@@ -2,6 +2,7 @@
   * Broadcom chip
     * [BCM2711][1]
       * Maximum DRAM
+        * 8GB
         * 16GB
         * [32GB][4]
           * When running in 32-bit mode, the ARM uses LPAE mode to enable it to access the full 32GB address space
