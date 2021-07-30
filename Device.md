@@ -6,6 +6,7 @@
     |Surface Go|Pentium Gold 4415y|Kaby Lake|UHD Graphics 615|<ul><li>speed increases</li><li>support for 4K UHD "premium" (DRM encoded) streaming services</li><li>media engine with full hardware acceleration of 8- and 10-bit HEVC and VP9 decode</li></ul>|
     |Surface Go2|Pentium Gold 4425y|Kaby Lake Refresh|UHD Graphics 625|HDCP 2.2 support|  
     |[Dell Precision 3650 Tower][8]|i7-11700|Rocket Lake|UHD Graphics 750|to decode av1|
+    |Dell PowerEdge T440|Xeon Scalable Gen2||||
 
 * [Xbox](Xbox)
 * [Intel Graphics Technology][4]  
