@@ -2,7 +2,7 @@
   * Broadcom chip
     * [BCM2711][1]
       * Maximum DRAM
-        * 8GB[5]
+        * [8GB][5]
           * Memory: Accesses up to 8GB LPDDR4-2400 SDRAM (depending on model)
         * 16GB
         * [32GB][4]
