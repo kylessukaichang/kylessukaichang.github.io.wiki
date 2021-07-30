@@ -35,7 +35,8 @@
       * TEAMGROUP
         * T-CREATE 
           * Classic  
-            * [DDR4 10L 桌上型記憶體][]
+            * [DDR4 10L 桌上型記憶體][19]
+              * 2021 Reddot Award
               * 專業級抗擾10層板
               * 終身保固
     * Storage
