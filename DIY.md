@@ -39,6 +39,7 @@
               * 2021 Reddot Award
               * 專業級抗擾10層板
               * 終身保固
+                * [PCHome][22]
     * Storage
       * SATA
       * PCIe
@@ -106,3 +107,4 @@
 [19]:<https://www.teamgroupinc.com/tw/product/class-10l>
 [20]:<https://www.teamgroupinc.com/tw/product/expert-pcie-ssd>
 [21]:<https://www.amazon.com/dp/B08KQCDHW8/ref=twister_B08ZS2R1BY?_encoding=UTF8&th=1>
+[22]:<https://24h.pchome.com.tw/prod/DRAC0H-A900B3UTJ?fq=/S/DRAC9O>
