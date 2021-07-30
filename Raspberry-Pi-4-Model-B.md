@@ -9,7 +9,7 @@
         * [32GB][4]
           * When running in 32-bit mode, the ARM uses LPAE mode to enable it to access the full 32GB address space
   * OS
-    * [8G 版本][6]
+    * [8GB DRAM 版本][6]
       * 可搭配 64-bit 的作業系統，例如 Ubuntu 20.04 LTS
   * [additional][2]
     * USB 
