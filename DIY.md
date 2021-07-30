@@ -30,7 +30,22 @@
         [Core P5 tg ti][7]  
       * HELOIA 
         * [Open Air Mining Rig Frame][15]
-          * 12/24/34 Multiple Hard Drive 
+          * 12/24/34 Multiple Hard Drive  
+    * DRAM 
+      * TEAMGROUP
+        * T-CREATE 
+          * Classic  
+            * [DDR4 10L 桌上型記憶體][]
+              * 專業級抗擾10層板
+              * 終身保固
+    * Storage
+      * SATA
+      * PCIe
+        * SSD
+          * TEAMGROUP
+            * T-CREATE
+              * Expert
+                *
     * Motherboard
       * 微星 
         * [Z590-A PRO][5] 
@@ -85,3 +100,4 @@
 [16]:<https://www.newegg.com/icy-dock-mb516sp-b/p/17-994-215>
 [17]:<https://www.amazon.com/SILVERSTONE-SDP08-3-5-2-5-Inch-Converter/dp/B002BH3Z8E>
 [18]:<https://www.intel.com.tw/content/www/tw/zh/gaming/resources/overview.html>
+[19]:<https://www.teamgroupinc.com/tw/product/class-10l>
