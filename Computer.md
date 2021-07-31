@@ -6,7 +6,7 @@
 ||DAS|Dell Storage|[MD1400][3]|每部伺服器最多可連接 8 個 MD1400 機櫃，最大容量為 960TB <br/>(每個機櫃可配備 12 個 10TB 7200RPM 3.5 吋 SAS 硬碟)|
 |HP|Business PC|ProDesk||Scalability|
 |||EliteDesk||Reliability|
-||Workstation|Z|[Z2 Mini G5][12]|Z Technical White Paper<br/>[RACK MOUNTING AND THE HP WORKSTATION][13]|
+||Workstation|Z|[Z2 Mini G5][12]|[Review][14]<br/>Z Technical White Paper<br/>[RACK MOUNTING AND THE HP WORKSTATION][13]|
 ||Server|Proliant|Microserver|Tower|
 ||||DL|Rack|
 ||||ML|Tower|
@@ -28,3 +28,4 @@
 [11]:<https://www.cpubenchmark.net/cpu.php?cpu=Intel+Xeon+W-2223+%40+3.60GHz&id=3692>
 [12]:<https://www.hp.com/us-en/workstations/z2-mini.html>
 [13]:<https://www8.hp.com/h20195/v2/GetPDF.aspx/4AA7-1800ENW.pdf>
+[14]:<https://www.pcmag.com/reviews/hp-z2-mini-g5-workstation>
