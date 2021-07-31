@@ -2,8 +2,8 @@
 |---|---|---|---|---|---|
 |Raspberry Pi Foundation||||||
 |Microsoft||||||
-|Dell||||||
-|HP||||||
+|Dell|||Optiplex|Precision|PowerEdge|
+|HP|||ProDesk<br/>EliteDesk|Z|Proliant|
 
 
 |Brand|||||
