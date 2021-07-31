@@ -2,9 +2,9 @@
 # Compute Module
 # Cluster
   * Jeff Geerling
-    * Ep 1
+    * Ep 1 - Introduction to Clustering
     * Ep 2 - Setting up the Cluster
-    * Ep 3 - 
-    * Ep 4 -
-    * Ep 5 -
-    * Ep 6 -
+    * Ep 3 - Installing Kubernetes (K3s) on the Turing Pi
+    * Ep 4 - Minecraft, Pi-hole, Grafana + MORE!
+    * Ep 5 - Benchmarking the Turing Pi
+    * Ep 6 - Turing Pi Review
