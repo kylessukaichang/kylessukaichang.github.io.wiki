@@ -1,8 +1,6 @@
 * Compute Module
-  * Raspberry Pi Compute Module 4
+  * [Raspberry Pi Compute Module](Raspberry-Pi#Compute-Module)
 * SBC
-  * Raspberry Pi 4 Model B v1.4
+  * [Raspberry Pi](Raspberry-Pi)
 * Cluster
-  * Raspberry Pi Cluster 
-    * Jeff Geerling
-      * Ep 1 - Introduction to Clustering
+  * [Raspberry Pi Cluster](Raspberry-Pi#Cluster)
