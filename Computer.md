@@ -1,7 +1,7 @@
 |Brand|||||
 |---|---|---|---|---|
 |Dell|Business PC|Optiplex|||
-||Workstation|Precision|5000 series<br/>[5820][2]|512 GB的2666 MHZ RDIMM ECC記憶體(不適用於Core X CPU系統)|
+||Workstation|Precision|5000 series<br/>[5820][2]|[512 GB的2666 MHZ RDIMM ECC記憶體(不適用於Core X CPU系統)][8]|
 ||Server|PowerEdge|[T440][4]|[Xeon® Processor Scalable Family][6]<br/>[NUMA][7]<br/>[Sub NUMA Cluster][5]<br/>最大 RAM RDIMM 512 GB LRDIMM 1 TB<br/>電源 450 W 金級 495 W 白金級<br/>|
 ||DAS|Dell Storage|[MD1400][3]|每部伺服器最多可連接 8 個 MD1400 機櫃，最大容量為 960TB <br/>(每個機櫃可配備 12 個 10TB 7200RPM 3.5 吋 SAS 硬碟)|
 |HP|Business PC|ProDesk||Scalability|
@@ -22,3 +22,4 @@
 [5]:<https://qrl.dell.com/Files/en-us/Html/Manuals/T440/ProcessorSettings_ScreenDetails=GUID-AC6A729A-E608-44B1-AFFC-E024F94B28C9=4=en-us=.html>
 [6]:<Intel-Xeon-Processor-Scalable-Family>
 [7]:<https://docs.vmware.com/tw/VMware-vSphere/7.0/com.vmware.vsphere.resmgmt.doc/GUID-1DAB8F35-BA86-4063-8459-55D2979B593E.html>
+[8]:<https://www.dell.com/en-us/work/shop/workstations-isv-certified/precision-5820-desktop-workstation/spd/precision-5820-workstation?AID=5226272&cjevent=04006961f25211eb802b06d00a18050d&cjdata=MXxOfDB8WXww&gacd=9614781-23761182-5750457-265988609-127889515&dgc=af&VEN1=12578053-5226272-047fiM2v6NFmhd44yhjJi09-Ziff%20Davis,%20LLC&dclid=COW4i46zjvICFdGE6QUdwOoLCQ&nclid=BdHXEcvkR6cAe8eZ_T4iEoQvVEOiHQXp9zp5Qbz7YQCMYbZo3AvXc1-drEKCRa0S#configurations_section>
