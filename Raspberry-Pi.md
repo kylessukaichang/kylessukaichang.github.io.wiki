@@ -19,6 +19,7 @@
           * [MegaCLI Commands to StorCLI Command Conversion][3]
             * MegaCLI
             * [StorCLI][4]
+              * > StorCLI is the successor of the MegaCLI and allows Command Line Tools to manage and control LSI MegaRAID controllers. 
 
 
 [1]:<https://www.youtube.com/watch?v=afnszOuWt74>
