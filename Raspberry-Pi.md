@@ -1,7 +1,7 @@
 # Raspberry Pi
 # Compute Module
 # Cluster
-  * Jeff Geerling
+  * [Jeff Geerling][6]
     * Ep 1 - Introduction to Clustering
     * Ep 2 - Setting up the Cluster
     * Ep 3 - Installing Kubernetes (K3s) on the Turing Pi
@@ -10,7 +10,7 @@
     * Ep 6 - Turing Pi Review 
 # IO
 * [Compute Module 4 IO Board][5]
-  * Jeff Geerling
+  * [Jeff Geerling][6]
     * [16 Drives, 1 Pi][1] 
       * LIS
         * [MegaRaid][2]
@@ -28,3 +28,4 @@
 [3]:<https://www.broadcom.com/support/knowledgebase/1211161499760/lsi-command-line-interface-cross-reference-megacli-vs-twcli-vs-s>
 [4]:<https://www.thomas-krenn.com/en/wiki/StorCLI_commands>
 [5]:<https://www.raspberrypi.org/products/compute-module-4-io-board/>
+[6]:<Jeff-Geerling>
