@@ -9,10 +9,9 @@
     * Ep 5 - Benchmarking the Turing Pi
     * Ep 6 - Turing Pi Review 
 # IO
+* [Compute Module 4 IO Board][5]
   * Jeff Geerling
     * [16 Drives, 1 Pi][1] 
-      * Raspberry Pi Fund
-        * [Compute Module 4 IO Board][5]
       * LIS
         * [MegaRaid][2]
           * > MegaRAID SAS is the current high-end RAID controllers series by LSI. 
