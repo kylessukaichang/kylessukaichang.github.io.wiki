@@ -10,7 +10,18 @@
     * Ep 6 - Turing Pi Review 
 # IO
   * Jeff Geerling
-    * [16 Drives, 1 Pi][1]
+    * [16 Drives, 1 Pi][1] 
+      * LIS
+        * [MegaRaid][2]
+          * > MegaRAID SAS is the current high-end RAID controllers series by LSI. 
+            * > It is fully hardware RAIDs controllers supporting RAID5
+            * >at least, with SAS or SATA interfaces.
+          * [MegaCLI Commands to StorCLI Command Conversion][3]
+            * MegaCLI
+            * [StorCLI][4]
 
 
 [1]:<https://www.youtube.com/watch?v=afnszOuWt74>
+[2]:<https://raid.wiki.kernel.org/index.php/MegaRaid>
+[3]:<https://www.broadcom.com/support/knowledgebase/1211161499760/lsi-command-line-interface-cross-reference-megacli-vs-twcli-vs-s>
+[4]:<https://www.thomas-krenn.com/en/wiki/StorCLI_commands>
