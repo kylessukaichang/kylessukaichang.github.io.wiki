@@ -22,7 +22,7 @@
             * [StorCLI][4]
               * > StorCLI is the successor of the MegaCLI and allows Command Line Tools to manage and control LSI MegaRAID controllers. 
 # Rack
-
+  * [Review: MyElectronics Raspberry Pi hot-swap rack system][7]
 
 [1]:<https://www.youtube.com/watch?v=afnszOuWt74>
 [2]:<https://raid.wiki.kernel.org/index.php/MegaRaid>
@@ -30,3 +30,4 @@
 [4]:<https://www.thomas-krenn.com/en/wiki/StorCLI_commands>
 [5]:<https://www.raspberrypi.org/products/compute-module-4-io-board/>
 [6]:<Jeff-Geerling>
+[7]:<https://www.jeffgeerling.com/blog/2021/review-myelectronics-raspberry-pi-hot-swap-rack-system>
