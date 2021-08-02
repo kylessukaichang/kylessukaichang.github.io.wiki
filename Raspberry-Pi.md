@@ -2,7 +2,7 @@
 # Compute Module
 # Cluster
   * [Jeff Geerling][6]
-    * Ep 1 - Introduction to Clustering
+    * [Ep 1 - Introduction to Clustering][8]
     * Ep 2 - Setting up the Cluster
     * Ep 3 - Installing Kubernetes (K3s) on the Turing Pi
     * Ep 4 - Minecraft, Pi-hole, Grafana + MORE!
@@ -31,3 +31,4 @@
 [5]:<https://www.raspberrypi.org/products/compute-module-4-io-board/>
 [6]:<Jeff-Geerling>
 [7]:<https://www.jeffgeerling.com/blog/2021/review-myelectronics-raspberry-pi-hot-swap-rack-system>
+[8]:<https://www.jeffgeerling.com/blog/2020/raspberry-pi-cluster-episode-1-introduction-clusters>
