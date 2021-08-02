@@ -20,6 +20,7 @@
       * Raspbian Lite
       * Ubuntu's 64-bit ARM distribution
       * HypriotOS
+      * an OS meant for container workloads and that is easy to configure 'headless' (like we'll do with the Turing Pi in a bit)
     * Ep 3 - Installing Kubernetes (K3s) on the Turing Pi
     * Ep 4 - Minecraft, Pi-hole, Grafana + MORE!
     * Ep 5 - Benchmarking the Turing Pi
