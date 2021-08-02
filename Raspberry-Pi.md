@@ -3,7 +3,7 @@
 # Cluster
   * [Jeff Geerling][6]
     * [Ep 1 - Introduction to Clustering][8]
-    * Ep 2 - Setting up the Cluster
+    * [Ep 2 - Setting up the Cluster][9]
     * Ep 3 - Installing Kubernetes (K3s) on the Turing Pi
     * Ep 4 - Minecraft, Pi-hole, Grafana + MORE!
     * Ep 5 - Benchmarking the Turing Pi
@@ -32,3 +32,4 @@
 [6]:<Jeff-Geerling>
 [7]:<https://www.jeffgeerling.com/blog/2021/review-myelectronics-raspberry-pi-hot-swap-rack-system>
 [8]:<https://www.jeffgeerling.com/blog/2020/raspberry-pi-cluster-episode-1-introduction-clusters>
+[9]:<https://www.jeffgeerling.com/blog/2020/raspberry-pi-cluster-episode-2-setting-cluster>
