@@ -27,6 +27,11 @@
           * prototype
           * TURING PI 1
           * [TURING PI 2][10]
+            * With up to 32 GB of RAM per cluster unit
+            * the first node can be used to run the desktop version of the OS, for example Ubuntu Desktop 20.04 LTS.
+            * The remaining 3 nodes can be used for compilation, testing, debugging tasks, and development of cloud-native solutions for ARM clusters.
+
+
     * Ep 3 - Installing Kubernetes (K3s) on the Turing Pi
     * Ep 4 - Minecraft, Pi-hole, Grafana + MORE!
     * Ep 5 - Benchmarking the Turing Pi
