@@ -11,7 +11,11 @@
               * content management software. 
         * Kubernetes
       * bare metal server v.s virtual machine
-        * managing 'bare metal' servers instead of virtual machines also requires more discipline for provisioning, networking, and orchestration. Those three skills are very helpful in many modern IT jobs!
+        * managing 'bare metal' servers instead of virtual machines also requires more discipline for 
+           * provisioning
+           * networking
+           * orchestration. 
+        * above are very helpful in many modern IT jobs
     * [Ep 2 - Setting up the Cluster][9]
     * Ep 3 - Installing Kubernetes (K3s) on the Turing Pi
     * Ep 4 - Minecraft, Pi-hole, Grafana + MORE!
