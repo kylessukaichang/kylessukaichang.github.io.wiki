@@ -2,7 +2,11 @@
 # Compute Module
 # Cluster
   * [Jeff Geerling][6]
-    * [Ep 1 - Introduction to Clustering][8]
+    * [Ep 1 - Introduction to Clustering][8].
+      * Ansible
+        * to install a common software stack across the servers to run Drupal.
+          * Drupal
+            * content management software. 
     * [Ep 2 - Setting up the Cluster][9]
     * Ep 3 - Installing Kubernetes (K3s) on the Turing Pi
     * Ep 4 - Minecraft, Pi-hole, Grafana + MORE!
