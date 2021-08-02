@@ -8,6 +8,7 @@
           * 'LAMP' stack
           * Drupal
             * content management software. 
+      * Kubernetes
     * [Ep 2 - Setting up the Cluster][9]
     * Ep 3 - Installing Kubernetes (K3s) on the Turing Pi
     * Ep 4 - Minecraft, Pi-hole, Grafana + MORE!
