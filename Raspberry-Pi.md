@@ -17,6 +17,9 @@
            * orchestration. 
         * above are very helpful in many modern IT jobs
     * [Ep 2 - Setting up the Cluster][9]
+      * Raspbian
+      * Ubuntu's 64-bit ARM distribution
+      * HypriotOS
     * Ep 3 - Installing Kubernetes (K3s) on the Turing Pi
     * Ep 4 - Minecraft, Pi-hole, Grafana + MORE!
     * Ep 5 - Benchmarking the Turing Pi
