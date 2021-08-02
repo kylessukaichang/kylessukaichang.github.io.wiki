@@ -24,6 +24,7 @@
           * an OS meant for container workloads and that is easy to configure 'headless' (like we'll do with the Turing Pi in a bit)
       * Hardware
         * TURING PI
+          * prototype
           * TURING PI 1
           * [TURING PI 2][10]
     * Ep 3 - Installing Kubernetes (K3s) on the Turing Pi
