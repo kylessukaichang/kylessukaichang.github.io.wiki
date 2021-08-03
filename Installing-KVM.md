@@ -7,7 +7,10 @@
     * management user interface
       * Virtualization Support
   * [virt-viewer][4]
+    * If you are using an interactive graphical installation, you must have virt-viewer installed before you run virt-install.
   * [virt-install][5]
+    * You can use the virt-install command to create virtual machines and install operating system on those virtual machines from the command line.
+
   * KVM
   * QEM
   * Virtual Machine Manager
@@ -15,3 +18,5 @@
 [1]:<https://linuxhint.com/kvm_qemu_centos8_install>
 [2]:<https://doc.opensuse.org/documentation/leap/archive/42.1/virtualization/html/book.virt/cha.libvirt.overview.html>
 [3]:<https://libvirt.org/manpages/virsh.html>
+[4]:<https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/7/html/virtualization_deployment_and_administration_guide/sect-guest_virtual_machine_installation_overview-creating_guests_with_virt_install>
+[5]:<https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/7/html/virtualization_deployment_and_administration_guide/sect-guest_virtual_machine_installation_overview-creating_guests_with_virt_install>
