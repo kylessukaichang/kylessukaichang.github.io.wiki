@@ -10,6 +10,8 @@
     * If you are using an interactive graphical installation, you must have virt-viewer installed before you run virt-install.
   * [virt-install][5]
     * You can use the virt-install command to create virtual machines and install operating system on those virtual machines from the command line.
+  * [virt-manager][6]
+    * The Virtual Machine Manager, also known as virt-manager, is a graphical tool for creating and managing guest virtual machines. 
   * KVM
   * QEM
   * Virtual Machine Manager
@@ -19,3 +21,4 @@
 [3]:<https://libvirt.org/manpages/virsh.html>
 [4]:<https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/7/html/virtualization_deployment_and_administration_guide/sect-guest_virtual_machine_installation_overview-creating_guests_with_virt_install>
 [5]:<https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/7/html/virtualization_deployment_and_administration_guide/sect-guest_virtual_machine_installation_overview-creating_guests_with_virt_install>
+[6]:<https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/7/html/virtualization_getting_started_guide/chap-virtualization_manager-introduction>
