@@ -2,7 +2,7 @@
 |--|--|--|--|--|
 |Windows|[Windows][1]<br/>[Ubuntu][2]||||
 |Ubuntu||[Windows][3]|||
-|RHCE|||||
+|RHCE||||[Installing KVM/QEMU on CentOS 8 for Virtualization][8]|
 |SUSE|||||
 |FreeBSD|||||
 |macOS|||||  
@@ -16,3 +16,4 @@
 [5]:<VirtualBox>  
 [6]:<Hyper-V>
 [7]:<https://www.vembu.com/blog/hyper-v-vs-vmware/>
+[8]:<https://linuxhint.com/kvm_qemu_centos8_install>
