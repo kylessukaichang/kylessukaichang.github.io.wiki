@@ -4,6 +4,8 @@
     * [ARM Edition][3]
   * Computer Architecture: A Quantitative Approach
     * [6th Edition][4]
+      * The text now features examples from the RISC V (RISC Five) instruction set architecture, a modern RISC instruction set developed and designed to be a free and openly adoptable standard. 
+      * It also includes a new chapter on domain specific architectures and an updated chapter on warehouse scale computing that features the first public information on Google's newest WSC.
     * [4th Edition][5]
 * CISC
 * RISC
