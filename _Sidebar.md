@@ -5,6 +5,7 @@
 * [Package Management System](Package-Management-System)  
 * [Shell Script](Shell-Script)  
 * [Virtualization](Virtualization)  
+* [Cloud](Cloud)
 * [Storage](Storage)  
 * [Network](Network)  
 * [Computer Language](Computer-Language)  
