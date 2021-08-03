@@ -14,6 +14,6 @@
 [3]:<Ubuntu-VMware-Windows> 
 [4]:<VMware>  
 [5]:<VirtualBox>  
-[6]:<Hyper-V>
-[7]:<https://www.vembu.com/blog/hyper-v-vs-vmware/>:
-[8]:<Centos-KVM-Windows>
+[6]:<Hyper-V>  
+[7]:<https://www.vembu.com/blog/hyper-v-vs-vmware/>  
+[8]:<Centos-KVM-Windows>  
