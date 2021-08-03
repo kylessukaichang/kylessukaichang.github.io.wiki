@@ -12,12 +12,12 @@
         * [virsh][3]
           * management user interface
             * Virtualization Support
-      * [virt-viewer][4]
-        * If you are using an interactive graphical installation, you must have virt-viewer installed before you run virt-install.
-      * [virt-install][5]
-        * You can use the virt-install command to create virtual machines and install operating system on those virtual machines from the command line.
-  * [virt-manager][6]/Virtual Machine Manager
-    * The Virtual Machine Manager, also known as virt-manager, is a graphical tool for creating and managing guest virtual machines.
+        * [virt-viewer][4]
+          * If you are using an interactive graphical installation, you must have virt-viewer installed before you run virt-install.
+        * [virt-install][5]
+          * You can use the virt-install command to create virtual machines and install operating system on those virtual machines from the command line.
+        * [virt-manager][6]/Virtual Machine Manager
+          * The Virtual Machine Manager, also known as virt-manager, is a graphical tool for creating and managing guest virtual machines.
 * [Installing KVM/QEMU on CentOS 8 for Virtualization][1]
   * libvirtd
     * [Starting and Stopping libvirtd][2] 
