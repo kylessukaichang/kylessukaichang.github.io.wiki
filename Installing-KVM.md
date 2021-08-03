@@ -10,11 +10,10 @@
     * If you are using an interactive graphical installation, you must have virt-viewer installed before you run virt-install.
   * [virt-install][5]
     * You can use the virt-install command to create virtual machines and install operating system on those virtual machines from the command line.
-  * [virt-manager][6]
+  * [virt-manager][6]/Virtual Machine Manager
     * The Virtual Machine Manager, also known as virt-manager, is a graphical tool for creating and managing guest virtual machines. 
   * KVM
-  * QEM
-  * Virtual Machine Manager
+  * QEM 
 * [What are the differences between qemu-kvm and qemu-kvm-rhev and all sub-packages?][20]
 
 
