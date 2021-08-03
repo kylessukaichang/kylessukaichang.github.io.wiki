@@ -13,7 +13,7 @@
   * [virt-manager][6]/Virtual Machine Manager
     * The Virtual Machine Manager, also known as virt-manager, is a graphical tool for creating and managing guest virtual machines. 
   * KVM
-  * QEM 
+  * QEMU
 * [What are the differences between qemu-kvm and qemu-kvm-rhev and all sub-packages?][20]
 
 
