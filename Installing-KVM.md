@@ -1,3 +1,8 @@
+* [KVM][30]
+  * KVM is a full virtualization solution for the AMD64/Intel 64 and the z Systems architectures supporting hardware virtualization.
+  * VM Guests (virtual machines), virtual storage, and virtual networks can be managed with QEMU tools directly, or with the libvirt-based stack. 
+    * The QEMU tools include qemu-system-ARCH, the QEMU monitor, qemu-img, and qemu-ndb. 
+    * A libvirt-based stack includes libvirt itself, along with libvirt-based applications such as virsh, virt-manager, virt-install, and virt-viewer.
 * [Installing KVM/QEMU on CentOS 8 for Virtualization][1]
   * libvirtd
     * [Starting and Stopping libvirtd][2] 
@@ -24,3 +29,4 @@
 [5]:<https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/7/html/virtualization_deployment_and_administration_guide/sect-guest_virtual_machine_installation_overview-creating_guests_with_virt_install>
 [6]:<https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/7/html/virtualization_getting_started_guide/chap-virtualization_manager-introduction>
 [20]:<https://access.redhat.com/solutions/629513>
+[30]:<https://documentation.suse.com/sles/12-SP4/html/SLES-all/cha-kvm-intro.html>
