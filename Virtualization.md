@@ -2,10 +2,11 @@
 |--|--|--|--|--|
 |Windows|[Windows][1]<br/>[Ubuntu][2]||||
 |Ubuntu||[Windows][3]|||
-|RHCE||||[CentOS][8]|
+|RHCE|||||
 |SUSE|||||
 |FreeBSD|||||
 |macOS|||||  
+|others||||[CentOS/CentOS][8]|  
 
 * [Difference between VMware and Hyper-V: A Complete guide][7]
 
