@@ -13,6 +13,7 @@
         * Sun Niagara Multiprocessor
         * AMD Opteron
           * [AMD Opteron][6]
+            * Opteron的主體材質為陶瓷，而非Pentium 4的塑膠，理論上散熱效果會比較好。
           * [AMD Epyc][7]
             * AMD推出的x86架構伺服器微處理器產品線，中文名為「霄龍」，採用Zen微架構。
             * 2017年6月發表並開始供貨
