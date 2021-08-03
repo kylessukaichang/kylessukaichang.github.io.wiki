@@ -1,18 +1,18 @@
-    * [A libvirt-based stack][41]
-      * libvirtd
-        * [Starting and Stopping libvirtd][2] 
-          * The communication between the virtualization solutions (KVM, Xen, LXC) and the libvirt API is managed by the daemon libvirtd, which needs to run on the VM Host Server. 
-          * libvirt client applications such as virt-manager, possibly running on a remote machine, communicate with libvirtd running on the VM Host Server, which services the request using native hypervisor APIs. 
-      * libvirt-based applications 
-        * [virsh][3]
-          * management user interface
-            * Virtualization Support
-        * [virt-viewer][4]
-          * If you are using an interactive graphical installation, you must have virt-viewer installed before you run virt-install.
-        * [virt-install][5]
-          * You can use the virt-install command to create virtual machines and install operating system on those virtual machines from the command line.
-        * [virt-manager][6]/Virtual Machine Manager
-          * The Virtual Machine Manager, also known as virt-manager, is a graphical tool for creating and managing guest virtual machines.
+* [A libvirt-based stack][41]
+  * libvirtd
+    * [Starting and Stopping libvirtd][2] 
+      * The communication between the virtualization solutions (KVM, Xen, LXC) and the libvirt API is managed by the daemon libvirtd, which needs to run on the VM Host Server. 
+      * libvirt client applications such as virt-manager, possibly running on a remote machine, communicate with libvirtd running on the VM Host Server, which services the request using native hypervisor APIs. 
+  * libvirt-based applications 
+    * [virsh][3]
+      * management user interface
+        * Virtualization Support
+    * [virt-viewer][4]
+      * If you are using an interactive graphical installation, you must have virt-viewer installed before you run virt-install.
+    * [virt-install][5]
+      * You can use the virt-install command to create virtual machines and install operating system on those virtual machines from the command line.
+    * [virt-manager][6]/Virtual Machine Manager
+      * The Virtual Machine Manager, also known as virt-manager, is a graphical tool for creating and managing guest virtual machines.
 
 [2]:<https://doc.opensuse.org/documentation/leap/archive/42.1/virtualization/html/book.virt/cha.libvirt.overview.html>
 [3]:<https://libvirt.org/manpages/virsh.html>
