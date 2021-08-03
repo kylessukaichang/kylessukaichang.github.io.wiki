@@ -6,6 +6,8 @@
   * [virsh][3]
     * management user interface
       * Virtualization Support
+  * [virt-viewer][4]
+  * [virt-install][5]
   * KVM
   * QEM
   * Virtual Machine Manager
