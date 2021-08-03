@@ -2,7 +2,7 @@
 |--|--|--|--|--|
 |Windows|[Windows][1]<br/>[Ubuntu][2]||||
 |Ubuntu||[Windows][3]|||
-|RHCE||||[Installing KVM/QEMU on CentOS 8 for Virtualization][8]|
+|RHCE||||[CentOS][8]|
 |SUSE|||||
 |FreeBSD|||||
 |macOS|||||  
