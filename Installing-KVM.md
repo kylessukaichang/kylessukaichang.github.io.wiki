@@ -10,7 +10,6 @@
     * If you are using an interactive graphical installation, you must have virt-viewer installed before you run virt-install.
   * [virt-install][5]
     * You can use the virt-install command to create virtual machines and install operating system on those virtual machines from the command line.
-
   * KVM
   * QEM
   * Virtual Machine Manager
