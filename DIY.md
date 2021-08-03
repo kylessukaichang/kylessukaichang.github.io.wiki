@@ -62,6 +62,7 @@
             * 20Gbps Total Banwidth
           * Build in Self-Powered Technology
             * No Need Additional Power Supply 
+          * PCIE Gen 2.0 X4 design compatible with PCIE 1.X,2.X,3.X standard,PCIE X4,X8X16 slot.
       * IOI Technology Corporation 
         * Host Adapters
           * [U3X4-PCIE1XE101 [Build-to-Order]][25]
