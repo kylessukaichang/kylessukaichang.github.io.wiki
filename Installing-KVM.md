@@ -1,6 +1,8 @@
 * [Installing KVM/QEMU on CentOS 8 for Virtualization][1]
   * libvirtd
-    * [Starting and Stopping libvirtd][2]
+    * [Starting and Stopping libvirtd][2] 
+      * The communication between the virtualization solutions (KVM, Xen, LXC) and the libvirt API is managed by the daemon libvirtd, which needs to run on the VM Host Server. 
+      * libvirt client applications such as virt-manager, possibly running on a remote machine, communicate with libvirtd running on the VM Host Server, which services the request using native hypervisor APIs. 
     * KVM
     * QEM
     * Virtual Machine Manager
