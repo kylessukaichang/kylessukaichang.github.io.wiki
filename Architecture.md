@@ -1,4 +1,4 @@
-* Chip(Chip)
+* [Chip](Chip)
 * Compute Module
   * [Raspberry Pi Compute Module](Raspberry-Pi#Compute-Module)
 * SBC
