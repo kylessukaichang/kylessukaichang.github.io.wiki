@@ -7,7 +7,10 @@
       * qemu-img
       * qemu-ndb. 
     * A libvirt-based stack
-      * libvirt
+      * libvirtd
+        * [Starting and Stopping libvirtd][2] 
+          * The communication between the virtualization solutions (KVM, Xen, LXC) and the libvirt API is managed by the daemon libvirtd, which needs to run on the VM Host Server. 
+          * libvirt client applications such as virt-manager, possibly running on a remote machine, communicate with libvirtd running on the VM Host Server, which services the request using native hypervisor APIs. 
       * libvirt-based applications 
         * [virsh][3]
           * management user interface
@@ -19,10 +22,6 @@
         * [virt-manager][6]/Virtual Machine Manager
           * The Virtual Machine Manager, also known as virt-manager, is a graphical tool for creating and managing guest virtual machines.
 * [Installing KVM/QEMU on CentOS 8 for Virtualization][1]
-  * libvirtd
-    * [Starting and Stopping libvirtd][2] 
-      * The communication between the virtualization solutions (KVM, Xen, LXC) and the libvirt API is managed by the daemon libvirtd, which needs to run on the VM Host Server. 
-      * libvirt client applications such as virt-manager, possibly running on a remote machine, communicate with libvirtd running on the VM Host Server, which services the request using native hypervisor APIs. 
  
   * KVM
   * QEMU
