@@ -6,7 +6,7 @@
 |SUSE|||||
 |FreeBSD|||||
 |macOS|||||  
-|others||||[CentOS/CentOS][8]|  
+|others||||[CentOS/Windows][8]|  
 
 * [Difference between VMware and Hyper-V: A Complete guide][7]
 
