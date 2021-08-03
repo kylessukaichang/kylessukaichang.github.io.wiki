@@ -9,6 +9,10 @@
     * [4th Edition][5]
       * In the fourth edition of Computer Architecture, the authors focus on this historic shift, increasing their coverage of multiprocessors and exploring the most effective ways of achieving parallelism as the key to unlocking the power of multiple processor architectures. 
       * Additionally, the new edition has expanded and updated coverage of design topics beyond processor performance, including power, reliability, availability, and dependability.
+      * Case studies of latest technology from industry including
+        * Sun Niagara Multiprocessor
+        * AMD Opteron
+        * Pentium 4.    
 * CISC
 * RISC
   * MIPS
