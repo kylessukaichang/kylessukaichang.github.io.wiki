@@ -62,6 +62,11 @@
             * 20Gbps Total Banwidth
           * Build in Self-Powered Technology
             * No Need Additional Power Supply 
+      * IOI Technology Corporation 
+        * Host Adapters
+          * [U3X4-PCIE1XE101 [Build-to-Order]][25]
+            * Host Bus: PCIe x1 Gen 2 (5.0 Gb/s)
+            * Four independent USB 3.0 Host Controllers
     * Hard Drive Cage
       * TSKF
         * Stainless Steel Cage Hard Drive Tray Rack with Fan Space
@@ -112,3 +117,4 @@
 [22]:<https://24h.pchome.com.tw/prod/DRAC0H-A900B3UTJ?fq=/S/DRAC9O>
 [23]:<https://www.tomshardware.com/how-to/raspberry-pi-chia-coin>
 [24]:<https://en.wikipedia.org/wiki/Byobu_(software)>
+[25]:<http://www.ioi.com.tw/products/proddetail.aspx?CatID=106&DeviceID=3021&HostID=2035&ProdID=1060142>
