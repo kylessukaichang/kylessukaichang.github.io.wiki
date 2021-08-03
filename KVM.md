@@ -2,10 +2,6 @@
   * KVM is a full virtualization solution for the AMD64/Intel 64 and the z Systems architectures supporting hardware virtualization.
   * VM Guests (virtual machines), virtual storage, and virtual networks can be managed with QEMU tools directly, or with the libvirt-based stack. 
     * [The QEMU tools][40]   
-      * qemu-system-ARCH
-      * QEMU monitor
-      * qemu-img
-      * qemu-ndb. 
     * [A libvirt-based stack][41]
       * libvirtd
         * [Starting and Stopping libvirtd][2] 
