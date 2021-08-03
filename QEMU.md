@@ -1,4 +1,4 @@
-* [The QEMU tools][40]   
+* The QEMU tools   
  * qemu-system-ARCH
  * QEMU monitor
  * qemu-img
