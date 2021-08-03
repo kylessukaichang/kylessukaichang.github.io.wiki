@@ -67,6 +67,7 @@
         * Host Adapters
           * [U3X4-PCIE1XE101 [Build-to-Order]][25]
             * Host Bus: PCIe x1 Gen 2 (5.0 Gb/s)
+              * Raspberry Pi 4 Model B
             * Four independent USB 3.0 Host Controllers
     * Hard Drive Cage
       * TSKF
