@@ -15,5 +15,5 @@
 [4]:<VMware>  
 [5]:<VirtualBox>  
 [6]:<Hyper-V>
-[7]:<https://www.vembu.com/blog/hyper-v-vs-vmware/>
-[8]:<https://linuxhint.com/kvm_qemu_centos8_install>
+[7]:<https://www.vembu.com/blog/hyper-v-vs-vmware/>:
+[8]:<Centos-KVM-Windows>
