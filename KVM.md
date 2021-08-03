@@ -1,12 +1,12 @@
 * [KVM][30]
   * KVM is a full virtualization solution for the AMD64/Intel 64 and the z Systems architectures supporting hardware virtualization.
-  * VM Guests (virtual machines), virtual storage, and virtual networks can be managed with **QEMU tools** directly, or with **the libvirt-based stack**. 
-    * **The QEMU tools** 
+  * VM Guests (virtual machines), virtual storage, and virtual networks can be managed with QEMU tools directly, or with the libvirt-based stack. 
+    * [The QEMU tools][40]   
       * qemu-system-ARCH
       * QEMU monitor
       * qemu-img
       * qemu-ndb. 
-    * **A libvirt-based stack**
+    * [A libvirt-based stack][41]
       * libvirtd
         * [Starting and Stopping libvirtd][2] 
           * The communication between the virtualization solutions (KVM, Xen, LXC) and the libvirt API is managed by the daemon libvirtd, which needs to run on the VM Host Server. 
@@ -28,3 +28,5 @@
 [5]:<https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/7/html/virtualization_deployment_and_administration_guide/sect-guest_virtual_machine_installation_overview-creating_guests_with_virt_install>
 [6]:<https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/7/html/virtualization_getting_started_guide/chap-virtualization_manager-introduction>
 [30]:<https://documentation.suse.com/sles/12-SP4/html/SLES-all/cha-kvm-intro.html>
+[40]:<QEMU>
+[41]:<libvirt>
