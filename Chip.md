@@ -12,6 +12,11 @@
       * Case studies of latest technology from industry including
         * Sun Niagara Multiprocessor
         * AMD Opteron
+          * [AMD Opteron][6]
+          * [AMD Epyc][7]
+            * AMD推出的x86架構伺服器微處理器產品線，中文名為「霄龍」，採用Zen微架構。
+            * 2017年6月發表並開始供貨
+            * 取代推出已有14年歷史的Opteron系列。
         * Pentium 4.    
 * CISC
 * RISC
@@ -24,3 +29,5 @@
 [3]:<https://www.amazon.com/gp/product/B01H1DCRRC/ref=dbs_a_def_rwt_hsch_vapi_tkin_p1_i4>
 [4]:<https://www.amazon.com/gp/product/0128119055/ref=dbs_a_def_rwt_hsch_vapi_taft_p1_i2>
 [5]:<https://www.amazon.com/gp/product/B07BCV898J/ref=dbs_a_def_rwt_hsch_vapi_taft_p1_i1>
+[6]:<https://www.ithome.com.tw/node/30248>
+[7]:<https://zh.wikipedia.org/wiki/AMD_Epyc>
