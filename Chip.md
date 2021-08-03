@@ -1,4 +1,9 @@
 * [【被行動趨勢拋棄】曾被微軟採用，全球 4 大晶片架構之一的 MIPS 宣告陣亡][1]
+  * [][2] 
+  * [][3]
+  * Computer Architecture: A Quantitative Approach
+    * [6th Edition][4]
+    * [4th Edition][5]
 * CISC
 * RISC
   * MIPS
@@ -6,3 +11,7 @@
   * RISC-V
 
 [1]:<https://buzzorange.com/techorange/2021/03/11/mips-give-up/>
+[2]:<>
+[3]:<>
+[4]:<https://www.amazon.com/gp/product/0128119055/ref=dbs_a_def_rwt_hsch_vapi_taft_p1_i2>
+[5]:<https://www.amazon.com/gp/product/B07BCV898J/ref=dbs_a_def_rwt_hsch_vapi_taft_p1_i1>
