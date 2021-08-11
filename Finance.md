@@ -15,8 +15,10 @@
 
 # Private
 ## financial behavior 
-  * [讓花錢變困難，存錢才會容易！學會心理學家的3個秘訣，每月就能再多存3千][4]
-  * [歷經9次破產，仍在30歲收入破億、財富自由！他親曝逆轉勝背後關鍵原因][2]  
+* [讓花錢變困難，存錢才會容易！學會心理學家的3個秘訣，每月就能再多存3千][4]
+* [歷經9次破產，仍在30歲收入破億、財富自由！他親曝逆轉勝背後關鍵原因][2] 
+## retirement
+* [勞保年金月領3萬不夠用，賣房投資金融股5%股息穩穩賺？專家3理由勸退休夫妻千萬別照做][6]  
 
 
 
@@ -25,3 +27,4 @@
 [3]:<https://www.storm.mg/lifestyle/3034471?fbclid=IwAR2Vt3bfzJQOf9EElpl6Jct-LJ25nm5nvCscvwG8IqH3Iy0jW1Id1d7Z1Ec?utm_source=webpush&utm_medium=post>
 [4]:<https://www.storm.mg/lifestyle/3304896?page=1>
 [5]:<https://www.storm.mg/lifestyle/3868396?utm_source=webpush&utm_medium=post>
+[6]:<https://www.storm.mg/lifestyle/3870559?page=1>
