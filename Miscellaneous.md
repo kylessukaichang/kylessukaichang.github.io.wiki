@@ -14,7 +14,7 @@
 * [積木式組裝部署快速　小而美站點維運成關鍵][9]  
 * [聚焦邊緣市場　6U微型DC面世][10]  
 * [Power Consumption of PC Components in Watts][11]
-* [IE](12)
+* [Internet Explorer](Internet-Explorer)
 
 
 [1]:<vim>
