@@ -1,5 +1,6 @@
 * Topic
-  * Data Science
+  * Data Science 
+    * [Free eBook: Using SQL Server 2016 for Data Science & Advanced Analytics][10]
   * Deep Learning
   * Machine Learning
   * AI
@@ -17,3 +18,4 @@
 [3]:<https://www.ithome.com.tw/voice/109597>
 [4]:<http://www.goodmath.org/blog/>
 [5]:<https://www.manning.com/books/math-for-programmers>
+[10]:<https://cloudblogs.microsoft.com/sqlserver/2016/10/19/free-ebook-using-sql-server-2016-for-data-science-advanced-analytics/>
