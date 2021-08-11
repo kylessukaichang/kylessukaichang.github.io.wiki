@@ -1,12 +1,12 @@
-|Host|[Hyper-V][6]|[VMware][4]|[VirtualBox][5]|[KVM][9]|
-|--|--|--|--|--|
-|Windows|[Windows][1]<br/>[Ubuntu][2]||||
-|Ubuntu||[Windows][3]|||
-|RHCE|||||
-|SUSE|||||
-|FreeBSD|||||
-|macOS|||||  
-|others||||[CentOS/Windows][8]|  
+|Host|[Hyper-V][6]|[VMware][4]|[VirtualBox][5]|[KVM][9]|Docker|
+|--|--|--|--|--|--|
+|Windows|[Windows][1]<br/>[Ubuntu][2]|||||
+|Ubuntu||[Windows][3]||||
+|RHCE||||||
+|SUSE||||||
+|FreeBSD||||||
+|macOS||||||  
+|others||||[CentOS/Windows][8]||
 
 * [Difference between VMware and Hyper-V: A Complete guide][7]
 
