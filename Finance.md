@@ -9,6 +9,9 @@
 |營業利益|業外損益|稅前純益|
 |稅前純益|稅金|稅後純益|
 
+* [讓花錢變困難，存錢才會容易！學會心理學家的3個秘訣，每月就能再多存3千][4]
+
 [1]:<https://www.thenewslens.com/article/143534>
 [2]:<https://www.storm.mg/lifestyle/3823831?page=1>
 [3]:<https://www.storm.mg/lifestyle/3034471?fbclid=IwAR2Vt3bfzJQOf9EElpl6Jct-LJ25nm5nvCscvwG8IqH3Iy0jW1Id1d7Z1Ec?utm_source=webpush&utm_medium=post>
+[4]:<https://www.storm.mg/lifestyle/3304896?page=1>
