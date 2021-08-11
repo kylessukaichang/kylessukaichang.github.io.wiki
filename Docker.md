@@ -27,7 +27,12 @@ r to be able to reuse that name.][11]
   * [Why is nginx not starting in Windows Server 2019 docker container?][30]  
   * [Docker: “no matching manifest for windows/amd64 in the manifest list entries”][31]
   * install-windowsfeature : A prerequisite check for the Hyper-V feature failed.
-    * [][32]
+    * VMWare 
+      * Virtual Machine
+        * Virtual Machine Settings
+          * Hardware
+            * Processors
+              * Virtualization Engine
 
 
 [1]:<https://docs.microsoft.com/zh-tw/aspnet/core/host-and-deploy/docker/building-net-docker-images?view=aspnetcore-5.0#run-in-a-windows-container>
