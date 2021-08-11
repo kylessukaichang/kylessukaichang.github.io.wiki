@@ -1,3 +1,4 @@
+* [Containerized Docker Application Lifecycle with Microsoft][41]
 * [Install Docker on Windows Server 2019][40]
 
 # ASP.Net Core Docker Image
@@ -48,3 +49,4 @@ r to be able to reuse that name.][11]
 [30]:<https://stackoverflow.com/questions/60426211/why-is-nginx-not-starting-in-windows-server-2019-docker-container>
 [31]:<https://stackoverflow.com/questions/48066994/docker-no-matching-manifest-for-windows-amd64-in-the-manifest-list-entries>
 [40]:<https://4sysops.com/archives/install-docker-on-windows-server-2019/>
+[41]:<https://download.microsoft.com/download/7/6/8/768E8E11-1C4B-4C5C-9211-96918C324722/Containerized%20Docker%20Application%20Lifecycle%20with%20Microsoft%20Platform%20and%20Tools%20(eBook).pdf>
