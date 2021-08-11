@@ -4,6 +4,8 @@
 
 # Windows Server Core
 * [Windows Server Core][50]
+  * Pull Command
+    * docker pull mcr.microsoft.com/windows/servercore
 
 # ASP.Net Core Docker Image
 * introduction
