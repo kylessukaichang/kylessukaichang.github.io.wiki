@@ -21,6 +21,10 @@ r to be able to reuse that name.][11]
       > because the container is already exist  
 # nano server
 # nginx
+* Introduction
+* trouble shooting
+  * [Why is nginx not starting in Windows Server 2019 docker container?][30]
+
 
 
 [1]:<https://docs.microsoft.com/zh-tw/aspnet/core/host-and-deploy/docker/building-net-docker-images?view=aspnetcore-5.0#run-in-a-windows-container>
@@ -30,3 +34,4 @@ r to be able to reuse that name.][11]
 [9]:<https://stackoverflow.com/questions/28996907/docker-build-requires-1-argument-see-docker-build-help>
 [10]:<https://stackoverflow.com/questions/67160140/docker-error-during-connect-in-the-default-daemon-configuration-on-windows-th>
 [11]:<https://stackoverflow.com/questions/31676155/docker-error-response-from-daemon-conflict-already-in-use-by-container>
+[30]:<https://stackoverflow.com/questions/60426211/why-is-nginx-not-starting-in-windows-server-2019-docker-container>
