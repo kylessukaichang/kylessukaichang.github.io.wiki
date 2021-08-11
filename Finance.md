@@ -17,6 +17,8 @@
 ## financial behavior 
 * [讓花錢變困難，存錢才會容易！學會心理學家的3個秘訣，每月就能再多存3千][4]
 * [歷經9次破產，仍在30歲收入破億、財富自由！他親曝逆轉勝背後關鍵原因][2] 
+## insurance
+* [國民年金到底該不該繳？過來人曝「悲慘經驗」：真的要三思][7]
 ## retirement
 * [勞保年金月領3萬不夠用，賣房投資金融股5%股息穩穩賺？專家3理由勸退休夫妻千萬別照做][6]  
 
@@ -28,3 +30,4 @@
 [4]:<https://www.storm.mg/lifestyle/3304896?page=1>
 [5]:<https://www.storm.mg/lifestyle/3868396?utm_source=webpush&utm_medium=post>
 [6]:<https://www.storm.mg/lifestyle/3870559?page=1>
+[7]:<https://www.storm.mg/lifestyle/3872980?utm_source=webpush&utm_medium=post>
