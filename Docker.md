@@ -1,7 +1,7 @@
 * [docker: “build” requires 1 argument. See 'docker build --help'][9]
-  * > You need to add a dot, which means to use the Dockerfile in the local directory.
-    > For example:
-    > docker build -t mytag .  
+  * > You need to add a dot, which means to use the Dockerfile in the local directory.  
+    > For example:  
+    > docker build -t mytag .     
 * [docker: error during connect: In the default daemon configuration on Windows, the docker client must be run with elevated privileges to connect][10]
   * > Get-Service docker | Restart-Service  
     > Get-WinEvent -logname application | where ProviderName -eq docker | sort TimeCreated  
