@@ -1,5 +1,6 @@
 * [Containerized Docker Application Lifecycle with Microsoft][41]
-* [Install Docker on Windows Server 2019][40]
+* [Install Docker on Windows Server 2019][40]  
+  * > In this series, we will try to sort out confusing topics such as Docker Engine Enterprise Edition (EE) vs. Docker Enterprise, Docker Engine Community Edition (CE) vs. Docker Desktop, dockerd vs. docker vs. containerd vs. runc, and so on.
 
 # ASP.Net Core Docker Image
 * introduction
