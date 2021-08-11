@@ -34,6 +34,8 @@ r to be able to reuse that name.][11]
   * [LCOW: Linux Containers on Windows][20]
 * trouble shooting
   * [Why is nginx not starting in Windows Server 2019 docker container?][30]  
+    * KB4532691
+      * [February 11, 2020—KB4532691 (OS Build 17763.1039)][32]
   * [Docker: “no matching manifest for windows/amd64 in the manifest list entries”][31]
   * install-windowsfeature : A prerequisite check for the Hyper-V feature failed.
     * VMWare 
@@ -54,6 +56,7 @@ r to be able to reuse that name.][11]
 [20]:<https://sebastiangogola.com/lcow-linux-containers-on-windows/>
 [30]:<https://stackoverflow.com/questions/60426211/why-is-nginx-not-starting-in-windows-server-2019-docker-container>
 [31]:<https://stackoverflow.com/questions/48066994/docker-no-matching-manifest-for-windows-amd64-in-the-manifest-list-entries>
+[32]:<https://support.microsoft.com/en-us/topic/february-11-2020-kb4532691-os-build-17763-1039-bcb1a6dc-c423-4638-37b9-e614272e48a5>
 [40]:<https://4sysops.com/archives/install-docker-on-windows-server-2019/>
 [41]:<https://download.microsoft.com/download/7/6/8/768E8E11-1C4B-4C5C-9211-96918C324722/Containerized%20Docker%20Application%20Lifecycle%20with%20Microsoft%20Platform%20and%20Tools%20(eBook).pdf>
 [50]:<https://hub.docker.com/_/microsoft-windows-servercore>
