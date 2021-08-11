@@ -1,3 +1,11 @@
+# introduction
+* [ASP.NET Core 的 Docker 映像][1]  
+* [容器化 .NET Core 應用程式][2] 
+* [開始使用：準備適用於容器的 Windows][3]
+* [開始使用：執行您的第一個 LCOW 容器][4]
+
+
+# trouble shooting
 * [docker: “build” requires 1 argument. See 'docker build --help'][9]
   * > You need to add a dot, which means to use the Dockerfile in the local directory.  
     > For example:  
@@ -13,6 +21,11 @@ r to be able to reuse that name.][11]
     > docker start **CONTAINER ID**  
     > because the container is already exist  
 
+
+[1]:<https://docs.microsoft.com/zh-tw/aspnet/core/host-and-deploy/docker/building-net-docker-images?view=aspnetcore-5.0#run-in-a-windows-container>
+[2]:<https://docs.microsoft.com/zh-tw/virtualization/windowscontainers/quick-start/building-sample-app>
+[3]:<https://docs.microsoft.com/zh-tw/virtualization/windowscontainers/quick-start/set-up-environment?tabs=Windows-Server>
+[4]:<https://docs.microsoft.com/zh-tw/virtualization/windowscontainers/quick-start/run-your-first-container>
 [9]:<https://stackoverflow.com/questions/28996907/docker-build-requires-1-argument-see-docker-build-help>
 [10]:<https://stackoverflow.com/questions/67160140/docker-error-during-connect-in-the-default-daemon-configuration-on-windows-th>
 [11]:<https://stackoverflow.com/questions/31676155/docker-error-response-from-daemon-conflict-already-in-use-by-container>
