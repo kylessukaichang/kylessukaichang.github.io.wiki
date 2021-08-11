@@ -8,6 +8,8 @@
   * Windows 11
     * [Windows 11: List of Intel, AMD and Qualcomm Processors Compatible and Official Minimum System Requirements][1]   
 * Windows Server
+  * Windows Server 2016
+    * [Introducing Windows Server 2016 Technical Preview][3]
   * [Failover Cluster](Failover-Cluster)
 * Microsoft Evaluation Center
   * [Windows products & resources](https://www.microsoft.com/en-us/evalcenter/evaluate-windows-10-enterprise)  
@@ -20,3 +22,4 @@
 
 [1]:<https://www.mysmartprice.com/gear/windows-11-compatible-processors-hardware-requirements/>
 [2]:<https://www.makeuseof.com/what-is-microsoft-directstorage-how-does-it-make-gaming-faster/>
+[3]:<https://download.microsoft.com/download/7/1/B/71B9C665-6D2B-4154-AB7E-9CDC40647B57/697737_ebook_TechPreview.pdf>
