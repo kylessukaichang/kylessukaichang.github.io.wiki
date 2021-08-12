@@ -1,3 +1,4 @@
+* [The Docker Ecosystem: An Introduction to Common Components][43]
 * [Containerized Docker Application Lifecycle with Microsoft][41]
 * [Install Docker on Windows Server 2019][40]  
   * > In this series, we will try to sort out confusing topics such as Docker Engine Enterprise Edition (EE) vs. Docker Enterprise, Docker Engine Community Edition (CE) vs. Docker Desktop, dockerd vs. docker vs. containerd vs. runc, and so on.  
@@ -62,4 +63,5 @@ r to be able to reuse that name.][11]
 [40]:<https://4sysops.com/archives/install-docker-on-windows-server-2019/>
 [41]:<https://download.microsoft.com/download/7/6/8/768E8E11-1C4B-4C5C-9211-96918C324722/Containerized%20Docker%20Application%20Lifecycle%20with%20Microsoft%20Platform%20and%20Tools%20(eBook).pdf>
 [42]:<https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-16-04>
+[43]:<https://www.digitalocean.com/community/tutorials/the-docker-ecosystem-an-introduction-to-common-components>
 [50]:<https://hub.docker.com/_/microsoft-windows-servercore>
