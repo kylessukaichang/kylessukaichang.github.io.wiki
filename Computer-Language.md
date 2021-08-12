@@ -1,7 +1,8 @@
 * PHP
   * [8 Awesome PHP Web Scraping Libraries and Tools][1]  
     * [Web Scraping vs Web Crawling: What’s the Difference?][2]
-    * [寫給PHP開發者的30堂網路爬蟲開發 系列][3]
+    * [寫給PHP開發者的30堂網路爬蟲開發 系列][3]  
+* Ruby
 * Lua
 * Python  
   * NumPy
