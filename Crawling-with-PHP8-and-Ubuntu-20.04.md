@@ -33,7 +33,7 @@
                 * <code>apt-get install apache2</code> 
         * To start Apache
           * [Differences between SysVinit, Upstart and Systemd][7]
-          * <code>systemctl enable apache2</code>
+          * <code>systemctl enable apache2</code>  
             * >bash: systemctl: command not found
               * [Fix: Systemctl Command not Found][6]
                 * outdated versions of Linux operating systems
@@ -48,7 +48,7 @@
                                COPY . /var/www/html/  
                                EXPOSE 80  
                                RUN echo "ServerName localhost" >> /etc/apache2/apache2.conf  
-                               CMD ["/usr/sbin/apache2ctl", "-D", "FOREGROUND"]  
+                               CMD ["/usr/sbin/apache2ctl", "-D", "FOREGROUND"]   
             * >Synchronizing state of apache2.service with SysV service script with /lib/systemd/systemd-sysv-install.  
               >Executing: /lib/systemd/systemd-sysv-install enable apache2  
           
