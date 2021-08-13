@@ -55,7 +55,7 @@
                 * >System has not been booted with systemd as init system (PID 1). Can't operate.
                   >Failed to connect to bus: Host is down  
                   * [Ubuntu – systemctl failed to connect to bus – docker ubuntu:16.04 container][4]
-                    * <code>docker run -t -i ubuntu:16.04 /bin/bash</code>
+                    * <code>docker run -t -i ubuntu:20.04 /bin/bash</code>
 
           
       * PHP-FPM
