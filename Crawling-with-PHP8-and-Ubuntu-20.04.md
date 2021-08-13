@@ -36,7 +36,7 @@
                   * using 
                     * SysV init
                     * Upstart
-                * 
+                      * <code>service apache2 start</code> 
         * To restart Apache
           * >System has not been booted with systemd as init system (PID 1). Can't operate.  
             >Failed to connect to bus: Host is down
