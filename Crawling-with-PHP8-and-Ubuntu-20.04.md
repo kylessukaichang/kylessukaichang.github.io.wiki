@@ -15,6 +15,8 @@
           * <code>add-apt-repository ppa:ondrej/php</code>
     * Nginx
     * Apache
+      * PHP as an Apache module
+      * PHP-FPM
 
 
 
