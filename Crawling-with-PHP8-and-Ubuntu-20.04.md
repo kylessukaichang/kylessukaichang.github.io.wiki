@@ -36,7 +36,9 @@
                   * using 
                     * SysV init
                     * Upstart
-                      * <code>service apache2 start</code> 
+                      * <code>service apache2 start</code>  
+                        * >AH00558: apache2: Could not reliably determine the server's fully qualified domain name, using 172.17.0.2. Set the 'ServerName' directive globally to suppress this message
+                          * [Docker PHP-APACHE container set the ServerName directive globally][8]
         * To restart Apache
           * >System has not been booted with systemd as init system (PID 1). Can't operate.  
             >Failed to connect to bus: Host is down
@@ -58,3 +60,4 @@
 [5]:<https://stackoverflow.com/questions/34469156/how-to-install-apache2-in-ubuntu>
 [6]:<https://appuals.com/fix-systemctl-command-not-found/>
 [7]:<https://www.computernetworkingnotes.com/linux-tutorials/differences-between-sysvinit-upstart-and-systemd.html>
+[8]:<>
