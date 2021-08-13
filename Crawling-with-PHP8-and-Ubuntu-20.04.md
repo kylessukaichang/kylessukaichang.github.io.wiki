@@ -20,7 +20,7 @@
           * <code>apt update</code>
           * <code>apt install php8.0 libapache2-mod-php8.0</code>
         * To restart Apache
-          * >System has not been booted with systemd as init system (PID 1). Can't operate.
+          * >System has not been booted with systemd as init system (PID 1). Can't operate.  
             >Failed to connect to bus: Host is down
             * [Ubuntu – systemctl failed to connect to bus – docker ubuntu:16.04 container][4]
           * <code>systemctl enable apache2</code>
