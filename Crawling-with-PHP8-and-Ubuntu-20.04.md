@@ -5,9 +5,10 @@
   * Ubuntu 20.04.2 LTS
     * <code>cat /etc/issue</code>
 * PHP
-  * [How to Install PHP 8 on Ubuntu 20.04][1]
+  * [How to Install PHP 8 on Ubuntu 20.04][1] 
+    * This article will show you how to install PHP 8 on Ubuntu 20.04 and integrate it with Nginx and Apache.
 
 
-[1]:<>
+[1]:<https://linuxize.com/post/how-to-install-php-8-on-ubuntu-20-04/>
 
 
