@@ -10,7 +10,7 @@
     * PHP 8
       * [ondrej/php PPA repository][2].      
         * <code>apt-get install software-properties-common</code>
-        * <code>apt-update</code>
+        * <code>apt-get update</code>
         * <code>add-apt-repository ppa:ondrej/php</code>
     * Nginx
     * Apache
