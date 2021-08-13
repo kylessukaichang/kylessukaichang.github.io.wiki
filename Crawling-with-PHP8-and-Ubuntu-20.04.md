@@ -23,6 +23,9 @@
           * <code>apt-install apache2</code>
             * >E: Unable to locate package apache2
               * [How to install apache2 in Ubuntu][5]
+                * <code>apt-get update</code>
+                * <code>apt-get upgrade</code>
+                * <code>apt-get install apache2</code> 
         * To restart Apache
           * >System has not been booted with systemd as init system (PID 1). Can't operate.  
             >Failed to connect to bus: Host is down
