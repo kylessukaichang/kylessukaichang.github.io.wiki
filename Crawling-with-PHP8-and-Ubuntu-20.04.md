@@ -35,8 +35,6 @@
           * [Differences between SysVinit, Upstart and Systemd][7]
           * <code>systemctl enable apache2</code>
             * >bash: systemctl: command not found
-            * >Synchronizing state of apache2.service with SysV service script with /lib/systemd/systemd-sysv-install.  
-              >Executing: /lib/systemd/systemd-sysv-install enable apache2  
               * [Fix: Systemctl Command not Found][6]
                 * outdated versions of Linux operating systems
                   * not support Systemd
@@ -51,7 +49,8 @@
                                EXPOSE 80  
                                RUN echo "ServerName localhost" >> /etc/apache2/apache2.conf  
                                CMD ["/usr/sbin/apache2ctl", "-D", "FOREGROUND"]  
-
+            * >Synchronizing state of apache2.service with SysV service script with /lib/systemd/systemd-sysv-install.  
+              >Executing: /lib/systemd/systemd-sysv-install enable apache2  
           
       * PHP-FPM
 * More Info  
