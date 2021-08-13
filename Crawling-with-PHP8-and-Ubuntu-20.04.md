@@ -54,7 +54,7 @@
                             * <code>FROM php:7.0-apache</code>  
                               <code>COPY . /var/www/html/</code>  
                               <code>EXPOSE 80</code>  
-                              <code>RUN echo "ServerName localhost" >>\ \/etc/apache2/apache2.conf</code>  
+                              <code>RUN echo "ServerName localhost\" \>\> \/etc/apache2/apache2.conf</code>  
                               <code>CMD ["/usr/sbin/apache2ctl", "-D", "FOREGROUND"]</code>
 
 
