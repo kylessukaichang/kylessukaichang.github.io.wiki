@@ -27,6 +27,7 @@
                 * <code>apt-get upgrade</code>
                 * <code>apt-get install apache2</code> 
         * To start Apache
+          * [Differences between SysVinit, Upstart and Systemd][7]
           * <code>systemctl enable apache2</code>
             * >bash: systemctl: command not found
               * [Fix: Systemctl Command not Found][6]
@@ -56,3 +57,4 @@
 [4]:<https://itectec.com/ubuntu/ubuntu-systemctl-failed-to-connect-to-bus-docker-ubuntu16-04-container/>
 [5]:<https://stackoverflow.com/questions/34469156/how-to-install-apache2-in-ubuntu>
 [6]:<https://appuals.com/fix-systemctl-command-not-found/>
+[7]:<https://www.computernetworkingnotes.com/linux-tutorials/differences-between-sysvinit-upstart-and-systemd.html>
