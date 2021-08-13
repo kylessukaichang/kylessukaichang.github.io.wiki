@@ -2,6 +2,7 @@
   * [8 Awesome PHP Web Scraping Libraries and Tools][1]  
     * [Web Scraping vs Web Crawling: What’s the Difference?][2]
     * [寫給PHP開發者的30堂網路爬蟲開發 系列][3]  
+      * [Crawling with PHP8 and Ubuntu 20.04][4]
 * Ruby
 * Lua
 * Python  
@@ -18,4 +19,5 @@
 [1]:<https://dzone.com/articles/8-awesome-php-web-scraping-libraries-and-tools>
 [2]:<https://www.parsehub.com/blog/web-scraping-vs-web-crawling/>
 [3]:<https://ithelp.ithome.com.tw/users/20103975/ironman/2903>
+[4]:<Crawling-with-PHP8-and-Ubuntu-20.04>
 
