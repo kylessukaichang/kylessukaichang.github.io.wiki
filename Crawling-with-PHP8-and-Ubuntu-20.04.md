@@ -51,7 +51,7 @@
                                CMD ["/usr/sbin/apache2ctl", "-D", "FOREGROUND"]   
             * >Synchronizing state of apache2.service with SysV service script with /lib/systemd/systemd-sysv-install.  
               >Executing: /lib/systemd/systemd-sysv-install enable apache2    
-              * systemctl start apache2  
+              * <code>systemctl start apache2</code>  
                 * >System has not been booted with systemd as init system (PID 1). Can't operate.
                   >Failed to connect to bus: Host is down
           
