@@ -21,6 +21,7 @@
       * PHP as an Apache module
         * To install PHP
           * <code>apt update</code>
+          * <code>apt upgrade</code>
           * <code>apt install php8.0 libapache2-mod-php8.0</code>
         * To install Apache
           * <code>apt-install apache2</code>
