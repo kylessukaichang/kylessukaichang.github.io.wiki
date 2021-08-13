@@ -11,7 +11,7 @@
     * Ubuntu 20.04
     * PHP 8
       * [ondrej/php PPA repository][2]
-        * [Fix ‘add-apt-repository command not found’ Error on Ubuntu and Debian][3]      
+        * [Fix ‘add-apt-repository command not found’ Error on Ubuntu and Debian][3]              
           * <code>apt-get install software-properties-common</code>
           * <code>apt-get update</code>
           * <code>add-apt-repository ppa:ondrej/php</code>
