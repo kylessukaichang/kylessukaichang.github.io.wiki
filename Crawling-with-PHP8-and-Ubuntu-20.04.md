@@ -46,18 +46,15 @@
                                EXPOSE 80  
                                RUN echo "ServerName localhost" >> /etc/apache2/apache2.conf  
                                CMD ["/usr/sbin/apache2ctl", "-D", "FOREGROUND"]  
-        * To restart Apache
-          * >System has not been booted with systemd as init system (PID 1). Can't operate.  
-            >Failed to connect to bus: Host is down
-            * [Ubuntu – systemctl failed to connect to bus – docker ubuntu:16.04 container][4]
-              * <code>docker run -t -i ubuntu:16.04 /bin/bash</code>
-          
-          * <code>systemctl enable apache2</code>
-          * <code></code>
-          * <code></code>
-          * <code></code>
-      * PHP-FPM
 
+          
+      * PHP-FPM
+* More Info  
+  * To restart Apache
+    * >System has not been booted with systemd as init system (PID 1). Can't operate.  
+      >Failed to connect to bus: Host is down
+      * [Ubuntu – systemctl failed to connect to bus – docker ubuntu:16.04 container][4]
+        * <code>docker run -t -i ubuntu:16.04 /bin/bash</code>
 
 
 [1]:<https://linuxize.com/post/how-to-install-php-8-on-ubuntu-20-04/>
