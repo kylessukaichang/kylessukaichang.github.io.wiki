@@ -1,3 +1,5 @@
+* Host OS
+  * Ubuntu 20.04.2 LTS
 * Docker
   * Server Version: 20.10.8
     * <code>docker info</code>
