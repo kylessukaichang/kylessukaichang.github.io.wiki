@@ -16,12 +16,17 @@
     * Nginx
     * Apache
       * PHP as an Apache module
-        * <code>apt update</code>
-        * <code>apt install php8.0 libapache2-mod-php8.0</code>
-        * <code>systemctl enable apache2</code>
-        * <code></code>
-        * <code></code>
-        * <code></code>
+        * To install PHP
+          * <code>apt update</code>
+          * <code>apt install php8.0 libapache2-mod-php8.0</code>
+        * To restart Apache
+          * >System has not been booted with systemd as init system (PID 1). Can't operate.
+            >Failed to connect to bus: Host is down
+            * [Ubuntu – systemctl failed to connect to bus – docker ubuntu:16.04 container][4]
+          * <code>systemctl enable apache2</code>
+          * <code></code>
+          * <code></code>
+          * <code></code>
       * PHP-FPM
 
 
@@ -29,4 +34,4 @@
 [1]:<https://linuxize.com/post/how-to-install-php-8-on-ubuntu-20-04/>
 [2]:<https://launchpad.net/~deadsnakes/+archive/ubuntu/ppa>
 [3]:<https://itsfoss.com/add-apt-repository-command-not-found/>
-
+[4]:<https://itectec.com/ubuntu/ubuntu-systemctl-failed-to-connect-to-bus-docker-ubuntu16-04-container/>
