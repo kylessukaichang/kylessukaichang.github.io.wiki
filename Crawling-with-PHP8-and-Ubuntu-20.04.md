@@ -5,7 +5,7 @@
   * Ubuntu 20.04.2 LTS
     * <code>cat /etc/issue</code>
 * PHP
-  * Reference:[How to Install PHP 8 on Ubuntu 20.04][1] 
+  * [How to Install PHP 8 on Ubuntu 20.04][1] 
     * Ubuntu 20.04
     * PHP 8
       * [ondrej/php PPA repository][2].      
