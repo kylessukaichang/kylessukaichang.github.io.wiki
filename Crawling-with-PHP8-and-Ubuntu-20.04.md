@@ -16,6 +16,12 @@
     * Nginx
     * Apache
       * PHP as an Apache module
+        * <code>apt update</code>
+        * <code></code>
+        * <code>apt update</code>
+        * <code>apt update</code>
+        * <code>apt update</code>
+        * <code>apt update</code>
       * PHP-FPM
 
 
