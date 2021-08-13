@@ -33,6 +33,13 @@
                 * <code>apt-get install apache2</code> 
         * To start Apache
           * [Differences between SysVinit, Upstart and Systemd][7]
+            * >Synchronizing state of apache2.service with SysV service script with /lib/systemd/systemd-sysv-install.  
+              >Executing: /lib/systemd/systemd-sysv-install enable apache2    
+              * <code>systemctl start apache2</code>  
+                * >System has not been booted with systemd as init system (PID 1). Can't operate.
+                  >Failed to connect to bus: Host is down  
+                  * [Ubuntu – systemctl failed to connect to bus – docker ubuntu:16.04 container][4]
+                    * <code>docker run -t -i ubuntu /bin/bash</code>
           * <code>systemctl enable apache2</code>  
             * >bash: systemctl: command not found
               * [Fix: Systemctl Command not Found][6]
@@ -49,13 +56,7 @@
                                EXPOSE 80  
                                RUN echo "ServerName localhost" >> /etc/apache2/apache2.conf  
                                CMD ["/usr/sbin/apache2ctl", "-D", "FOREGROUND"]   
-            * >Synchronizing state of apache2.service with SysV service script with /lib/systemd/systemd-sysv-install.  
-              >Executing: /lib/systemd/systemd-sysv-install enable apache2    
-              * <code>systemctl start apache2</code>  
-                * >System has not been booted with systemd as init system (PID 1). Can't operate.
-                  >Failed to connect to bus: Host is down  
-                  * [Ubuntu – systemctl failed to connect to bus – docker ubuntu:16.04 container][4]
-                    * <code>docker run -t -i ubuntu /bin/bash</code>
+
 
           
       * PHP-FPM
