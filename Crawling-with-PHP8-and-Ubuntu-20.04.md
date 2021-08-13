@@ -8,8 +8,7 @@
   * [How to Install PHP 8 on Ubuntu 20.04][1] 
     * Ubuntu 20.04
     * PHP 8
-      * To install PHP from the [ondrej/php PPA repository][2].
-      * To enable the repository that includes multiple PHP versions , run:
+      * [ondrej/php PPA repository][2].      
         * <code>udo apt install software-properties-common</code>
         * <code>sudo add-apt-repository ppa:ondrej/php</code>
     * Nginx
