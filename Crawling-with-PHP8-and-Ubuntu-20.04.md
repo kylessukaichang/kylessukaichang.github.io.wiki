@@ -26,6 +26,16 @@
                 * <code>apt-get update</code>
                 * <code>apt-get upgrade</code>
                 * <code>apt-get install apache2</code> 
+        * To start Apache
+          * <code>systemctl enable apache2</code>
+            * >bash: systemctl: command not found
+              * [Fix: Systemctl Command not Found][6]
+                * outdated versions of Linux operating systems
+                  * not support Systemd
+                  * using 
+                    * SysV init
+                    * Upstart
+                * 
         * To restart Apache
           * >System has not been booted with systemd as init system (PID 1). Can't operate.  
             >Failed to connect to bus: Host is down
@@ -45,3 +55,4 @@
 [3]:<https://itsfoss.com/add-apt-repository-command-not-found/>
 [4]:<https://itectec.com/ubuntu/ubuntu-systemctl-failed-to-connect-to-bus-docker-ubuntu16-04-container/>
 [5]:<https://stackoverflow.com/questions/34469156/how-to-install-apache2-in-ubuntu>
+[6]:<https://appuals.com/fix-systemctl-command-not-found/>
