@@ -9,7 +9,7 @@
     * Ubuntu 20.04
     * PHP 8
       * [ondrej/php PPA repository][2].      
-        * <code>udo apt install software-properties-common</code>
+        * <code>apt-get install software-properties-common</code>
         * <code>sudo add-apt-repository ppa:ondrej/php</code>
     * Nginx
     * Apache
