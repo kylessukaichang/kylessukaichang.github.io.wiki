@@ -24,7 +24,7 @@
           * <code>apt upgrade</code>
           * <code>apt install php8.0 libapache2-mod-php8.0</code>
         * To install Apache
-          * <code>apt-install apache2</code>
+          * <code>apt install apache2</code>
             * >E: Unable to locate package apache2
               * [How to install apache2 in Ubuntu][5]
                 * <code>apt-get update</code>
