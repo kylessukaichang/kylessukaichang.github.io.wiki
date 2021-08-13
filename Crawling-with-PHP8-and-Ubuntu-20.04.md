@@ -53,15 +53,14 @@
               >Executing: /lib/systemd/systemd-sysv-install enable apache2    
               * <code>systemctl start apache2</code>  
                 * >System has not been booted with systemd as init system (PID 1). Can't operate.
-                  >Failed to connect to bus: Host is down
+                  >Failed to connect to bus: Host is down  
+                  * [Ubuntu – systemctl failed to connect to bus – docker ubuntu:16.04 container][4]
+                    * <code>docker run -t -i ubuntu:16.04 /bin/bash</code>
+
           
       * PHP-FPM
-* More Info  
-  * To restart Apache
-    * >System has not been booted with systemd as init system (PID 1). Can't operate.  
-      >Failed to connect to bus: Host is down
-      * [Ubuntu – systemctl failed to connect to bus – docker ubuntu:16.04 container][4]
-        * <code>docker run -t -i ubuntu:16.04 /bin/bash</code>
+
+
 
 
 [1]:<https://linuxize.com/post/how-to-install-php-8-on-ubuntu-20-04/>
