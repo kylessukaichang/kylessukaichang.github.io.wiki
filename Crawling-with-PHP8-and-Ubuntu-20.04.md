@@ -17,11 +17,11 @@
     * Apache
       * PHP as an Apache module
         * <code>apt update</code>
+        * <code>apt install php8.0 libapache2-mod-php8.0</code>
+        * <code>systemctl enable apache2</code>
         * <code></code>
-        * <code>apt update</code>
-        * <code>apt update</code>
-        * <code>apt update</code>
-        * <code>apt update</code>
+        * <code></code>
+        * <code></code>
       * PHP-FPM
 
 
