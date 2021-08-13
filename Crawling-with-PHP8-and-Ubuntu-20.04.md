@@ -40,7 +40,7 @@
                 * >System has not been booted with systemd as init system (PID 1). Can't operate.
                   >Failed to connect to bus: Host is down  
                   * [Ubuntu – systemctl failed to connect to bus – docker ubuntu:16.04 container][4]
-                    * <code>docker run -t -i ubuntu /bin/bash</code> 
+                    * >The problem now is that your init process PID 1 is /bin/bash, not systemd. Confirm with <code>ps aux</code>.
             * >bash: systemctl: command not found
               * [Fix: Systemctl Command not Found][6]
                 * outdated versions of Linux operating systems
