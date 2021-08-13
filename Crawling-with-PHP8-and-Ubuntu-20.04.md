@@ -19,11 +19,16 @@
         * To install PHP
           * <code>apt update</code>
           * <code>apt install php8.0 libapache2-mod-php8.0</code>
+        * To install Apache
+          * <code>apt-install apache2</code>
+            * >E: Unable to locate package apache2
+              * [How to install apache2 in Ubuntu][5]
         * To restart Apache
           * >System has not been booted with systemd as init system (PID 1). Can't operate.  
             >Failed to connect to bus: Host is down
             * [Ubuntu – systemctl failed to connect to bus – docker ubuntu:16.04 container][4]
               * <code>docker run -t -i ubuntu:16.04 /bin/bash</code>
+          
           * <code>systemctl enable apache2</code>
           * <code></code>
           * <code></code>
@@ -36,3 +41,4 @@
 [2]:<https://launchpad.net/~deadsnakes/+archive/ubuntu/ppa>
 [3]:<https://itsfoss.com/add-apt-repository-command-not-found/>
 [4]:<https://itectec.com/ubuntu/ubuntu-systemctl-failed-to-connect-to-bus-docker-ubuntu16-04-container/>
+[5]:<https://stackoverflow.com/questions/34469156/how-to-install-apache2-in-ubuntu>
