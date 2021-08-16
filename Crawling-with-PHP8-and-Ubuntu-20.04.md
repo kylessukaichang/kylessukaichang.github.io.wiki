@@ -1,4 +1,5 @@
-* Reference:[寫給PHP開發者的30堂網路爬蟲開發 系列][100]
+* Reference
+  * [寫給PHP開發者的30堂網路爬蟲開發 系列][100]
 * Host OS
   * Ubuntu 20.04.2 LTS
 * Docker
