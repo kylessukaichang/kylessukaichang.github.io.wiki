@@ -68,7 +68,7 @@
       * [Installing PHP 8.0 with Nginx][10]  
         * <code>apt update</code>
         * <code>apt install php8.0-fpm</code>
-        * <code></code>
+        * <code>service php8.0-fpm status</code>
         * <code></code>
         * <code></code>
       
