@@ -11,6 +11,8 @@
 * PHP
   * [How to Install PHP 8 on Ubuntu 20.04][1] 
     * Ubuntu 20.04  
+      * <code>apt update</code>
+      * <code>apt upgrade</code>
       * <code>apt-get install -y [package-name]</code>
         * unzip 
         * curl 
