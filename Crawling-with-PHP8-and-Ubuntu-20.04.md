@@ -73,6 +73,8 @@
         * <code>apt update</code>
         * <code>apt install nginx</code>  
       * [Creating a Server Block][12]  
+        * >On Ubuntu systems, Nginx server block configuration files are located in /etc/nginx/sites-available directory. 
+        * >They can be enabled by creating symbolic links to the /etc/nginx/sites-enabled directory, which Nginx read during the startup.
       
 
 
