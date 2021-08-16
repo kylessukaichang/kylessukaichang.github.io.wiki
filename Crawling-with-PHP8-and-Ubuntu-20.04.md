@@ -102,9 +102,10 @@
           * >E: Package 'php8.0-json' has no installation candidate  
         * php8.0-mbstring 
         * php8.0-zip  
+      * [» Ubuntu » Packages » php8.0][14]  
 
 
-[1]:<https://linuxize.com/post/how-to-install-php-8-on-ubuntu-20-04/>
+[1]:<https://linuxize.com/post/how-to-install-php-8-on-ubunhttps://packages.ubuntu.com/search?keywords=php8.0tu-20-04/>
 [2]:<https://launchpad.net/~deadsnakes/+archive/ubuntu/ppa>
 [3]:<https://itsfoss.com/add-apt-repository-command-not-found/>
 [4]:<https://itectec.com/ubuntu/ubuntu-systemctl-failed-to-connect-to-bus-docker-ubuntu16-04-container/>
@@ -117,3 +118,4 @@
 [11]:<https://ubuntu.com/tutorials/install-and-configure-nginx#2-installing-nginx>
 [12]:<https://linuxize.com/post/how-to-set-up-nginx-server-blocks-on-ubuntu-20-04/#creating-a-server-block>
 [13]:<https://linuxize.com/post/how-to-install-php-8-on-ubuntu-20-04/#installing-php-80-with-nginx>
+[14]:<https://packages.ubuntu.com/search?keywords=php8.0>
