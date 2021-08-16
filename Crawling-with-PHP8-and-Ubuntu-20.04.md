@@ -65,6 +65,12 @@
         * <code>a2enconf php8.0-fpm</code>
         * <code>service apache2 restart</code>
     * Nginx  
+      * [Installing PHP 8.0 with Nginx][10]  
+        * <code></code>
+        * <code></code>
+        * <code></code>
+        * <code></code>
+        * <code></code>
       
 
 
@@ -77,3 +83,4 @@
 [7]:<https://www.computernetworkingnotes.com/linux-tutorials/differences-between-sysvinit-upstart-and-systemd.html>
 [8]:<https://stackoverflow.com/questions/48868357/docker-php-apache-container-set-the-servername-directive-globally/48868602>
 [9]:<https://noob.tw/dockerfile/>
+[10]:<https://linuxize.com/post/how-to-install-php-8-on-ubuntu-20-04/#installing-php-80-with-nginx>
