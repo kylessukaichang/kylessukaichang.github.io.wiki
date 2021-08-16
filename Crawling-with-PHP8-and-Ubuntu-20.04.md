@@ -70,8 +70,8 @@
         * <code>apt install php8.0-fpm</code>
         * <code>service php8.0-fpm status</code>  
       * [Installing Nginx][11]
-        * <code></code>
-        * <code></code>
+        * <code>apt update</code>
+        * <code>apt install nginx</code>
       
 
 
