@@ -91,7 +91,7 @@
         * php8.0-dom 
         * php8.0-xsl 
         * php8.0-json  
-          * E: Package 'php8.0-json' has no installation candidate
+          * >E: Package 'php8.0-json' has no installation candidate
         * php8.0-mbstring 
         * php8.0-zip  
 
