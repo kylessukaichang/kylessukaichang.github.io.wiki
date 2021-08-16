@@ -66,8 +66,8 @@
         * <code>service apache2 restart</code>
     * Nginx  
       * [Installing PHP 8.0 with Nginx][10]  
-        * <code></code>
-        * <code></code>
+        * <code>apt update</code>
+        * <code>apt install php8.0-fpm</code>
         * <code></code>
         * <code></code>
         * <code></code>
