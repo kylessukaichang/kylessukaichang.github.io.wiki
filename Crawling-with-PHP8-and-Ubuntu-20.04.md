@@ -1,3 +1,4 @@
+* Reference:[寫給PHP開發者的30堂網路爬蟲開發 系列][100]
 * Host OS
   * Ubuntu 20.04.2 LTS
 * Docker
@@ -119,3 +120,5 @@
 [12]:<https://linuxize.com/post/how-to-set-up-nginx-server-blocks-on-ubuntu-20-04/#creating-a-server-block>
 [13]:<https://linuxize.com/post/how-to-install-php-8-on-ubuntu-20-04/#installing-php-80-with-nginx>
 [14]:<https://packages.ubuntu.com/search?keywords=php8.0>
+
+[100]:<https://ithelp.ithome.com.tw/users/20103975/ironman/2903>
