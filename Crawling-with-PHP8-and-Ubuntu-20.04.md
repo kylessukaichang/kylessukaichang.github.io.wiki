@@ -59,8 +59,12 @@
                           * [Docker 管理術(四)：透過 Dockerfile 撰寫專案環境][9]
 
           
-      * PHP-FPM
-
+      * PHP-FPM  
+        * <code>apt update</code>  
+        * <code>apt install php8.0-fpm libapache2-mod-fcgid</code>  
+        * <code>a2enmod proxy_fcgi setenvif</code>
+        * <code>a2enconf php8.0-fpm</code>
+        * <code>service apache2 restart</code>
 
 
 
