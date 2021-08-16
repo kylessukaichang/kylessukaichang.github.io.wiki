@@ -3,7 +3,7 @@
 * [Install Docker on Windows Server 2019][40]  
   * > In this series, we will try to sort out confusing topics such as Docker Engine Enterprise Edition (EE) vs. Docker Enterprise, Docker Engine Community Edition (CE) vs. Docker Desktop, dockerd vs. docker vs. containerd vs. runc, and so on.  
 * [How To Install and Use Docker on Ubuntu 16.04][42]
-  
+* [用30天來介紹和使用 Docker 系列][44] 
 
 # Windows Server Core
 * [Windows Server Core][50]
@@ -64,4 +64,5 @@ r to be able to reuse that name.][11]
 [41]:<https://download.microsoft.com/download/7/6/8/768E8E11-1C4B-4C5C-9211-96918C324722/Containerized%20Docker%20Application%20Lifecycle%20with%20Microsoft%20Platform%20and%20Tools%20(eBook).pdf>
 [42]:<https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-16-04>
 [43]:<https://www.digitalocean.com/community/tutorials/the-docker-ecosystem-an-introduction-to-common-components>
+[44]:<https://ithelp.ithome.com.tw/users/20103456/ironman/1320>
 [50]:<https://hub.docker.com/_/microsoft-windows-servercore>
