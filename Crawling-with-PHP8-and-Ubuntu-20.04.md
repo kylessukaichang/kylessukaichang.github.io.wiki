@@ -16,7 +16,6 @@
             * >E: Unable to locate package software-properties-common
               * <code>apt-get update</code>
           * <code>add-apt-repository ppa:ondrej/php</code>
-    * Nginx
     * Apache
       * PHP as an Apache module
         * To install PHP
@@ -65,7 +64,8 @@
         * <code>a2enmod proxy_fcgi setenvif</code>
         * <code>a2enconf php8.0-fpm</code>
         * <code>service apache2 restart</code>
-
+    * Nginx  
+      
 
 
 [1]:<https://linuxize.com/post/how-to-install-php-8-on-ubuntu-20-04/>
