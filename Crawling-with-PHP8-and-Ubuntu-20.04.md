@@ -83,8 +83,7 @@
           * <code>}</code>
         * >They can be enabled by creating symbolic links to the /etc/nginx/sites-enabled directory, which Nginx read during the startup.  
     * [Installing PHP extensions][13]          
-      * 
-      
+      * <code>apt install php8.0-[extname]</code>      
 
 
 [1]:<https://linuxize.com/post/how-to-install-php-8-on-ubuntu-20-04/>
