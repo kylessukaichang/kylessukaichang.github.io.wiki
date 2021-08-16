@@ -10,7 +10,13 @@
     * <code>cat /etc/issue</code>
 * PHP
   * [How to Install PHP 8 on Ubuntu 20.04][1] 
-    * Ubuntu 20.04
+    * Ubuntu 20.04  
+      * <code>apt-get install -y [packagename]</code>
+        * unzip 
+        * curl 
+        * apt-transport-https 
+        * apt-utils
+        * git-core
     * PHP 8
       * [ondrej/php PPA repository][2]
         * [Fix ‘add-apt-repository command not found’ Error on Ubuntu and Debian][3]              
