@@ -78,7 +78,7 @@
           * <code>&nbsp;# . . . other code</code>
           * <code>&nbsp;location ~ \.php$ {</code>
           * <code>&nbsp;&nbsp;include snippets/fastcgi-php.conf;</code>
-          * <code>&nbsp;&nbsp;fastcgi_pass unix:/run/php/php8.0-fpm.sock;</code>
+          * <code>&nbsp;&nbsp;fastcgi_pass unix:/var/run/php/php8.0-fpm.sock;</code>
           * <code>&nbsp;}</code>
           * <code>}</code>
         * >They can be enabled by creating symbolic links to the /etc/nginx/sites-enabled directory, which Nginx read during the startup.  
