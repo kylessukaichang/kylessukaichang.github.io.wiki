@@ -92,13 +92,13 @@
         * php8.0-xsl 
         * php8.0-json  
           * >Package php8.0-json is a virtual package provided by:  
-            >php8.0-phpdbg 8.0.9-1+ubuntu20.04.1+deb.sury.org+1  
-            >php8.0-fpm 8.0.9-1+ubuntu20.04.1+deb.sury.org+1  
-            >php8.0-cli 8.0.9-1+ubuntu20.04.1+deb.sury.org+1  
-            >php8.0-cgi 8.0.9-1+ubuntu20.04.1+deb.sury.org+1  
-            >libphp8.0-embed 8.0.9-1+ubuntu20.04.1+deb.sury.org+1  
-            >libapache2-mod-php8.0 8.0.9-1+ubuntu20.04.1+deb.sury.org+1  
-            >You should explicitly select one to install.  
+            * >php8.0-phpdbg 8.0.9-1+ubuntu20.04.1+deb.sury.org+1  
+            * >php8.0-fpm 8.0.9-1+ubuntu20.04.1+deb.sury.org+1  
+            * >php8.0-cli 8.0.9-1+ubuntu20.04.1+deb.sury.org+1  
+            * >php8.0-cgi 8.0.9-1+ubuntu20.04.1+deb.sury.org+1  
+            * >libphp8.0-embed 8.0.9-1+ubuntu20.04.1+deb.sury.org+1  
+            * >libapache2-mod-php8.0 8.0.9-1+ubuntu20.04.1+deb.sury.org+1  
+          * >You should explicitly select one to install.  
           * >E: Package 'php8.0-json' has no installation candidate  
         * php8.0-mbstring 
         * php8.0-zip  
