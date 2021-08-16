@@ -112,7 +112,15 @@
         * php8.0-mbstring 
         * php8.0-zip  
       * [» Ubuntu » Packages » php8.0][14]  
-
+    * [Composer][15]
+      * A Dependency Manager for PHP
+      * <code>pwd</code>
+        * /root/
+          * <code>curl -sS https://getcomposer.org/installer | php</code>
+            * <code>php ~/composer.phar require guzzlehttp/guzzle:^6.2</code>
+            * <code>php ~/composer.phar require symfony/dom-crawler:^4.3</code>
+            * <code>php ~/composer.phar require symfony/css-selector:^4.3</code>
+ 
 
 [1]:<https://linuxize.com/post/how-to-install-php-8-on-ubunhttps://packages.ubuntu.com/search?keywords=php8.0tu-20-04/>
 [2]:<https://launchpad.net/~deadsnakes/+archive/ubuntu/ppa>
@@ -128,5 +136,5 @@
 [12]:<https://linuxize.com/post/how-to-set-up-nginx-server-blocks-on-ubuntu-20-04/#creating-a-server-block>
 [13]:<https://linuxize.com/post/how-to-install-php-8-on-ubuntu-20-04/#installing-php-80-with-nginx>
 [14]:<https://packages.ubuntu.com/search?keywords=php8.0>
-
+[15]:<https://getcomposer.org/>
 [100]:<https://ithelp.ithome.com.tw/users/20103975/ironman/2903>
