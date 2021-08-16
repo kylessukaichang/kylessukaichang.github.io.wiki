@@ -68,7 +68,8 @@
       * [Installing PHP 8.0 with Nginx][10]  
         * <code>apt update</code>
         * <code>apt install php8.0-fpm</code>
-        * <code>service php8.0-fpm status</code>
+        * <code>service php8.0-fpm status</code>  
+      * [Installing Nginx][11]
         * <code></code>
         * <code></code>
       
@@ -84,3 +85,4 @@
 [8]:<https://stackoverflow.com/questions/48868357/docker-php-apache-container-set-the-servername-directive-globally/48868602>
 [9]:<https://docs.docker.com/engine/reference/builder/>
 [10]:<https://linuxize.com/post/how-to-install-php-8-on-ubuntu-20-04/#installing-php-80-with-nginx>
+[11]:<https://ubuntu.com/tutorials/install-and-configure-nginx#2-installing-nginx>
