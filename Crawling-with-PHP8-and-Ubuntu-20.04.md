@@ -16,7 +16,8 @@
         * curl 
         * apt-transport-https 
         * apt-utils
-        * git-core
+        * git-core 
+        * libcurl3-openssl-dev
     * PHP 8
       * [ondrej/php PPA repository][2]
         * [Fix ‘add-apt-repository command not found’ Error on Ubuntu and Debian][3]              
