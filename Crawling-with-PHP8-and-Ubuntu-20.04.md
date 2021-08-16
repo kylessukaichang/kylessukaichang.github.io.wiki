@@ -60,12 +60,12 @@
                     * Upstart
                       * <code>service apache2 start</code>  
                         * >AH00558: apache2: Could not reliably determine the server's fully qualified domain name, using 172.17.0.2. Set the 'ServerName' directive globally to suppress this message  
-                          * <code>echo&#160;"ServerName&#160;localhost"&#160;>>&#160;/etc/apache2/apache2.conf</code>
+                          * <code>echo "ServerName localhost" >> /etc/apache2/apache2.conf</code>
                           * [Docker PHP-APACHE container set the ServerName directive globally][8]  
                             * <code>FROM php:7.0-apache</code>  
                             * <code>COPY . /var/www/html/</code>
                             * <code>EXPOSE 80</code> 
-                            * <code>RUN&#160;echo&#160;"ServerName&#160;localhost"&#160;>>&#160;/etc/apache2/apache2.conf</code>
+                            * <code>RUN echo "ServerName localhost" >> /etc/apache2/apache2.conf</code>
                             * <code>CMD ["/usr/sbin/apache2ctl", "-D", "FOREGROUND"]</code>
                           * [Dockerfile reference][9]
 
