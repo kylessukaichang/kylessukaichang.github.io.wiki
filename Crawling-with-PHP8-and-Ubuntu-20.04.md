@@ -151,7 +151,12 @@
                        * Install Docker Engine
                        * Upgrade Docker Engine
               2. Docker Compose directions  
-                 * [Install Docker Compose][26]
+                 * [Install Docker Compose][26]  
+                   * Prerequisites
+                   * Install Compose
+                     * Install Compose on Linux systems
+                   * Upgrading
+                   * Uninstallation 
            2. <code>sudo usermod -aG docker $USER</code>
            3. Sign out and back in again so your changes take effect.
       2. Install Visual Studio Code 
