@@ -39,6 +39,7 @@
               * dynamically using an external DHCP server. 
           * in a virtualization scenario (container host is a VM) MAC address spoofing is required.
             * connecting your container hosts over a transparent network is not supported on Azure VMs.
+          * <code>docker network create -d "transparent" --subnet 10.244.0.0/24 --gateway 10.244.0.1 -o com.docker.network.windowsshim.vlanid=7 -o com.docker.network.windowsshim.dnsservers="10.244.0.7" my_transparent</code>
         * l2bridge
         * l2tunnel.
       * [Network isolation and security][47]
