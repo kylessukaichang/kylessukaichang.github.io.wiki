@@ -16,7 +16,9 @@
   * Concepts 
     * Networking 
       * [Windows container networking][45]  
-        
+      * [Network topologies and drivers][46]
+      * [Network isolation and security][47]
+      * [Configure advanced networking options][48]        
 # Windows Server Core
 * [Windows Server Core][50]
   * Pull Command
@@ -78,4 +80,7 @@ r to be able to reuse that name.][11]
 [43]:<https://www.digitalocean.com/community/tutorials/the-docker-ecosystem-an-introduction-to-common-components>
 [44]:<https://ithelp.ithome.com.tw/users/20103456/ironman/1320>
 [45]:<https://docs.microsoft.com/en-us/virtualization/windowscontainers/container-networking/architecture>
+[46]:<https://docs.microsoft.com/en-us/virtualization/windowscontainers/container-networking/network-drivers-topologies>
+[47]:<https://docs.microsoft.com/en-us/virtualization/windowscontainers/container-networking/network-isolation-security>
+[48]:<https://docs.microsoft.com/en-us/virtualization/windowscontainers/container-networking/advanced>
 [50]:<https://hub.docker.com/_/microsoft-windows-servercore>
