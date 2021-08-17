@@ -11,7 +11,12 @@
       * host
       * bridge
       * overlay  
-
+# Virtualization 
+* Containers on Windows 
+  * Concepts 
+    * Networking 
+      * [Windows container networking][45]  
+        
 # Windows Server Core
 * [Windows Server Core][50]
   * Pull Command
@@ -72,4 +77,5 @@ r to be able to reuse that name.][11]
 [42]:<https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-16-04>
 [43]:<https://www.digitalocean.com/community/tutorials/the-docker-ecosystem-an-introduction-to-common-components>
 [44]:<https://ithelp.ithome.com.tw/users/20103456/ironman/1320>
+[45]:<https://docs.microsoft.com/en-us/virtualization/windowscontainers/container-networking/architecture>
 [50]:<https://hub.docker.com/_/microsoft-windows-servercore>
