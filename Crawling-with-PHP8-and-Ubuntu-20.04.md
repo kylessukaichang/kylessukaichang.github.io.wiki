@@ -163,7 +163,8 @@
                    * Uninstallation 
            2. <code>sudo usermod -aG docker $USER</code>
            3. Sign out and back in again so your changes take effect.
-      2. Install Visual Studio Code 
+      2. Install Visual Studio Code  
+         * [Debian and Ubuntu based distributions][]
       3. Install the Remote Development extension pack.
     * [Working with Git][21]
       * to set up consistent line endings
@@ -207,4 +208,5 @@
 [27]:<https://www.ithome.com.tw/news/138756>
 [28]:<https://snapcraft.io/store>
 [29]:<https://www.codegrepper.com/code-examples/shell/snap+install+docker-compose>
+[30]:<https://code.visualstudio.com/docs/setup/linux#_debian-and-ubuntu-based-distributions>
 [100]:<https://ithelp.ithome.com.tw/users/20103975/ironman/2903>
