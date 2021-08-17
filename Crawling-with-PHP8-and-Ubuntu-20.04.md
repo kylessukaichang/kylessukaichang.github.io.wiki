@@ -127,6 +127,7 @@
   * [Visual Studio Code Insiders][18]
     * With the upcoming January 2016 release, we are introducing a new Insiders build that installs side by side with the monthly, stable VS Code release.
   * [Developing inside a Container][16]  
+    * [System Requirements][19]
   * [Remote development in Containers][17]  
  
 
@@ -148,4 +149,5 @@
 [16]:<https://code.visualstudio.com/docs/remote/containers>
 [17]:<https://code.visualstudio.com/docs/remote/containers-tutorial>
 [18]:<https://code.visualstudio.com/blogs/2016/02/01/introducing_insiders_build>
+[19]:<https://code.visualstudio.com/docs/remote/containers#_system-requirements>
 [100]:<https://ithelp.ithome.com.tw/users/20103975/ironman/2903>
