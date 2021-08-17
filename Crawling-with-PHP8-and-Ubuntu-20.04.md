@@ -150,7 +150,10 @@
       * Sharing Git credentials with your container 
         * Git credential manager
         * SSH keys
-    * [Working with Containers][22]
+    * [Working with Containers][22] 
+      * Remote - Containers extension
+        * full-time development environment
+        * attach to a running container
   * [Remote development in Containers][17]  
  
 
