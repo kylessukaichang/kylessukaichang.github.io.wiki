@@ -19,6 +19,7 @@
         * docker docs
           * [Networking overview][49]
         * Each container has a virtual network adapter (vNIC) which is connected to a Hyper-V virtual switch (vSwitch).
+        * [Unsupported features and network options][51]
       * [Network topologies and drivers][46]
         * nat
           * default network
@@ -97,3 +98,4 @@ r to be able to reuse that name.][11]
 [48]:<https://docs.microsoft.com/en-us/virtualization/windowscontainers/container-networking/advanced>
 [49]:<https://docs.docker.com/network/>
 [50]:<https://hub.docker.com/_/microsoft-windows-servercore>
+[51]:<https://docs.microsoft.com/en-us/virtualization/windowscontainers/container-networking/architecture#unsupported-features-and-network-options>
