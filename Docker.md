@@ -39,7 +39,12 @@
               * dynamically using an external DHCP server. 
           * in a virtualization scenario (container host is a VM) MAC address spoofing is required.
             * connecting your container hosts over a transparent network is not supported on Azure VMs.
-          * <code>docker network create -d "transparent" --subnet 10.244.0.0/24 --gateway 10.244.0.1 -o com.docker.network.windowsshim.vlanid=7 -o com.docker.network.windowsshim.dnsservers="10.244.0.7" my_transparent</code>
+          * <code>docker network create -d "transparent" --subnet 10.244.0.0/24 --gateway 10.244.0.1 -o com.docker.network.windowsshim.vlanid=7 -o com.docker.network.windowsshim.dnsservers="10.244.0.7" my_transparent</code>  
+            * The virtual machine's operating system has attempted to enable promiscuous mode on adapter 'Ethernet0'. This is not allowed for security reasons.
+Please go to the Web page "http://vmware.com/info?id=161" for help enabling promiscuous mode in the virtual machine.
+              * [Promiscuous mode][53]  
+                * > for a wired network interface controller (NIC) or wireless network interface controller (WNIC) that causes the controller to pass all traffic it receives to the central processing unit (CPU) rather than passing only the frames that the controller is specifically programmed to receive.
+                * 
         * l2bridge
         * l2tunnel.
       * [Network isolation and security][47]
@@ -112,3 +117,4 @@ r to be able to reuse that name.][11]
 [50]:<https://hub.docker.com/_/microsoft-windows-servercore>
 [51]:<https://docs.microsoft.com/en-us/virtualization/windowscontainers/container-networking/architecture#unsupported-features-and-network-options>
 [52]:<https://docs.microsoft.com/en-us/virtualization/windowscontainers/container-networking/network-drivers-topologies#nat-network-driver>
+[53]:<https://en.wikipedia.org/wiki/Promiscuous_mode>
