@@ -67,9 +67,7 @@
                             * <code>EXPOSE 80</code> 
                             * <code>RUN echo "ServerName localhost" >> /etc/apache2/apache2.conf</code>
                             * <code>CMD ["/usr/sbin/apache2ctl", "-D", "FOREGROUND"]</code>
-                          * [Dockerfile reference][9]
-
-          
+                          * [Dockerfile reference][9]          
       * PHP-FPM  
         * <code>apt update</code>  
         * <code>apt install php8.0-fpm libapache2-mod-fcgid</code>  
@@ -152,7 +150,8 @@
                        * Set up the repository
                        * Install Docker Engine
                        * Upgrade Docker Engine
-              2. Docker Compose directions 
+              2. Docker Compose directions  
+                 * [Install Docker Compose][26]
            2. <code>sudo usermod -aG docker $USER</code>
            3. Sign out and back in again so your changes take effect.
       2. Install Visual Studio Code 
@@ -195,4 +194,5 @@
 [23]:<https://docs.docker.com/compose/>
 [24]:<https://www.docker.com/blog/docker-enterprise-edition/>
 [25]:<https://docs.docker.com/engine/install/ubuntu/>
+[26]:<https://docs.docker.com/compose/install/>
 [100]:<https://ithelp.ithome.com.tw/users/20103975/ironman/2903>
