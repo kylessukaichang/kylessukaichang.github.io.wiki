@@ -164,7 +164,7 @@
            2. <code>sudo usermod -aG docker $USER</code>
            3. Sign out and back in again so your changes take effect.
       2. Install Visual Studio Code  
-         * [Debian and Ubuntu based distributions][]
+         * [Debian and Ubuntu based distributions][30]
       3. Install the Remote Development extension pack.
     * [Working with Git][21]
       * to set up consistent line endings
