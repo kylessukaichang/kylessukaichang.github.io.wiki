@@ -124,6 +124,8 @@
             * <code>php ~/composer.phar require symfony/dom-crawler:^4.3</code>
             * <code>php ~/composer.phar require symfony/css-selector:^4.3</code>  
 * Visual Studio Code
+  * [Visual Studio Code Insiders][18]
+    * With the upcoming January 2016 release, we are introducing a new Insiders build that installs side by side with the monthly, stable VS Code release.
   * [Developing inside a Container][16]  
   * [Remote development in Containers][17]  
  
@@ -145,4 +147,5 @@
 [15]:<https://getcomposer.org/>
 [16]:<https://code.visualstudio.com/docs/remote/containers>
 [17]:<https://code.visualstudio.com/docs/remote/containers-tutorial>
+[18]:<https://code.visualstudio.com/blogs/2016/02/01/introducing_insiders_build>
 [100]:<https://ithelp.ithome.com.tw/users/20103975/ironman/2903>
