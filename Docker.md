@@ -44,7 +44,7 @@
 Please go to the Web page "http://vmware.com/info?id=161" for help enabling promiscuous mode in the virtual machine.
               * [Promiscuous mode][53]  
                 * > for a wired network interface controller (NIC) or wireless network interface controller (WNIC) that causes the controller to pass all traffic it receives to the central processing unit (CPU) rather than passing only the frames that the controller is specifically programmed to receive.
-                * 
+              * [Using Virtual Ethernet Adapters in Promiscuous Mode on a Linux Host (287)][54]  
         * l2bridge
         * l2tunnel.
       * [Network isolation and security][47]
@@ -118,3 +118,4 @@ r to be able to reuse that name.][11]
 [51]:<https://docs.microsoft.com/en-us/virtualization/windowscontainers/container-networking/architecture#unsupported-features-and-network-options>
 [52]:<https://docs.microsoft.com/en-us/virtualization/windowscontainers/container-networking/network-drivers-topologies#nat-network-driver>
 [53]:<https://en.wikipedia.org/wiki/Promiscuous_mode>
+[54]:<https://kb.vmware.com/s/article/287>
