@@ -130,7 +130,7 @@
     * [System Requirements][19]  
       * Local:
         * Linux: 
-          * [Docker CE/EE][] 18.06+  
+          * [Docker CE/EE][24] 18.06+  
             * Docker Community Edition
             * Docker Enterprise Edition
           * [Docker Compose][23] 1.21+. 
