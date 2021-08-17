@@ -132,9 +132,6 @@
         * Linux: 
           * [Docker CE/EE][24] 18.06+  
             * Docker Community Edition  
-              * <code>sudo apt install docker.io</code>
-              * <code>sudo docker info</code>
-              * >Server Version: 20.10.7
             * Docker Enterprise Edition
           * [Docker Compose][23] 1.21+. 
             * The Ubuntu snap package is not supported
@@ -146,7 +143,15 @@
       1. Install and configure Docker 
          * Linux:
            1. 1. official install instructions for Docker CE/EE for your distribution  
-                 * [Install Docker Engine on Ubuntu][25]
+                 * [Install Docker Engine on Ubuntu][25] 
+                   * OS requirements
+                   * Uninstall old versions
+                   * Supported storage drivers
+                   * Installation methods
+                     * Install using the repository
+                     * Set up the repository
+                     * Install Docker Engine
+                     * Upgrade Docker Engine
               2. Docker Compose directions 
            2. <code>sudo usermod -aG docker $USER</code>
            3. Sign out and back in again so your changes take effect.
