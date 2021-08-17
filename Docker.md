@@ -34,9 +34,9 @@
         * transparent
           * preexisting network created by PowerShell or Hyper-v Manager.
           * be directly connected to the physical network through an external Hyper-V switch. 
-          * IPs from the physical network
-            * be assigned statically (requires user-specified --subnet option)
-            * dynamically using an external DHCP server. 
+            * IPs from the physical network
+              * be assigned statically (requires user-specified --subnet option)
+              * dynamically using an external DHCP server. 
         * l2bridge
         * l2tunnel.
       * [Network isolation and security][47]
