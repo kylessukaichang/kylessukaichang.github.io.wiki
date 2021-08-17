@@ -21,7 +21,7 @@
         * Each container has a virtual network adapter (vNIC) which is connected to a Hyper-V virtual switch (vSwitch).
         * [Unsupported features and network options][51]
       * [Network topologies and drivers][46]
-        * <code>docker network create -d <NETWORK DRIVER TYPE> <NAME></code>
+        * <code>docker network create -d \<NETWORK DRIVER TYPE\> \<NAME\></code>
         * nat
           * default network
             * The default internal IP prefix
