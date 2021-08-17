@@ -37,6 +37,8 @@
             * IPs from the physical network
               * be assigned statically (requires user-specified --subnet option)
               * dynamically using an external DHCP server. 
+          * in a virtualization scenario (container host is a VM) MAC address spoofing is required.
+            * connecting your container hosts over a transparent network is not supported on Azure VMs.
         * l2bridge
         * l2tunnel.
       * [Network isolation and security][47]
