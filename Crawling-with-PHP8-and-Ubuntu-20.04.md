@@ -144,7 +144,8 @@
            3. Sign out and back in again so your changes take effect.
       2. Install Visual Studio Code 
       3. Install the Remote Development extension pack.
-    * [Working with git][21]
+    * [Working with Git][21]
+    * [Working with Containers][22]
   * [Remote development in Containers][17]  
  
 
@@ -169,4 +170,5 @@
 [19]:<https://code.visualstudio.com/docs/remote/containers#_system-requirements>
 [20]:<https://code.visualstudio.com/docs/remote/containers#_installation>
 [21]:<https://code.visualstudio.com/docs/remote/containers#_working-with-git>
+[22]:<https://code.visualstudio.com/docs/remote/containers#_working-with-containers>
 [100]:<https://ithelp.ithome.com.tw/users/20103975/ironman/2903>
