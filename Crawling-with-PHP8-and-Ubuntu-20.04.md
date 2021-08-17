@@ -133,7 +133,7 @@
             * Docker Enterprise Edition
           * [Docker Compose][23] 1.21+. 
             * Compose is a tool for defining and running multi-container Docker applications. 
-            * <font color="red">The Ubuntu snap package is not supported</font>
+            * <span style="color:orange;">The Ubuntu snap package is not supported</span>
               * [Linux Mint決定不支援Ubuntu Snap][27]
               * CANONICAL 
                 * [Snapcraft store][28] 
