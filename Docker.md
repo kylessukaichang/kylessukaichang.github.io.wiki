@@ -23,7 +23,7 @@
       * [Network topologies and drivers][46]
         * Docker CLI Command on Windows
           * <code>docker network create -d \<NETWORK DRIVER TYPE\> \<NAME\></code>
-        * nat
+        * [nat][52]
           * default network
             * The default internal IP prefix
               * 172.16.0.0/16
@@ -104,3 +104,4 @@ r to be able to reuse that name.][11]
 [49]:<https://docs.docker.com/network/>
 [50]:<https://hub.docker.com/_/microsoft-windows-servercore>
 [51]:<https://docs.microsoft.com/en-us/virtualization/windowscontainers/container-networking/architecture#unsupported-features-and-network-options>
+[52]:<https://docs.microsoft.com/en-us/virtualization/windowscontainers/container-networking/network-drivers-topologies#nat-network-driver>
