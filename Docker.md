@@ -16,6 +16,7 @@
   * Concepts 
     * Networking 
       * [Windows container networking][45]  
+        * [Networking overview][49]
       * [Network topologies and drivers][46]
       * [Network isolation and security][47]
       * [Configure advanced networking options][48]        
@@ -83,4 +84,5 @@ r to be able to reuse that name.][11]
 [46]:<https://docs.microsoft.com/en-us/virtualization/windowscontainers/container-networking/network-drivers-topologies>
 [47]:<https://docs.microsoft.com/en-us/virtualization/windowscontainers/container-networking/network-isolation-security>
 [48]:<https://docs.microsoft.com/en-us/virtualization/windowscontainers/container-networking/advanced>
+[49]:<https://docs.docker.com/network/>
 [50]:<https://hub.docker.com/_/microsoft-windows-servercore>
