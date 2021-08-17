@@ -145,6 +145,11 @@
       2. Install Visual Studio Code 
       3. Install the Remote Development extension pack.
     * [Working with Git][21]
+      * to set up consistent line endings
+        * tips and tricks
+      * Sharing Git credentials with your container 
+        * Git credential manager
+        * SSH keys
     * [Working with Containers][22]
   * [Remote development in Containers][17]  
  
