@@ -131,7 +131,8 @@
       * Local:
         * Linux: 
           * [Docker CE/EE][24] 18.06+  
-            * Docker Community Edition
+            * Docker Community Edition  
+              * <code>sudo apt install docker.io</code>
             * Docker Enterprise Edition
           * [Docker Compose][23] 1.21+. 
             * The Ubuntu snap package is not supported
