@@ -133,6 +133,10 @@
             * Docker Enterprise Edition
           * [Docker Compose][23] 1.21+. 
             * The Ubuntu snap package is not supported
+              * [Linux Mint決定不支援Ubuntu Snap][27]
+              * CANONICAL 
+                * [Snapcraft store][28] 
+              * [“snap install docker-compose” Code Answer’s][29]
             * Compose is a tool for defining and running multi-container Docker applications. 
       * Containers:
         * x86_64 / ARMv7l (AArch32) / ARMv8l (AArch64) 
@@ -200,4 +204,7 @@
 [24]:<https://www.docker.com/blog/docker-enterprise-edition/>
 [25]:<https://docs.docker.com/engine/install/ubuntu/>
 [26]:<https://docs.docker.com/compose/install/>
+[27]:<https://www.ithome.com.tw/news/138756>
+[28]:<https://snapcraft.io/store>
+[29]:<https://www.codegrepper.com/code-examples/shell/snap+install+docker-compose>
 [100]:<https://ithelp.ithome.com.tw/users/20103975/ironman/2903>
