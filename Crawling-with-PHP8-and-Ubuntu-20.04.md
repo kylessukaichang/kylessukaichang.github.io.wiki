@@ -145,7 +145,8 @@
     * [Installation][20]        
       1. Install and configure Docker 
          * Linux:
-           1. 1. official install instructions for Docker CE/EE for your distribution
+           1. 1. official install instructions for Docker CE/EE for your distribution  
+                 * [Install Docker Engine on Ubuntu][25]
               2. Docker Compose directions 
            2. <code>sudo usermod -aG docker $USER</code>
            3. Sign out and back in again so your changes take effect.
@@ -188,4 +189,5 @@
 [22]:<https://code.visualstudio.com/docs/remote/containers#_working-with-containers>
 [23]:<https://docs.docker.com/compose/>
 [24]:<https://www.docker.com/blog/docker-enterprise-edition/>
+[25]:<https://docs.docker.com/engine/install/ubuntu/>
 [100]:<https://ithelp.ithome.com.tw/users/20103975/ironman/2903>
