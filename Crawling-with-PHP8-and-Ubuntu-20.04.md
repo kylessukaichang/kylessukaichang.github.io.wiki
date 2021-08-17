@@ -122,7 +122,9 @@
           * <code>curl -sS https://getcomposer.org/installer | php</code>
             * <code>php ~/composer.phar require guzzlehttp/guzzle:^6.2</code>
             * <code>php ~/composer.phar require symfony/dom-crawler:^4.3</code>
-            * <code>php ~/composer.phar require symfony/css-selector:^4.3</code>
+            * <code>php ~/composer.phar require symfony/css-selector:^4.3</code>  
+* Visual Studio Code
+  * [Developing inside a Container][16]
  
 
 [1]:<https://linuxize.com/post/how-to-install-php-8-on-ubunhttps://packages.ubuntu.com/search?keywords=php8.0tu-20-04/>
@@ -140,4 +142,5 @@
 [13]:<https://linuxize.com/post/how-to-install-php-8-on-ubuntu-20-04/#installing-php-80-with-nginx>
 [14]:<https://packages.ubuntu.com/search?keywords=php8.0>
 [15]:<https://getcomposer.org/>
+[16]:<https://code.visualstudio.com/docs/remote/containers>
 [100]:<https://ithelp.ithome.com.tw/users/20103975/ironman/2903>
