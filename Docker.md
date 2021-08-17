@@ -20,6 +20,11 @@
           * [Networking overview][49]
         * Each container has a virtual network adapter (vNIC) which is connected to a Hyper-V virtual switch (vSwitch).
       * [Network topologies and drivers][46]
+        * nat
+        * overlay
+        * transparent
+        * l2bridge
+        * l2tunnel.
       * [Network isolation and security][47]
       * [Configure advanced networking options][48]        
 # Windows Server Core
