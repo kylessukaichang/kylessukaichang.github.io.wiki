@@ -18,6 +18,7 @@
       * [Windows container networking][45]  
         * docker docs
           * [Networking overview][49]
+        * Each container has a virtual network adapter (vNIC) which is connected to a Hyper-V virtual switch (vSwitch).
       * [Network topologies and drivers][46]
       * [Network isolation and security][47]
       * [Configure advanced networking options][48]        
