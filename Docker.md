@@ -47,6 +47,9 @@ Please go to the Web page "http://vmware.com/info?id=161" for help enabling prom
               * [Using Virtual Ethernet Adapters in Promiscuous Mode on a Linux Host (287)][54]  
                 * [Creating a group in linux][55]
                 * [How to add existing user to an existing group?][56]
+                * <code>chgrp newgroup /dev/vmnet0</code>
+                * <code>chmod g+rw /dev/vmnet0</code>
+                  * where newgroup is the group that should have the ability to set vmnet0 to promiscuous mode.
         * l2bridge
         * l2tunnel.
       * [Network isolation and security][47]
