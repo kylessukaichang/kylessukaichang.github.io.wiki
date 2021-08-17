@@ -131,7 +131,9 @@
       * Local:
         * Linux: 
           * Docker CE/EE 18.06+ 
-          * Docker Compose 1.21+. (The Ubuntu snap package is not supported.)
+          * [Docker Compose][23] 1.21+. 
+            * The Ubuntu snap package is not supported
+            * Compose is a tool for defining and running multi-container Docker applications. 
       * Containers:
         * x86_64 / ARMv7l (AArch32) / ARMv8l (AArch64) 
           * Ubuntu 16.04+
@@ -179,4 +181,5 @@
 [20]:<https://code.visualstudio.com/docs/remote/containers#_installation>
 [21]:<https://code.visualstudio.com/docs/remote/containers#_working-with-git>
 [22]:<https://code.visualstudio.com/docs/remote/containers#_working-with-containers>
+[23]:<https://docs.docker.com/compose/>
 [100]:<https://ithelp.ithome.com.tw/users/20103975/ironman/2903>
