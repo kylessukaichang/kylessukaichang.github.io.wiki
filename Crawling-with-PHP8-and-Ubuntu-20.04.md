@@ -127,7 +127,16 @@
   * [Visual Studio Code Insiders][18]
     * With the upcoming January 2016 release, we are introducing a new Insiders build that installs side by side with the monthly, stable VS Code release.
   * [Developing inside a Container][16]  
-    * [System Requirements][19]
+    * [System Requirements][19]  
+      * Local:
+        * Linux: 
+          * Docker CE/EE 18.06+ 
+          * Docker Compose 1.21+. (The Ubuntu snap package is not supported.)
+      * Containers:
+        * x86_64 / ARMv7l (AArch32) / ARMv8l (AArch64) 
+          * Ubuntu 16.04+
+    * [Installation][20]  
+      * Linux:
   * [Remote development in Containers][17]  
  
 
@@ -150,4 +159,5 @@
 [17]:<https://code.visualstudio.com/docs/remote/containers-tutorial>
 [18]:<https://code.visualstudio.com/blogs/2016/02/01/introducing_insiders_build>
 [19]:<https://code.visualstudio.com/docs/remote/containers#_system-requirements>
+[20]:<https://code.visualstudio.com/docs/remote/containers#_installation>
 [100]:<https://ithelp.ithome.com.tw/users/20103975/ironman/2903>
