@@ -27,6 +27,9 @@
           * default network
             * The default internal IP prefix
               * 172.16.0.0/16
+          * be connected to an internal Hyper-V switch
+          * receive an IP address from the user-specified (--subnet) IP prefix
+          * Port forwarding / mapping from the container host to container endpoints is supported.
         * overlay
         * transparent
           * preexisting network created by PowerShell or Hyper-v Manager.
