@@ -21,7 +21,9 @@
         * Each container has a virtual network adapter (vNIC) which is connected to a Hyper-V virtual switch (vSwitch).
       * [Network topologies and drivers][46]
         * nat
-          * default
+          * default network
+            * The default internal IP prefix
+              * 172.16.0.0/16
         * overlay
         * transparent
           * preexisting network created by PowerShell or Hyper-v Manager.
