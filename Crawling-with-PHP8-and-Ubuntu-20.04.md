@@ -149,9 +149,9 @@
                    * Supported storage drivers
                    * Installation methods
                      * Install using the repository
-                     * Set up the repository
-                     * Install Docker Engine
-                     * Upgrade Docker Engine
+                       * Set up the repository
+                       * Install Docker Engine
+                       * Upgrade Docker Engine
               2. Docker Compose directions 
            2. <code>sudo usermod -aG docker $USER</code>
            3. Sign out and back in again so your changes take effect.
