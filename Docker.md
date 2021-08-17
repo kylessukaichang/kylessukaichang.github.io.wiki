@@ -21,8 +21,10 @@
         * Each container has a virtual network adapter (vNIC) which is connected to a Hyper-V virtual switch (vSwitch).
       * [Network topologies and drivers][46]
         * nat
+          * default
         * overlay
         * transparent
+          * preexisting network created by PowerShell or Hyper-v Manager.
         * l2bridge
         * l2tunnel.
       * [Network isolation and security][47]
