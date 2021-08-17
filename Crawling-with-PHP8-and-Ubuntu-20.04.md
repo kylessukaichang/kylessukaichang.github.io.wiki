@@ -135,8 +135,15 @@
       * Containers:
         * x86_64 / ARMv7l (AArch32) / ARMv8l (AArch64) 
           * Ubuntu 16.04+
-    * [Installation][20]  
-      * Linux:
+    * [Installation][20]        
+      1. Install and configure Docker 
+         * Linux:
+           1. 1. official install instructions for Docker CE/EE for your distribution
+              2. Docker Compose directions 
+           2. <code>sudo usermod -aG docker $USER</code>
+           3. Sign out and back in again so your changes take effect.
+      2. Install Visual Studio Code 
+      3. Install the Remote Development extension pack.
   * [Remote development in Containers][17]  
  
 
