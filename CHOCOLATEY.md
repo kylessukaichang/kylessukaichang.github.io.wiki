@@ -14,9 +14,10 @@
      * <code>choco</code> or 
      * <code>choco -?</code>  
 * [Getting Started][3]
-  
+* [Guides][4]
   
 
 [1]:<https://chocolatey.org/>
 [2]:<https://chocolatey.org/install>
 [3]:<https://docs.chocolatey.org/en-us/getting-started>
+[4]:<https://docs.chocolatey.org/en-us/guides/>
