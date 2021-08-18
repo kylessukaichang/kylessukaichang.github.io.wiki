@@ -10,7 +10,9 @@
       * container：172.17.0.2
       * host
       * bridge
-      * overlay  
+      * overlay 
+# DCA Exam
+* [All You Need To Know About Docker Certified Associate (DCA) Exam][57] 
 # Virtualization 
 * Containers on Windows 
   * Concepts 
@@ -126,3 +128,4 @@ r to be able to reuse that name.][11]
 [54]:<https://kb.vmware.com/s/article/287>
 [55]:<https://linuxize.com/post/how-to-create-groups-in-linux/#creating-a-group-in-linux>
 [56]:<https://askubuntu.com/questions/79565/how-to-add-existing-user-to-an-existing-group>
+[57]:<https://medium.com/bb-tutorials-and-thoughts/all-you-need-to-know-about-docker-certified-associate-dca-exam-21dd2ccadbc0>
