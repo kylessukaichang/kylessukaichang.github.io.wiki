@@ -163,6 +163,8 @@
                    * Prerequisites 
                      * On Linux systems, to install Docker Compose after installing Docker.
                    * Install Compose
+                     * pip Python package manager
+                     * installing Compose as a container. 
                      * Install Compose on Linux systems
                    * Upgrading
                    * Uninstallation 
