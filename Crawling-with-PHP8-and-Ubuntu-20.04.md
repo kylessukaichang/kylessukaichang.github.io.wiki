@@ -171,13 +171,6 @@
                            * <code>sudo chmod +x /usr/local/bin/docker-compose</code>
                            * <code>docker-compose --version</code> 
                              * >docker-compose version 1.29.2, build 5becea4c
-                           * <code>docker-compose start</code> 
-                             * >ERROR: 
-                               >Can't find a suitable configuration file in this directory or any
-                               >parent. Are you in the right directory?
-                               >Supported filenames: docker-compose.yml, docker-compose.yaml, compose.yml, compose.yaml
-                           * <code>sudo snap remove docker && sudo apt install docker.io docker-compose</code>
-                             * >
                    * [Alternative install options][31]
                      * pip Python package manager
                      * installing Compose as a container. 
