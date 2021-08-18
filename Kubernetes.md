@@ -22,6 +22,10 @@
       * try out Kubernetes
       * for daily development work.
   * kubeadm 
+    * to create and manage Kubernetes clusters.
+    * to perform the actions necessary to get up and running in a user friendly way.
+      * a minimum viable
+      * secure cluster 
 # [Kubernetes Basics Modules][2]
   1. Create a Kubernetes cluster
   2. Deploy an app
