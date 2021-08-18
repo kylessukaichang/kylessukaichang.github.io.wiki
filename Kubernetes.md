@@ -4,6 +4,7 @@
     * automating deployment
     * scaling
     * management  
+# [Install Tools][3]
 # [Kubernetes Basics Modules][2]
   1. Create a Kubernetes cluster
   2. Deploy an app
@@ -15,3 +16,4 @@
 
 [1]:<https://kubernetes.io/>
 [2]:<https://kubernetes.io/docs/tutorials/kubernetes-basics/>
+[3]:<https://kubernetes.io/docs/tasks/tools/>
