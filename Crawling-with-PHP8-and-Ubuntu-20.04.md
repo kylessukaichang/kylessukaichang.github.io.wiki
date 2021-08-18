@@ -155,6 +155,10 @@
                        * Install Docker Engine
                        * Upgrade Docker Engine
               2. Docker Compose directions  
+                 * Introduction
+                   * a tool for defining and running multi-container Docker applications. 
+                   * to use a YAML file to configure your application’s services. 
+                   * with a single command, you create and start all the services from your configuration.
                  * [Install Docker Compose][26]  
                    * Prerequisites
                    * Install Compose
