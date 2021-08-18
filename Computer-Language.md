@@ -4,13 +4,13 @@
     * [寫給PHP開發者的30堂網路爬蟲開發 系列][3]  
       * [Crawling with PHP8 and Ubuntu 20.04][4]
   * Laravel
+    * [Laravel: PHP 8 Support][8]
     * October
       * [October CMS Moves to Become a Paid Platform][5] 
         * New License Arrangements
           * Under the new arrangements, all October CMS websites (projects) will require a license if they need to receive updates and access the Marketplace.
       * [October CMS 2 Stable Release is Live!][6]
         * [October CMS 2.1 - Stable Release][7]
-        * Laravel
 * Ruby
 * Lua
 * Python  
@@ -31,3 +31,4 @@
 [5]:<https://octobercms.com/blog/post/october-cms-moves-become-paid-platform>
 [6]:<https://octobercms.com/blog/post/october-cms-2-stable-release-live>
 [7]:<https://octobercms.com/support/article/rn-27>
+[8]:<https://blog.laravel.com/laravel-php-8-support>
