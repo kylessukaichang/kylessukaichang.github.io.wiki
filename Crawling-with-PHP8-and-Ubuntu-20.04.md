@@ -167,6 +167,7 @@
                        * Docker Compose binary
                          * [Compose repository release page on GitHub][32]
                            * <code>sudo curl -L "https://github.com/docker/compose/releases/download/1.29.2/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose</code>
+                           * substitute 1.29.2 with the version of Compose you want to use.
                    * [Alternative install options][31]
                      * pip Python package manager
                      * installing Compose as a container. 
