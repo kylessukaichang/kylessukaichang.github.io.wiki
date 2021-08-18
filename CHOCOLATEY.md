@@ -12,9 +12,11 @@
   4. <code>Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))</code>  
   5. Type 
      * <code>choco</code> or 
-     * <code>choco -?</code>
+     * <code>choco -?</code>  
+* [Getting Started][3]
   
   
 
 [1]:<https://chocolatey.org/>
 [2]:<https://chocolatey.org/install>
+[3]:<https://docs.chocolatey.org/en-us/getting-started>
