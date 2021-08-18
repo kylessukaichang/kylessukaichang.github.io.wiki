@@ -168,6 +168,7 @@
                          * [Compose repository release page on GitHub][32]
                            * <code>sudo curl -L "https://github.com/docker/compose/releases/download/1.29.2/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose</code>
                              * substitute 1.29.2 with the version of Compose you want to use.
+                           * <code>sudo chmod +x /usr/local/bin/docker-compose</code>
                            * <code>docker-compose --version</code> 
                              * >docker-compose version 1.29.2, build 5becea4c
                            * <code>docker-compose start</code> 
