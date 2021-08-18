@@ -14,6 +14,7 @@
         |6 (LTS)|September 3rd, 2019|January 25th, 2022|September 6th, 2022|
         |9 (LTS)|January 25th, 2022|January 30th, 2024|January 28th, 2025|
     * October
+      * [Foundation framework upgrade (Laravel 6 LTS)][10]
       * [October CMS Moves to Become a Paid Platform][5] 
         * New License Arrangements
           * Under the new arrangements, all October CMS websites (projects) will require a license if they need to receive updates and access the Marketplace.
@@ -41,3 +42,4 @@
 [7]:<https://octobercms.com/support/article/rn-27>
 [8]:<https://blog.laravel.com/laravel-php-8-support>
 [9]:<https://laravel.com/docs/8.x/releases#support-policy>
+[10]:<https://octobercms.com/support/article/rn-11>
