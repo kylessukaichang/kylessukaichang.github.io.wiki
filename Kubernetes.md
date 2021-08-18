@@ -5,6 +5,12 @@
     * scaling
     * management  
 # [Kubernetes Basics Modules][2]
+  1. Create a Kubernetes cluster
+  2. Deploy an app
+  3. Explore your app
+  4. Expose your app publicly
+  5. Scale up your app
+  6. Update your app
 
 
 [1]:<https://kubernetes.io/>
