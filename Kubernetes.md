@@ -4,28 +4,31 @@
     * automating deployment
     * scaling
     * management  
-# [Install Tools][3] 
-  * kubectl  
-    * to run commands against Kubernetes clusters.  
-      * to deploy applications
-      * cluster resources
-        * inspect
-        * manage 
-      * view logs
-  * kind 
-    * to run Kubernetes on your local computer.
-    * requires
-      * Docker
-  * minikube
-    * to run Kubernetes locally.
-    * to run a single-node Kubernetes cluster on your personal computer
-      * try out Kubernetes
-      * for daily development work.
-  * kubeadm 
-    * to create and manage Kubernetes clusters.
-    * to perform the actions necessary to get up and running in a user friendly way.
-      * a minimum viable
-      * secure cluster 
+# Learning environment
+  * [Install Tools][3] 
+    * kubectl  
+      * to run commands against Kubernetes clusters.  
+        * to deploy applications
+        * cluster resources
+          * inspect
+          * manage 
+        * view logs
+    * kind 
+      * to run Kubernetes on your local computer.
+      * requires
+        * Docker
+    * minikube
+      * to run Kubernetes locally.
+      * to run a single-node Kubernetes cluster on your personal computer
+        * try out Kubernetes
+        * for daily development work.
+    * kubeadm 
+      * to create and manage Kubernetes clusters.
+      * to perform the actions necessary to get up and running in a user friendly way.
+        * a minimum viable
+        * secure cluster 
+# Production environment
+  * For a cluster you're managing yourself, the officially supported tool for deploying Kubernetes is kubeadm.
 # [Kubernetes Basics Modules][2]
   1. Create a Kubernetes cluster
   2. Deploy an app
