@@ -170,6 +170,11 @@
                              * substitute 1.29.2 with the version of Compose you want to use.
                            * <code>docker-compose --version</code> 
                              * >docker-compose version 1.29.2, build 5becea4c
+                           * <code>docker-compose start</code> 
+                             * >ERROR: 
+                               >Can't find a suitable configuration file in this directory or any
+                               >parent. Are you in the right directory?
+                               >Supported filenames: docker-compose.yml, docker-compose.yaml, compose.yml, compose.yaml
                    * [Alternative install options][31]
                      * pip Python package manager
                      * installing Compose as a container. 
