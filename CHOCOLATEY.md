@@ -8,7 +8,9 @@
   3. <code>Get-ExecutionPolicy</code>
      * If it returns Restricted, then
        * <code>Set-ExecutionPolicy AllSigned</code> or
-       * <code>Set-ExecutionPolicy Bypass -Scope Process.</code>
+       * <code>Set-ExecutionPolicy Bypass -Scope Process.</code> 
+  4. <code>Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))</code> 
+  
   
 
 [1]:<https://chocolatey.org/>
