@@ -27,7 +27,7 @@
       * to perform the actions necessary to get up and running in a user friendly way.
         * a minimum viable
         * secure cluster 
-# Production environment
+# [Production environment][4]
   * kubeadm
     * For a cluster you're managing yourself, the officially supported tool for deploying Kubernetes
 # [Kubernetes Basics Modules][2]
@@ -42,3 +42,4 @@
 [1]:<https://kubernetes.io/>
 [2]:<https://kubernetes.io/docs/tutorials/kubernetes-basics/>
 [3]:<https://kubernetes.io/docs/tasks/tools/>
+[4]:<https://kubernetes.io/docs/setup/production-environment/>
