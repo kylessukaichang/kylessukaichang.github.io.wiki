@@ -1,5 +1,5 @@
 # [minikube][1]   
-  * Introduce
+  * Introduction
     * local Kubernetes
     * focusing on making it easy to learn and develop for Kubernetes.
   * Installation
