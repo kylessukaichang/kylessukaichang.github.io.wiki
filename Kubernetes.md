@@ -6,7 +6,12 @@
     * management  
 # [Install Tools][3] 
   * kubectl  
-    * to run commands against Kubernetes clusters. 
+    * to run commands against Kubernetes clusters.  
+      * to deploy applications
+      * cluster resources
+        * inspect
+        * manage 
+      * view logs
   * kind
   * minikube
   * kubeadm 
