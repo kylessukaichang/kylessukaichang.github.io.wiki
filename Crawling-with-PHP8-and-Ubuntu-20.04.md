@@ -176,7 +176,8 @@
                    * Upgrading  
                      * as of version 1.3, Compose uses Docker labels to keep track of containers, and your containers need to be recreated to add the labels.
                        * <code>docker-compose migrate-to-labels</code>
-                   * Uninstallation 
+                   * Uninstallation  
+                     * <code>sudo rm /usr/local/bin/docker-compose</code>
            2. <code>sudo usermod -aG docker $USER</code>
            3. Sign out and back in again so your changes take effect.
       2. Install Visual Studio Code  
