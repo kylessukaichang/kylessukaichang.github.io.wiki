@@ -1,27 +1,4 @@
 * [PHP](PHP)
-  * [8 Awesome PHP Web Scraping Libraries and Tools][1]  
-    * [Web Scraping vs Web Crawling: What’s the Difference?][2]
-    * [寫給PHP開發者的30堂網路爬蟲開發 系列][3]  
-      * [Crawling with PHP8 and Ubuntu 20.04][4]
-  * Laravel
-    * [Laravel: PHP 8 Support][8]
-      * at the latest version of Laravel 6, 7 or 8
-      * latest version of any first-party package from Laravel
-      * dependencies to update in your composer.json
-    * [Support Policy][9]
-      * |Version|Release|Bug Fixes Until|Security Fixes Until|
-        |---|---|---|---|
-        |6 (LTS)|September 3rd, 2019|January 25th, 2022|September 6th, 2022|
-        |9 (LTS)|January 25th, 2022|January 30th, 2024|January 28th, 2025|
-    * October
-      * [Foundation framework upgrade (Laravel 6 LTS)][10]
-      * [October CMS Moves to Become a Paid Platform][5] 
-        * New License Arrangements
-          * Under the new arrangements, all October CMS websites (projects) will require a license if they need to receive updates and access the Marketplace.
-      * [October CMS 2 Stable Release is Live!][6]
-        * [October CMS 2.1 - Stable Release][7] 
-      * [How much does a Platform License cost?][11]
-        * The license is $9 per website which includes 1 year of updates. There are also yearly plans that offer unlimited licenses.
 * Ruby
 * Lua
 * Python  
