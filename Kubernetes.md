@@ -17,6 +17,10 @@
     * requires
       * Docker
   * minikube
+    * to run Kubernetes locally.
+    * to run a single-node Kubernetes cluster on your personal computer
+      * try out Kubernetes
+      * for daily development work.
   * kubeadm 
 # [Kubernetes Basics Modules][2]
   1. Create a Kubernetes cluster
