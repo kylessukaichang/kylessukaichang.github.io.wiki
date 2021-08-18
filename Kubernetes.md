@@ -5,7 +5,8 @@
     * scaling
     * management  
 # [Install Tools][3] 
-  * kubectl
+  * kubectl  
+    * to run commands against Kubernetes clusters. 
   * kind
   * minikube
   * kubeadm 
