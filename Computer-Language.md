@@ -19,7 +19,9 @@
         * New License Arrangements
           * Under the new arrangements, all October CMS websites (projects) will require a license if they need to receive updates and access the Marketplace.
       * [October CMS 2 Stable Release is Live!][6]
-        * [October CMS 2.1 - Stable Release][7]
+        * [October CMS 2.1 - Stable Release][7] 
+      * [How much does a Platform License cost?][11]
+        * The license is $9 per website which includes 1 year of updates. There are also yearly plans that offer unlimited licenses.
 * Ruby
 * Lua
 * Python  
@@ -43,3 +45,4 @@
 [8]:<https://blog.laravel.com/laravel-php-8-support>
 [9]:<https://laravel.com/docs/8.x/releases#support-policy>
 [10]:<https://octobercms.com/support/article/rn-11>
+[11]:<https://octobercms.com/help/license/faqs>
