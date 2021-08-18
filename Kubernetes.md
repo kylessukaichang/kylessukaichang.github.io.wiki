@@ -30,6 +30,7 @@
 # [Production environment][4]
   * kubeadm
     * For a cluster you're managing yourself, the officially supported tool for deploying Kubernetes
+    * [Bootstrapping clusters with kubeadm][5]
 # [Kubernetes Basics Modules][2]
   1. Create a Kubernetes cluster
   2. Deploy an app
@@ -43,3 +44,4 @@
 [2]:<https://kubernetes.io/docs/tutorials/kubernetes-basics/>
 [3]:<https://kubernetes.io/docs/tasks/tools/>
 [4]:<https://kubernetes.io/docs/setup/production-environment/>
+[5]:<https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/>
