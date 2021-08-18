@@ -28,7 +28,8 @@
         * a minimum viable
         * secure cluster 
 # Production environment
-  * For a cluster you're managing yourself, the officially supported tool for deploying Kubernetes is kubeadm.
+  * kubeadm
+    * For a cluster you're managing yourself, the officially supported tool for deploying Kubernetes
 # [Kubernetes Basics Modules][2]
   1. Create a Kubernetes cluster
   2. Deploy an app
