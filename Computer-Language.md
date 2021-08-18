@@ -5,6 +5,11 @@
       * [Crawling with PHP8 and Ubuntu 20.04][4]
   * Laravel
     * [Laravel: PHP 8 Support][8]
+    * [Support Policy][9]
+      * |Version|Release|Bug Fixes Until|Security Fixes Until|
+        |---|---|---|---|
+        |||||
+        |||||
     * October
       * [October CMS Moves to Become a Paid Platform][5] 
         * New License Arrangements
@@ -32,3 +37,4 @@
 [6]:<https://octobercms.com/blog/post/october-cms-2-stable-release-live>
 [7]:<https://octobercms.com/support/article/rn-27>
 [8]:<https://blog.laravel.com/laravel-php-8-support>
+[9]:<https://laravel.com/docs/8.x/releases#support-policy>
