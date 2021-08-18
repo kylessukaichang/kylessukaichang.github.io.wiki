@@ -5,7 +5,9 @@
       * [Crawling with PHP8 and Ubuntu 20.04][4]
   * Laravel
     * October
-      * [October CMS Moves to Become a Paid Platform][5]
+      * [October CMS Moves to Become a Paid Platform][5] 
+        * New License Arrangements
+          * Under the new arrangements, all October CMS websites (projects) will require a license if they need to receive updates and access the Marketplace.
 * Ruby
 * Lua
 * Python  
