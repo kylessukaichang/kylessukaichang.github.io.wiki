@@ -8,6 +8,9 @@
       * [October CMS Moves to Become a Paid Platform][5] 
         * New License Arrangements
           * Under the new arrangements, all October CMS websites (projects) will require a license if they need to receive updates and access the Marketplace.
+      * [October CMS 2 Stable Release is Live!][6]
+        * [October CMS 2.1 - Stable Release][7]
+        * Laravel
 * Ruby
 * Lua
 * Python  
@@ -26,4 +29,5 @@
 [3]:<https://ithelp.ithome.com.tw/users/20103975/ironman/2903>
 [4]:<Crawling-with-PHP8-and-Ubuntu-20.04>
 [5]:<https://octobercms.com/blog/post/october-cms-moves-become-paid-platform>
-
+[6]:<https://octobercms.com/blog/post/october-cms-2-stable-release-live>
+[7]:<https://octobercms.com/support/article/rn-27>
