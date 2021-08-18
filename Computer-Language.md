@@ -8,8 +8,8 @@
     * [Support Policy][9]
       * |Version|Release|Bug Fixes Until|Security Fixes Until|
         |---|---|---|---|
-        |||||
-        |||||
+        |6 (LTS)|September 3rd, 2019|January 25th, 2022|September 6th, 2022|
+        |9 (LTS)|January 25th, 2022|January 30th, 2024|January 28th, 2025|
     * October
       * [October CMS Moves to Become a Paid Platform][5] 
         * New License Arrangements
