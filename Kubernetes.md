@@ -12,7 +12,10 @@
         * inspect
         * manage 
       * view logs
-  * kind
+  * kind 
+    * to run Kubernetes on your local computer.
+    * requires
+      * Docker
   * minikube
   * kubeadm 
 # [Kubernetes Basics Modules][2]
