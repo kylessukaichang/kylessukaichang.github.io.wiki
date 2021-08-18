@@ -4,7 +4,11 @@
     * automating deployment
     * scaling
     * management  
-# [Install Tools][3]
+# [Install Tools][3] 
+  * kubectl
+  * kind
+  * minikube
+  * kubeadm 
 # [Kubernetes Basics Modules][2]
   1. Create a Kubernetes cluster
   2. Deploy an app
