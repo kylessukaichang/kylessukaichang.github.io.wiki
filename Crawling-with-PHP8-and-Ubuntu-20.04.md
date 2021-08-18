@@ -164,6 +164,9 @@
                      * On Linux systems, to install Docker Compose after installing Docker.
                    * Install Compose
                      * Install Compose on Linux systems
+                       * Docker Compose binary
+                         * [Compose repository release page on GitHub][32]
+                           * <code>sudo curl -L "https://github.com/docker/compose/releases/download/1.29.2/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose</code>
                    * [Alternative install options][31]
                      * pip Python package manager
                      * installing Compose as a container. 
@@ -218,4 +221,5 @@
 [29]:<https://www.codegrepper.com/code-examples/shell/snap+install+docker-compose>
 [30]:<https://code.visualstudio.com/docs/setup/linux#_debian-and-ubuntu-based-distributions>
 [31]:<https://docs.docker.com/compose/install/#alternative-install-options>
+[32]:<https://github.com/docker/compose/releases>
 [100]:<https://ithelp.ithome.com.tw/users/20103975/ironman/2903>
