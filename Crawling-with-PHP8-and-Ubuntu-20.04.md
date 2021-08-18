@@ -163,9 +163,10 @@
                    * Prerequisites 
                      * On Linux systems, to install Docker Compose after installing Docker.
                    * Install Compose
+                     * Install Compose on Linux systems
+                   * [Alternative install options][31]
                      * pip Python package manager
                      * installing Compose as a container. 
-                     * Install Compose on Linux systems
                    * Upgrading
                    * Uninstallation 
            2. <code>sudo usermod -aG docker $USER</code>
@@ -216,4 +217,5 @@
 [28]:<https://snapcraft.io/store>
 [29]:<https://www.codegrepper.com/code-examples/shell/snap+install+docker-compose>
 [30]:<https://code.visualstudio.com/docs/setup/linux#_debian-and-ubuntu-based-distributions>
+[31]:<https://docs.docker.com/compose/install/#alternative-install-options>
 [100]:<https://ithelp.ithome.com.tw/users/20103975/ironman/2903>
