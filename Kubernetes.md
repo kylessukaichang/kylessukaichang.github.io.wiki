@@ -1,5 +1,9 @@
 # [Kubernetes][1]  
-  * Kubernetes, also known as K8s, is an open-source system for automating deployment, scaling, and management of containerized applications.
+  * also known as K8s
+  * an open-source system for containerized applications.
+    * automating deployment
+    * scaling
+    * management 
 
 
 [1]:<https://kubernetes.io/>
