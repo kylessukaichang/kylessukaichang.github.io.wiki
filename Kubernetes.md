@@ -3,7 +3,9 @@
   * an open-source system for containerized applications.
     * automating deployment
     * scaling
-    * management 
+    * management  
+# [Kubernetes Basics Modules][2]
 
 
 [1]:<https://kubernetes.io/>
+[2]:<https://kubernetes.io/docs/tutorials/kubernetes-basics/>
