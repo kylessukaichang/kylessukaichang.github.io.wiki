@@ -5,6 +5,9 @@
       * [Crawling with PHP8 and Ubuntu 20.04][4]
   * Laravel
     * [Laravel: PHP 8 Support][8]
+      * at the latest version of Laravel 6, 7 or 8
+      * latest version of any first-party package from Laravel
+      * dependencies to update in your composer.json
     * [Support Policy][9]
       * |Version|Release|Bug Fixes Until|Security Fixes Until|
         |---|---|---|---|
