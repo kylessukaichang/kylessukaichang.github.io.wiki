@@ -160,7 +160,8 @@
                    * to use a YAML file to configure your application’s services. 
                    * with a single command, you create and start all the services from your configuration.
                  * [Install Docker Compose][26]  
-                   * Prerequisites
+                   * Prerequisites 
+                     * On Linux systems, to install Docker Compose after installing Docker.
                    * Install Compose
                      * Install Compose on Linux systems
                    * Upgrading
