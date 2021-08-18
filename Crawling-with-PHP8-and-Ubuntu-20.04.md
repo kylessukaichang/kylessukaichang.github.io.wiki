@@ -175,6 +175,8 @@
                                >Can't find a suitable configuration file in this directory or any
                                >parent. Are you in the right directory?
                                >Supported filenames: docker-compose.yml, docker-compose.yaml, compose.yml, compose.yaml
+                           * <code>sudo snap remove docker && sudo apt install docker.io docker-compose</code>
+                             * >
                    * [Alternative install options][31]
                      * pip Python package manager
                      * installing Compose as a container. 
