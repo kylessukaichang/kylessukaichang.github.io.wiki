@@ -23,6 +23,7 @@
         * 110v
         * 15坪以下
         * 以弱風運轉廿四小時，每個月花費約48元
+* [IT配線間和小型機房的製冷策略][8]
 
 [1]:<冷氣連開24小時不關會怎樣？專家破解多數人的省電迷思，電費反而更便宜> 
 [2]:<買冷氣機噸數、坪數怎麼看？搞懂 6 重點不當冤大頭>
@@ -31,3 +32,4 @@
 [5]:<https://www.panasonic.com/content/dam/Panasonic/tw/zh/pdf-download/Detail-SQ_heat-exchanger-series.jpg>
 [6]:<https://www.luftrum.com.tw/%E5%85%A8%E7%86%B1%E4%BA%A4%E6%8F%9B%E5%99%A8%E6%8E%A8%E8%96%A6/>
 [7]:<https://www.storm.mg/lifestyle/3861164>
+[8]:<https://download.schneider-electric.com/files?p_enDocType=White+Paper&p_File_Name=NRAN-6NDTJM_R1_ZT.pdf&p_Doc_Ref=SPD_NRAN-6NDTJM_ZH>
