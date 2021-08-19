@@ -32,7 +32,9 @@
         [Core P5 tg ti][7]  
       * HELOIA 
         * [Open Air Mining Rig Frame][15]
-          * 12/24/34 Multiple Hard Drive  
+          * 12/24/34 Multiple Hard Drive   
+      * Backblaze
+        * [Storage Pod][26]
     * DRAM 
       * TEAMGROUP
         * T-CREATE 
@@ -120,3 +122,4 @@
 [23]:<https://www.tomshardware.com/how-to/raspberry-pi-chia-coin>
 [24]:<https://en.wikipedia.org/wiki/Byobu_(software)>
 [25]:<http://www.ioi.com.tw/products/proddetail.aspx?CatID=106&DeviceID=3021&HostID=2035&ProdID=1060142>
+[26]:<https://www.backblaze.com/blog/category/cloud-storage/storage-pod/>
