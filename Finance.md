@@ -22,6 +22,8 @@
 * [國民年金到底該不該繳？過來人曝「悲慘經驗」：真的要三思][7]
 ## retirement
 * [勞保年金月領3萬不夠用，賣房投資金融股5%股息穩穩賺？專家3理由勸退休夫妻千萬別照做][6]  
+## real estate
+* [月薪6萬，買得起多少錢的房子？一個簡單公式算給你看][9]
 
 
 
@@ -33,3 +35,4 @@
 [6]:<https://www.storm.mg/lifestyle/3870559?page=1>
 [7]:<https://www.storm.mg/lifestyle/3872980?utm_source=webpush&utm_medium=post>
 [8]:<https://www.storm.mg/lifestyle/3672562?utm_source=webpush&utm_medium=post>
+[9]:<https://www.storm.mg/lifestyle/3152419?utm_source=webpush&utm_medium=post>
