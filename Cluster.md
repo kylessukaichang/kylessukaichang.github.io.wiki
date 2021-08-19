@@ -4,10 +4,10 @@
       * available on multicore systems
     * distributed memory programming model
       * available on HPC clusters.
-* [OpenMP][4]
+* [OpenMP(Open Multi-Processing)][4]
   * The application programming interface (API) OpenMP (Open Multi-Processing) supports multi-platform shared-memory multiprocessing programming in C, C++, and Fortran, on many platforms, instruction-set architectures and operating systems, including Solaris, AIX, HP-UX, Linux, macOS, and Windows.
   * [OpenMP: An IndustryStandard API for SharedMemory Programming][7]
-* [MPI][5]  
+* [MPI(Message Passing Interface)][5]  
   * Excerpt
     * Message Passing Interface (MPI) is a standardized and portable message-passing standard designed to function on parallel computing architectures. The MPI standard defines the syntax and semantics of library routines that are useful to a wide range of users writing portable message-passing programs in C, C++, and Fortran.  
   * Implement
