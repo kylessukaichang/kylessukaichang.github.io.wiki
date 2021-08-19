@@ -25,6 +25,6 @@
 [5]:<https://en.wikipedia.org/wiki/Message_Passing_Interface>
 [6]:<https://magpi.raspberrypi.org/articles/build-a-raspberry-pi-cluster-computer>
 [7]:<http://pages.cs.wisc.edu/~david/papers/ieeecse1998_openmp.pdf>
-[8]:<>
+[8]:<https://www.open-mpi.org/>
 [9]:<https://software.intel.com/content/www/us/en/develop/tools/oneapi/components/mpi-library.html#gs.9aivh9>
 [10]:<https://docs.microsoft.com/en-us/message-passing-interface/microsoft-mpi>
