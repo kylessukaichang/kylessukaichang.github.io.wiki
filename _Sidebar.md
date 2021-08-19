@@ -20,6 +20,7 @@
 * [Data Science](Data-Science)
 * [Cryptocurrency](Cryptocurrency)    
   * [Chia Storage](Chia-Storage)  
+* [3D Print](3D-Print) 
 * [Security](Security)
 * [Health](Health) 
 * [The Open University](The-Open-University)
