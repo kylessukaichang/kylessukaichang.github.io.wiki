@@ -9,7 +9,7 @@
   * paid relatively very little for upkeep  
     * well-timed sales  
     * not on the bleeding edge of PC gaming.  
-* Solution
+* Candidate Solution
   * 2021/7
     * Computer Case
       * Xigmatek 
