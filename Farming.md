@@ -1,6 +1,10 @@
 * Solution
   * A(Not verified/尚未確認是否可以運作)   
     * Intel
+      * i5-11600T
+      * i7-11700T
+      * i9-11900T
+        * [Intel UHD Graphics 750][8]
     * ASRock
       * [H510 Pro BTC+][1]  
         * 支援第十代和第十一代 Intel® Core™ 處理器
@@ -54,3 +58,4 @@
 [5]:<https://www.amazon.com/Sabrent-Aluminum-Switches-Included-HB-PU16/dp/B07KHRLSTT>
 [6]:<https://www.amazon.com/Elements-Portable-External-Drive-WDBU6Y0050BBK-WESN/dp/B07X41PWTY/ref=sr_1_6?dchild=1&keywords=WD+5TB+My+Passport+Portable+External+Hard+Drive&qid=1629526543&sr=8-6>
 [7]:<https://www.intel.com/content/www/us/en/architecture-and-technology/vpro/vpro-platform-general.html>
+[8]:<https://www.cpu-monkey.com/zh-tw/igpu-intel_uhd_graphics_750-252>
