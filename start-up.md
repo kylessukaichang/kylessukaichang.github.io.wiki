@@ -5,6 +5,8 @@
   * [Work the System: Home Page][3]
     * [Get the book for free][5]
   * [Work the System: The Simple Mechanics of Making More and Working Less][4]
+* Inflation
+  * [Warren Buffett says these businesses do the best during periods of high inflation][6]
 # Support
 [Microsoft for Startups][1]  
 [微軟新創加速器一年培育32團隊，創造5.3億商機！為何執行長說「不應追求獨角獸」？][2]  
@@ -15,3 +17,4 @@
 [3]:<https://www.workthesystem.com/>
 [4]:<https://www.amazon.com/Work-System-Mechanics-Working-Revised/dp/160832253X>
 [5]:<https://www.workthesystem.com/>
+[6]:<https://www.cnbc.com/2021/08/19/warren-buffett-inflation-best-businesses.html>
