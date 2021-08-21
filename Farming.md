@@ -1,6 +1,6 @@
 * Solution
   * A(Not verified/尚未確認是否可以運作)   
-    * Intel/[CPU Mark Rating]
+    * Intel/[CPU Mark Rating][9]
       * i5-11600T
       * i7-11700T
       * i9-11900T
