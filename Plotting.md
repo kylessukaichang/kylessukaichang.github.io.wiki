@@ -16,6 +16,9 @@
       * I/O
         * Thunderbolt 3
         * Thunderbolt 4
+      * TPM
+      * 24/7 operation
+      * Fanless
 
 [1]:<https://simplynuc.com/11tnf-i5-full/>
 [2]:<https://simplynuc.com/11tnf-i7-full/>
