@@ -1,5 +1,8 @@
 * [建制指南][18]  
   * [平衡建置的範例][27]
+    * i5/8G/
+    * i7/16G/
+    * i9/32G/
   * [How to Use Raspberry Pi to Farm Chia Coin][23]  
     * [byobu][24]
 * [When should you replace your PC? | Ask an expert][1]
