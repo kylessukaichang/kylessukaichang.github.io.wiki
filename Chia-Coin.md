@@ -31,6 +31,9 @@
 * [Air Condition](Air-Condition)  
 * [Electronic power](Electronic-power)  
 * [DIY](DIY)
+* Solution 
+  * [Plotting](Plotting)
+  * [Farmimg](Farming)
 
 
 [1]:<https://www.backblaze.com/blog/experimenting-cloud-storage-for-chia-mining/>
