@@ -1,4 +1,3 @@
-* [Finance](Finance)
 * [Security](Security#cryptocurrencies)
 * [Bitcoin](Bitcoin)
 * [Ether](Ether)
