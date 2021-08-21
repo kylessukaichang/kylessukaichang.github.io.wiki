@@ -25,9 +25,17 @@
           * 挖礦礦機 
           * 機器計算
           * 機器學習
+    * FebSmart 
+      * [FS-4C-U8S-Pro][4]
+        * 4 Channel 8 Ports PCI Express Superspeed USB 3.0 Card
+        * 4 Dedicated 5Gbps Channels 
+          * 20Gbps Total Banwidth
+        * Build in Self-Powered Technology
+          * No Need Additional Power Supply
           
 
 
 [1]:<https://www.asrock.com/mb/Intel/H510%20Pro%20BTC+/index.tw.asp>
 [2]:<https://24h.pchome.com.tw/prod/DSAZ1V-A900B4KFC?fq=/S/DSAZ0M>
 [3]:<https://24h.pchome.com.tw/prod/DRAE4J-A900B82M9?fq=/S/DRAEDN>
+[4]:<https://www.amazon.com/FebSmart-Superspeed-Self-Powered-Technology-FS-4C-U8S-Pro/dp/B07WCQ64RN/ref=sr_1_14?dchild=1&keywords=FebSmart&qid=1629526122&sr=8-14>
