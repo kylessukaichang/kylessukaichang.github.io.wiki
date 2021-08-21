@@ -1,4 +1,5 @@
 * [建制指南][18]  
+  * [平衡建置的範例][27]
   * [How to Use Raspberry Pi to Farm Chia Coin][23]  
     * [byobu][24]
 * [When should you replace your PC? | Ask an expert][1]
@@ -123,3 +124,4 @@
 [24]:<https://en.wikipedia.org/wiki/Byobu_(software)>
 [25]:<http://www.ioi.com.tw/products/proddetail.aspx?CatID=106&DeviceID=3021&HostID=2035&ProdID=1060142>
 [26]:<https://www.backblaze.com/blog/category/cloud-storage/storage-pod/>
+[27]:<https://www.intel.com.tw/content/www/tw/zh/gaming/resources/what-is-bottlenecking-my-pc.html>
