@@ -1,4 +1,9 @@
 * [挖礦需求高漲　Intel：FPGA相當適合挖以太幣][1]  
+  * Category
+    * CPU
+    * GPU
+    * FPGA
+    * ASIC  
   * [Intel® 可程式化加速卡][4]
     * [搶攻5G網路功能虛擬化應用，英特爾推出專用FPGA加速卡][5]
   * OpenVINO
