@@ -7,6 +7,8 @@
         * [i9-11900T][12]
       * Graphice
         * [Intel UHD Graphics 750][8]
+          * Decode
+            * AV1
       * Suffix
         * [T][13]:Power-optimized lifestyle
       * Max # of PCI Express Lanes 
