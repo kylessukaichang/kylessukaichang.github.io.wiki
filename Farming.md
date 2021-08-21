@@ -11,7 +11,10 @@
         * [T][13]:Power-optimized lifestyle
     * TEAM 十銓 
       * T-CREATE 創作者 
-        * [CLASSIC 10L DDR4 3200 64GB(32G*2) CL22 桌上型記憶體][14]
+        * [CLASSIC 10L DDR4 3200 64GB(32G*2) CL22 桌上型記憶體][14]  
+          * 榮獲2021年德國紅點(Red Dot)設計大獎
+          * 專業級抗擾10層板
+          * 定製化耐高溫電容
     * ASRock
       * [H510 Pro BTC+][1]  
         * 支援第十代和第十一代 Intel® Core™ 處理器
