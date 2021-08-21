@@ -1,7 +1,20 @@
 * SimplyNUC
   * NUC 11
-    * [NUC11TNFi5][1]
-    * [NUC11TNFi7][2]
+    * Model
+      * [NUC11TNFi5][1]
+      * [NUC11TNFi7][2]
+    * Spec  
+      * CPU
+        * vPro with [SprinxleIQ][3]
+          * [SprinxleIQ, endpoint management from the cloud!][4]
+      * DRAM
+        * Max 
+          * 64GB
+      * Storage
+        * NVMe PCIe M.2 SSD
+        * SATA SSD
 
 [1]:<https://simplynuc.com/11tnf-i5-full/>
 [2]:<https://simplynuc.com/11tnf-i7-full/>
+[3]:<https://www.sprinxle.com/spIq2.html>
+[4]:<https://www.youtube.com/watch?v=12qbuuy8jZE>
