@@ -1,8 +1,8 @@
 * [建制指南][18]  
   * [平衡建置的範例][27]
-    * i5/8G/
-    * i7/16G/
-    * i9/32G/
+    * i5 10th/8G/Nvidia GeForce RTX 2060
+    * i7 10th/16G/Nvidia GeForce RTX 3070
+    * i9 10th/32G/Nvidia GeForce RTX 3080
   * [How to Use Raspberry Pi to Farm Chia Coin][23]  
     * [byobu][24]
 * [When should you replace your PC? | Ask an expert][1]
