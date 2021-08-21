@@ -40,6 +40,11 @@
         * 16-Port USB 3.0 Data HUB and Charger
           * Individual switches 
           * 90 Watts
+    * WD 
+      * [WDBU6Y0050BBK-WESN][6]
+        * 5TB Elements Portable External Hard Drive HDD
+        * USB 3.0
+        * Compatible with PC, Mac, PS4 & Xbox
           
 
 
@@ -48,3 +53,4 @@
 [3]:<https://24h.pchome.com.tw/prod/DRAE4J-A900B82M9?fq=/S/DRAEDN>
 [4]:<https://www.amazon.com/FebSmart-Superspeed-Self-Powered-Technology-FS-4C-U8S-Pro/dp/B07WCQ64RN/ref=sr_1_14?dchild=1&keywords=FebSmart&qid=1629526122&sr=8-14>
 [5]:<https://www.amazon.com/Sabrent-Aluminum-Switches-Included-HB-PU16/dp/B07KHRLSTT>
+[6]:<https://www.amazon.com/Elements-Portable-External-Drive-WDBU6Y0050BBK-WESN/dp/B07X41PWTY/ref=sr_1_6?dchild=1&keywords=WD+5TB+My+Passport+Portable+External+Hard+Drive&qid=1629526543&sr=8-6>
