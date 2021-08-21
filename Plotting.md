@@ -12,7 +12,10 @@
           * 64GB
       * Storage
         * NVMe PCIe M.2 SSD
-        * SATA SSD
+        * SATA SSD 
+      * I/O
+        * Thunderbolt 3
+        * Thunderbolt 4
 
 [1]:<https://simplynuc.com/11tnf-i5-full/>
 [2]:<https://simplynuc.com/11tnf-i7-full/>
