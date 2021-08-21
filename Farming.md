@@ -5,6 +5,7 @@
       * [i7-11700T][11]
       * [i9-11900T][12]
         * [Intel UHD Graphics 750][8]
+        * [T]:Power-optimized lifestyle[13]
     * ASRock
       * [H510 Pro BTC+][1]  
         * 支援第十代和第十一代 Intel® Core™ 處理器
@@ -63,3 +64,4 @@
 [10]:<https://ark.intel.com/content/www/us/en/ark/products/212278/intel-core-i511600t-processor-12m-cache-up-to-4-10-ghz.html>
 [11]:<https://ark.intel.com/content/www/us/en/ark/products/212251/intel-core-i7-11700t-processor-16m-cache-up-to-4-60-ghz.html>
 [12]:<https://www.intel.com/content/www/us/en/products/sku/212256/intel-core-i911900t-processor-16m-cache-up-to-4-90-ghz/specifications.html>
+[13]:<https://www.intel.com.tw/content/www/tw/zh/processors/processor-numbers.html>
