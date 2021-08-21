@@ -3,6 +3,7 @@
 # Principle
 * Work the System
   * [Work the System: Home Page][3]
+    * [Get the book for free][5]
   * [Work the System: The Simple Mechanics of Making More and Working Less][4]
 # Support
 [Microsoft for Startups][1]  
@@ -11,5 +12,6 @@
 
 [1]:<https://startups.microsoft.com/>
 [2]:<https://www.bnext.com.tw/article/59535/microsoft-starup-ai-5g-iot>
-[3]:<>
-[4]:<>
+[3]:<https://www.workthesystem.com/>
+[4]:<https://www.amazon.com/Work-System-Mechanics-Working-Revised/dp/160832253X>
+[5]:<https://www.workthesystem.com/>
