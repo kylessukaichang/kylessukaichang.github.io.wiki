@@ -2,6 +2,7 @@
   * NUC 11
     * Model
       * [NUC11TNFi5][1]
+        * Core i5-1145G7
       * [NUC11TNFi7][2]
     * Spec  
       * CPU
