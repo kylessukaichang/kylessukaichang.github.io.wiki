@@ -21,7 +21,7 @@
 * [Cryptocurrency](Cryptocurrency)    
   * [Chia Storage](Chia-Storage)  
 * [3D Print](3D-Print)
-* [Finance] (Finance)
+* [Finance](Finance)  
 * [Security](Security)
 * [Health](Health) 
 * [start-up](start-up)
