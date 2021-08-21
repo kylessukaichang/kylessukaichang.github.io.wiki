@@ -1,5 +1,8 @@
 * Solution
   * A(Not verified)   
+    * Intel
+      * Core Processor
+        * vPro
     * ASRock
       * [H510 Pro BTC+][1]  
         * 支援第十代和第十一代 Intel® Core™ 處理器
