@@ -32,6 +32,11 @@
           * 20Gbps Total Banwidth
         * Build in Self-Powered Technology
           * No Need Additional Power Supply
+    * Sabrent 
+      * [HB-PU16][5]
+        * 16-Port USB 3.0 Data HUB and Charger
+          * Individual switches 
+          * 90 Watts
           
 
 
@@ -39,3 +44,4 @@
 [2]:<https://24h.pchome.com.tw/prod/DSAZ1V-A900B4KFC?fq=/S/DSAZ0M>
 [3]:<https://24h.pchome.com.tw/prod/DRAE4J-A900B82M9?fq=/S/DRAEDN>
 [4]:<https://www.amazon.com/FebSmart-Superspeed-Self-Powered-Technology-FS-4C-U8S-Pro/dp/B07WCQ64RN/ref=sr_1_14?dchild=1&keywords=FebSmart&qid=1629526122&sr=8-14>
+[5]:<https://www.amazon.com/Sabrent-Aluminum-Switches-Included-HB-PU16/dp/B07KHRLSTT>
