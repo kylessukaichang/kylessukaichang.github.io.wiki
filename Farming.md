@@ -10,7 +10,8 @@
           * Decode
             * AV1
       * Suffix
-        * [T][13]:Power-optimized lifestyle
+        * [T][13]
+          * Power-optimized lifestyle
       * Max # of PCI Express Lanes 
         * 20
     * TEAM 十銓 
