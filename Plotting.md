@@ -5,6 +5,7 @@
         * Core i5-1145G7
       * [**NUC11TNFi7**][2]
         * Core i7-1185G7
+      * [**11TNBi7**][5] Board Full
     * Spec  
       * CPU
         * vPro with [SprinxleIQ][3]
