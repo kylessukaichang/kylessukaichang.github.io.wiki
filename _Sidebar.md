@@ -24,6 +24,7 @@
 * [Finance](Finance)  
 * [Security](Security)
 * [Health](Health)  
+* [Simplicity](Simplicity)
 * [start-up](start-up)
 * [The Open University](The-Open-University)
 * [Miscellaneous](Miscellaneous)  
