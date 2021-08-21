@@ -1,10 +1,13 @@
 * Solution
   * A(Not verified/尚未確認是否可以運作)   
     * Intel/[CPU Mark Rating][9]
-      * [i5-11600T][10]
-      * [i7-11700T][11]
-      * [i9-11900T][12]
+      * CPU
+        * [i5-11600T][10]
+        * [i7-11700T][11]
+        * [i9-11900T][12]
+      * Graphice
         * [Intel UHD Graphics 750][8]
+      * Suffix
         * [T][13]:Power-optimized lifestyle
     * ASRock
       * [H510 Pro BTC+][1]  
