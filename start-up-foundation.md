@@ -1,4 +1,4 @@
-* ||||||  
+|||||  
 |---|---|---|---|---|  
 |Customer||sustainable development<br>ESG||Stockholder|   
 ||Law|Risk Management|Acountant||  
