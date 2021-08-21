@@ -1,6 +1,6 @@
 * Solution
   * A(Not verified/尚未確認是否可以運作)   
-    * Intel
+    * Intel/[CPU Mark Rating]
       * i5-11600T
       * i7-11700T
       * i9-11900T
@@ -59,3 +59,4 @@
 [6]:<https://www.amazon.com/Elements-Portable-External-Drive-WDBU6Y0050BBK-WESN/dp/B07X41PWTY/ref=sr_1_6?dchild=1&keywords=WD+5TB+My+Passport+Portable+External+Hard+Drive&qid=1629526543&sr=8-6>
 [7]:<https://www.intel.com/content/www/us/en/architecture-and-technology/vpro/vpro-platform-general.html>
 [8]:<https://www.cpu-monkey.com/zh-tw/igpu-intel_uhd_graphics_750-252>
+[9]:<https://www.cpubenchmark.net/compare/Intel-i5-11600-vs-Intel-i7-11700-vs-Intel-i9-11900/4306vs3947vs4245>
