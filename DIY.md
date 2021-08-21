@@ -50,6 +50,9 @@
               * 專業級抗擾10層板
               * 終身保固
                 * [PCHome][22]
+      * Adata
+        * Prospector 950 M.2 PCIe SSD
+          * [【開箱】28,000TBW 最長壽的挖礦神碟？ADATA Prospector 950 M.2 PCIe SSD。][28]
     * Storage
       * SATA
       * PCIe
@@ -130,3 +133,4 @@
 [25]:<http://www.ioi.com.tw/products/proddetail.aspx?CatID=106&DeviceID=3021&HostID=2035&ProdID=1060142>
 [26]:<https://www.backblaze.com/blog/category/cloud-storage/storage-pod/>
 [27]:<https://www.intel.com.tw/content/www/tw/zh/gaming/resources/what-is-bottlenecking-my-pc.html>
+[28]:<https://www.coolpc.com.tw/tw/shop/ssd/adata-prospector-950-s50lite-cs/>
