@@ -3,10 +3,9 @@
     * Intel
     * ASRock
       * [H510 Pro BTC+][1]  
-        * H510 Chipset
-          * **[Intel® vPro™][7] 平台合格性:否**
         * 支援第十代和第十一代 Intel® Core™ 處理器
         * Intel® H510
+          * **[Intel® vPro™][7] 平台合格性:否**
         * 系統記憶體最大容量: 32GB
         * 1 x SATA3 6.0 Gb/s 連接埠
         * 1 x M.2 插槽
