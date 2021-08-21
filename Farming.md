@@ -20,7 +20,9 @@
         * 支援第十代和第十一代 Intel® Core™ 處理器
         * Intel® H510
           * **[Intel® vPro™][7] 平台合格性:否**
-        * 系統記憶體最大容量: 32GB
+        * DRAM
+          * 系統記憶體最大容量: 32GB
+          * Supports DDR4 3200MHz
         * 1 x SATA3 6.0 Gb/s 連接埠
         * 1 x M.2 插槽
         * 6 PCIe 3.0 x16, 1 Mining Port (M_Port1 @ x1)
