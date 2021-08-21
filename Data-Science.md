@@ -11,6 +11,8 @@
   * [程式人的數學書][3]
   * [Good Math/Bad Math][4]
   * [Math for Programmers][5]
+* Hardware
+  * [採用新款VPU與USB 3.0，英特爾推出第二代AI運算棒][6]
 
 
 [1]:<https://www.ithome.com.tw/voice/145714>
@@ -18,4 +20,5 @@
 [3]:<https://www.ithome.com.tw/voice/109597>
 [4]:<http://www.goodmath.org/blog/>
 [5]:<https://www.manning.com/books/math-for-programmers>
+[6]:<https://www.ithome.com.tw/review/129577>
 [10]:<https://cloudblogs.microsoft.com/sqlserver/2016/10/19/free-ebook-using-sql-server-2016-for-data-science-advanced-analytics/>
