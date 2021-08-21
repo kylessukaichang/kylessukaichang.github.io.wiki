@@ -1,9 +1,9 @@
 * Solution
   * A(Not verified/尚未確認是否可以運作)   
     * Intel/[CPU Mark Rating][9]
-      * i5-11600T
-      * i7-11700T
-      * i9-11900T
+      * [i5-11600T][10]
+      * [i7-11700T][11]
+      * [i9-11900T][12]
         * [Intel UHD Graphics 750][8]
     * ASRock
       * [H510 Pro BTC+][1]  
@@ -60,3 +60,6 @@
 [7]:<https://www.intel.com/content/www/us/en/architecture-and-technology/vpro/vpro-platform-general.html>
 [8]:<https://www.cpu-monkey.com/zh-tw/igpu-intel_uhd_graphics_750-252>
 [9]:<https://www.cpubenchmark.net/compare/Intel-i5-11600-vs-Intel-i7-11700-vs-Intel-i9-11900/4306vs3947vs4245>
+[10]:<https://ark.intel.com/content/www/us/en/ark/products/212278/intel-core-i511600t-processor-12m-cache-up-to-4-10-ghz.html>
+[11]:<https://ark.intel.com/content/www/us/en/ark/products/212251/intel-core-i7-11700t-processor-16m-cache-up-to-4-60-ghz.html>
+[12]:<https://www.intel.com/content/www/us/en/products/sku/212256/intel-core-i911900t-processor-16m-cache-up-to-4-90-ghz/specifications.html>
