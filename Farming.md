@@ -1,5 +1,5 @@
 * Solution
-  * A(Not verified)   
+  * A(Not verified/尚未確認是否可以運作)   
     * Intel
     * ASRock
       * [H510 Pro BTC+][1]  
