@@ -17,8 +17,17 @@
         * 100%模組化線材
         * 在45℃操作溫度下，能連續7天24小時滿載不間斷輸出
         * 支援高階顯示卡與複數顯示卡技術所需的PCIE-6pin與PCIE-8pin接頭
+    * 美國維達
+        * 經典版-多顯示卡主機殼平台
+          * 支援6張顯示卡
+          * 疊加 
+          * 全鋁機架
+          * 挖礦礦機 
+          * 機器計算
+          * 機器學習
           
 
 
 [1]:<https://www.asrock.com/mb/Intel/H510%20Pro%20BTC+/index.tw.asp>
 [2]:<https://24h.pchome.com.tw/prod/DSAZ1V-A900B4KFC?fq=/S/DSAZ0M>
+[3]:<https://24h.pchome.com.tw/prod/DRAE4J-A900B82M9?fq=/S/DRAEDN>
