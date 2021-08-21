@@ -9,6 +9,9 @@
         * [Intel UHD Graphics 750][8]
       * Suffix
         * [T][13]:Power-optimized lifestyle
+    * TEAM 十銓 
+      * T-CREATE 創作者 
+        * [CLASSIC 10L DDR4 3200 64GB(32G*2) CL22 桌上型記憶體][14]
     * ASRock
       * [H510 Pro BTC+][1]  
         * 支援第十代和第十一代 Intel® Core™ 處理器
@@ -68,3 +71,4 @@
 [11]:<https://ark.intel.com/content/www/us/en/ark/products/212251/intel-core-i7-11700t-processor-16m-cache-up-to-4-60-ghz.html>
 [12]:<https://www.intel.com/content/www/us/en/products/sku/212256/intel-core-i911900t-processor-16m-cache-up-to-4-90-ghz/specifications.html>
 [13]:<https://www.intel.com.tw/content/www/tw/zh/processors/processor-numbers.html>
+[14]:<https://24h.pchome.com.tw/prod/DRAC0H-A900B3UTJ?fq=/S/DRAC0H>
