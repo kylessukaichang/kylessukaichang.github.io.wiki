@@ -4,7 +4,7 @@
     * ASRock
       * [H510 Pro BTC+][1]  
         * H510 Chipset
-          * **Intel® vPro™ 平台合格性:否**
+          * **[Intel® vPro™][7] 平台合格性:否**
         * 支援第十代和第十一代 Intel® Core™ 處理器
         * Intel® H510
         * 系統記憶體最大容量: 32GB
@@ -54,3 +54,4 @@
 [4]:<https://www.amazon.com/FebSmart-Superspeed-Self-Powered-Technology-FS-4C-U8S-Pro/dp/B07WCQ64RN/ref=sr_1_14?dchild=1&keywords=FebSmart&qid=1629526122&sr=8-14>
 [5]:<https://www.amazon.com/Sabrent-Aluminum-Switches-Included-HB-PU16/dp/B07KHRLSTT>
 [6]:<https://www.amazon.com/Elements-Portable-External-Drive-WDBU6Y0050BBK-WESN/dp/B07X41PWTY/ref=sr_1_6?dchild=1&keywords=WD+5TB+My+Passport+Portable+External+Hard+Drive&qid=1629526543&sr=8-6>
+[7]:<https://www.intel.com/content/www/us/en/architecture-and-technology/vpro/vpro-platform-general.html>
