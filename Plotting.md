@@ -6,6 +6,7 @@
       * [**NUC11TNFi7**][2]
         * Core i7-1185G7
       * [**11TNBi7**][5] Board Full
+        * No 2.5" Secondary Storage Option
     * Spec  
       * CPU
         * vPro with [SprinxleIQ][3]
@@ -27,3 +28,4 @@
 [2]:<https://simplynuc.com/11tnf-i7-full/>
 [3]:<https://www.sprinxle.com/spIq2.html>
 [4]:<https://www.youtube.com/watch?v=12qbuuy8jZE>
+[5]:<https://simplynuc.com/11tnbi7-board-full/>
