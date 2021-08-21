@@ -1,11 +1,11 @@
 * SimplyNUC
   * NUC 11
     * Model
-      * [NUC11TNFi5][1]
+      * [NUC11TNFi5][1] Full
         * Core i5-1145G7
-      * [**NUC11TNFi7**][2]
+      * [**NUC11TNFi7**][2] Full
         * Core i7-1185G7
-      * [**11TNBi7**][5] Board Full
+      * [11TNBi7][5] Board Full
         * No 2.5" Secondary Storage Option
     * Spec  
       * CPU
