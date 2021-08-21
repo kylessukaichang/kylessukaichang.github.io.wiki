@@ -9,6 +9,8 @@
         * [Intel UHD Graphics 750][8]
       * Suffix
         * [T][13]:Power-optimized lifestyle
+      * Max # of PCI Express Lanes 
+        * 20
     * TEAM 十銓 
       * T-CREATE 創作者 
         * [CLASSIC 10L DDR4 3200 64GB(32G*2) CL22 桌上型記憶體][14]  
