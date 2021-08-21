@@ -3,7 +3,7 @@
     * Model
       * [NUC11TNFi5][1]
         * Core i5-1145G7
-      * [NUC11TNFi7][2]
+      * **[NUC11TNFi7]**[2]
         * Core i7-1185G7
     * Spec  
       * CPU
@@ -11,7 +11,7 @@
           * [SprinxleIQ, endpoint management from the cloud!][4]
       * DRAM
         * Max 
-          * 64GB
+          * **64GB**
       * Storage
         * NVMe PCIe M.2 SSD
         * SATA SSD 
