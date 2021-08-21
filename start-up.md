@@ -1,5 +1,5 @@
-[Microsoft for Startups][1]
-[微軟新創加速器一年培育32團隊，創造5.3億商機！為何執行長說「不應追求獨角獸」？][2]
+[Microsoft for Startups][1]  
+[微軟新創加速器一年培育32團隊，創造5.3億商機！為何執行長說「不應追求獨角獸」？][2]  
 
 
 [1]:<https://startups.microsoft.com/>
