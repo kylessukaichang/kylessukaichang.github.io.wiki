@@ -5,7 +5,7 @@
       * [i7-11700T][11]
       * [i9-11900T][12]
         * [Intel UHD Graphics 750][8]
-        * [T]:Power-optimized lifestyle[13]
+        * [T][13]:Power-optimized lifestyle
     * ASRock
       * [H510 Pro BTC+][1]  
         * 支援第十代和第十一代 Intel® Core™ 處理器
