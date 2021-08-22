@@ -23,6 +23,7 @@
     * Nakamoto
       * 2008 Bitcoin white paper 
   * proof of stake  
+* [以太幣能源消耗將會少比特幣7,000倍！省電挖礦的關鍵新機制是什麼？][12]
 * [Five Years of Ethereum: From a Teenage Dream to a $38B Blockchain][11]
 
       
@@ -38,3 +39,4 @@
 [9]:<https://en.wikipedia.org/wiki/Ethereum_Classic#51%_double_spend_attacks>
 [10]:<https://en.wikipedia.org/wiki/Single_point_of_failure>
 [11]:<https://cointelegraph.com/news/five-years-of-ethereum-from-a-teenage-dream-to-a-38b-blockchain>
+[12]:<https://www.bnext.com.tw/article/62974/ethereum-less-energy>
