@@ -22,7 +22,8 @@
   * Proof of work
     * Nakamoto
       * 2008 Bitcoin white paper 
-  * proof of stake
+  * proof of stake  
+* [Five Years of Ethereum: From a Teenage Dream to a $38B Blockchain][11]
 
       
 
@@ -36,3 +37,4 @@
 [8]:<https://en.wikipedia.org/wiki/Double-spending>
 [9]:<https://en.wikipedia.org/wiki/Ethereum_Classic#51%_double_spend_attacks>
 [10]:<https://en.wikipedia.org/wiki/Single_point_of_failure>
+[12]:<https://cointelegraph.com/news/five-years-of-ethereum-from-a-teenage-dream-to-a-38b-blockchain>
