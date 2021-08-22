@@ -11,6 +11,7 @@
 * [How to Optimize Your GPU for Ethereum Mining (Updated)][2]
 * [Bye-Bye, Miners! How Ethereum’s Big Change Will Work][6]
   * [Double-spending][7]  
+    * a potential flaw in a digital cash scheme in which the same single digital token can be spent more than once.
     * [51% attack][8]  
       * Any pool that achieves 51% hashing power can effectively overturn network transactions, resulting in double spending. 
         * One of the Bitcoin forks, Bitcoin Gold, was hit by such an attack in 2018 and then again in 2020. 
