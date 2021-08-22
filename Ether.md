@@ -22,6 +22,7 @@
   * Proof of work
     * Nakamoto
       * 2008 Bitcoin white paper 
+
       
 
 [1]:<https://finance.ettoday.net/news/1251605>
