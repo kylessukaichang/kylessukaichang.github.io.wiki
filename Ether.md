@@ -13,7 +13,8 @@
   * [Double-spending][7]  
     * [51% attack][8]  
       * Any pool that achieves 51% hashing power can effectively overturn network transactions, resulting in double spending. 
-      * One of the Bitcoin forks, Bitcoin Gold, was hit by such an attack in 2018 and then again in 2020.
+        * One of the Bitcoin forks, Bitcoin Gold, was hit by such an attack in 2018 and then again in 2020. 
+        * In January 2019, [Ethereum Classic][9] was subject to double-spending attacks. From July through August 2020, Ethereum Classic suffered from more 51% attacks.
       
 
 [1]:<https://finance.ettoday.net/news/1251605>
@@ -24,3 +25,4 @@
 [6]:<https://www.bloomberg.com/news/articles/2021-08-14/bye-bye-miners-how-ethereum-s-big-change-will-work-quicktake>
 [7]:<https://en.wikipedia.org/wiki/Double-spending>
 [8]:<https://en.wikipedia.org/wiki/Double-spending>
+[9]:<https://en.wikipedia.org/wiki/Ethereum_Classic#51%_double_spend_attacks>
