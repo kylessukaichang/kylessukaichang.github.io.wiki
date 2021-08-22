@@ -10,7 +10,11 @@
     * [[DEPRECATED] FPGAs][3]
 * [How to Optimize Your GPU for Ethereum Mining (Updated)][2]
 * [Bye-Bye, Miners! How Ethereum’s Big Change Will Work][6]
-  * [Double-spending][7]
+  * [Double-spending][7]  
+    * [51% attack][8]  
+      * Any pool that achieves 51% hashing power can effectively overturn network transactions, resulting in double spending. 
+      * One of the Bitcoin forks, Bitcoin Gold, was hit by such an attack in 2018 and then again in 2020.
+      
 
 [1]:<https://finance.ettoday.net/news/1251605>
 [2]:<https://www.tomshardware.com/how-to/optimize-your-gpu-for-ethereum-mining>
@@ -19,3 +23,4 @@
 [5]:<https://www.ithome.com.tw/review/129099>
 [6]:<https://www.bloomberg.com/news/articles/2021-08-14/bye-bye-miners-how-ethereum-s-big-change-will-work-quicktake>
 [7]:<https://en.wikipedia.org/wiki/Double-spending>
+[8]:<https://en.wikipedia.org/wiki/Double-spending>
