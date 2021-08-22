@@ -22,6 +22,7 @@
   * Proof of work
     * Nakamoto
       * 2008 Bitcoin white paper 
+  * proof of stake
 
       
 
