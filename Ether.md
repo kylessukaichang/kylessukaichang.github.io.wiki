@@ -12,10 +12,13 @@
 * [Bye-Bye, Miners! How Ethereum’s Big Change Will Work][6]
   * [Double-spending][7]  
     * a potential flaw in a digital cash scheme in which the same single digital token can be spent more than once.
-    * [51% attack][8]  
-      * Any pool that achieves 51% hashing power can effectively overturn network transactions, resulting in double spending. 
-        * One of the Bitcoin forks, Bitcoin Gold, was hit by such an attack in 2018 and then again in 2020. 
-        * In January 2019, [Ethereum Classic][9] was subject to double-spending attacks. From July through August 2020, Ethereum Classic suffered from more 51% attacks.
+      * Centralized currencies
+        * [single point of failure][10]  
+      * Decentralized currencies
+        * [51% attack][8]  
+          * Any pool that achieves 51% hashing power can effectively overturn network transactions, resulting in double spending. 
+            * One of the Bitcoin forks, Bitcoin Gold, was hit by such an attack in 2018 and then again in 2020. 
+            * In January 2019, [Ethereum Classic][9] was subject to double-spending attacks. From July through August 2020, Ethereum Classic suffered from more 51% attacks.
       
 
 [1]:<https://finance.ettoday.net/news/1251605>
@@ -27,3 +30,4 @@
 [7]:<https://en.wikipedia.org/wiki/Double-spending>
 [8]:<https://en.wikipedia.org/wiki/Double-spending>
 [9]:<https://en.wikipedia.org/wiki/Ethereum_Classic#51%_double_spend_attacks>
+[10]:<https://en.wikipedia.org/wiki/Single_point_of_failure>
