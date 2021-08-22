@@ -1,6 +1,6 @@
 * File System
   * [ReFS](https://zh.wikipedia.org/wiki/ReFS)  
-  * [Btrfs](https://zh.wikipedia.org/wiki/Btrfs)  
+  * [Btrfs](Btrfs)  
   * [OpenZFS](OpenZFS)
 * [Silence Data Corruption](Silence-Data-Corruption)
 
