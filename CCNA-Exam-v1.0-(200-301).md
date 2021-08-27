@@ -171,217 +171,83 @@ identify basic operations
  
 ## 3.4 Configure and verify single area OSPFv2
  
-3.4.a
+### 3.4.a Neighbor adjacencies
  
-Neighbor adjacencies
+### 3.4.b Point-to-point
  
-3.4.b
+### 3.4.c Broadcast (DR/BDR selection)
  
-Point
--to
--point
+### 3.4.d Router ID
  
-3.4.c
- 
-Broadcast (DR/BDR selection)
- 
-3.4.d
- 
-Router ID
- 
- 
-3.5
- 
-Describe the purpose of first hop redundancy protocol
- 
+## 3.5 Describe the purpose of first hop redundancy protocol
  
 10%
  
-4.0 
-IP Services
+# 4.0 IP Services
  
-4.1
- 
-Configure and verify inside source NAT using static and pools
+## 4.1 Configure and verify inside source NAT using static and pools
 
-200-301-CCNA.pdf
-232 kB
-2019 Cisco Systems, Inc. This document is Cisco 
-Public
-. 
-Page 4
+## 4.2 Configure and verify NTP operating in a client and server mode
  
+## 4.3 Explain the role of DHCP and DNS within the network
  
-4.2
+## 4.4 Explain the function of SNMP in network operations
  
-Configure and verify NTP operating in a c
-lient and s
-erver mode
+## 4.5 Describe the use of syslog features including facilities and levels
  
-4.3
+## 4.6 Configure and verify DHCP client and relay
  
-Explain the role of DHCP and DNS within the network
+## 4.7 Explain the forwarding per-hop behavior (PHB) for QoS such as classification, marking, queuing, congestion, policing, shaping 
  
-4.4
- 
-Explain the function of
- SNMP in network operations
- 
-4.5
- 
-Describe the use of
- syslog features including facilities
- and levels
- 
-4.6
- 
-Configure and verify DHCP client and relay
- 
-4.7
- 
-Explain the forwarding per
--hop behavior (PHB) for QoS such as classification, marking, 
-queuing, congestion, policing, shaping 
- 
-4.8
- 
-Configure network devices for remote access using SSH 
-4.9
- 
-Describe the capabil
-ities and function of TFTP/FTP in the network
- 
+## 4.8 Configure network devices for remote access using SSH 
+
+## 4.9 Describe the capabilities and function of TFTP/FTP in the network
  
 15%
  
-5.0 
-Security Fundamentals
+# 5.0 Security Fundamentals
  
-5.1
+## 5.1 Define key security concepts (threats, vulnerabilities, exploits,  and mitigation techniques)
  
-Define key security concepts (
-threats, vulnerabilities, exploits
-,  and 
-mitigation 
-techniques)
+## 5.2 Describe security program elements (user awareness, training, and physical access control) 
+
+## 5.3 Configure device access control using local passwords 
+
+## 5.4 Describe security password policies elements, such as management, complexity, and password alternatives (multifactor authentic
+ation, certificates, and biometrics)
  
-5.2
+## 5.5 Describe remote access and site-to-site VPNs
  
-Describe 
-security program elements 
-(user awareness,
- training, 
-and 
-physical access 
-control
-) 
-5.3
+## 5.6 Configure and verify access control lists
  
-Configure device access control using local passwords 
-5.4
+## 5.7 Configure Layer 2 security features (DHCP snooping, dynamic ARP inspection, and port security)
  
-Describe 
-security password policies elements
-, suc
-h as management, complexity
-, and 
-password alternatives 
-(multifactor authentic
-ation, certificates, 
-and 
-biometrics)
+## 5.8 Differentiate authentication, authorization, and accounting concepts
  
-5.5
+## 5.9 Describe wireless security protocols (WPA, WPA2, and WPA3)
  
-Describe remote access and sit
-e-to-site VPNs
- 
-5.6
- 
-Configure and verify access control lists
- 
-5.7
- 
-Configure 
-Layer 2 security features 
-(DHCP snooping,
- dynamic 
-ARP inspection
-, and port 
-security)
- 
-5.8
- 
-Differentiate
- authentication, authorization, and accounting 
-concepts
- 
-5.9
- 
-Describe wireless security protocols (
-WPA, WPA2, and WPA3)
- 
-5.10
- 
-Configure WLAN using WPA2 PSK using the GUI
- 
+## 5.10 Configure WLAN using WPA2 PSK using the GUI
  
 10%
  
-6.0 
-Automation and Programmability
+# 6.0 Automation and Programmability
  
-6.1
+## 6.1 Explain how automation impacts network management
  
-Explain how automation impacts network management
+## 6.2 Compare traditional networks with controller-based networking
  
-6.2
+## 6.3 Describe controller-based and software defined architectures (overlay, underlay, and fabric)
  
-Compare traditional networks with controller
--based networking
+### 6.3.a Separation of control plane and data plane 
+
+### 6.3.b North-bound and south-bound APIs
  
-6.3
+## 6.4 Compare traditional campus device management with Cisco DNA Center enabled device management
  
-Describe 
-controller
--based and software defined architectures (overlay, underlay, and 
-fabric)
+## 6.5 Describe characteristics of REST-based APIs (CRUD, HTTP verbs, and data encoding)
  
-6.3.a
- 
-Separation of control plane and data plane 
-6.3.b
- 
-North
--bound and 
-south
--bound
- APIs
- 
- 
-6.4
- 
-Compare traditional campus device management with Cisco 
-DNA Center enabled device 
-management
- 
- 
-6.5
- 
-Describe characteristics of REST
--based APIs (CRUD, HTTP verbs, and 
-data encoding)
- 
- 
-6.6
- 
-Recognize the capabilities of configuration management mechanisms Puppet, Chef
-, and 
-Ansible
- 
- 
-6.7
- 
-Interpret JSON encoded data
+## 6.6 Recognize the capabilities of configuration management mechanisms Puppet, Chef, and Ansible
+  
+## 6.7 Interpret JSON encoded data
  
  
