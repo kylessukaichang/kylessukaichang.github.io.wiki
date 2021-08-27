@@ -6,7 +6,7 @@
     * TLV
       * type
       * length
-      *  value 
+      * value 
   * CDP (Cisco Discovery Protocol)
     * device discovery protocol 
   
