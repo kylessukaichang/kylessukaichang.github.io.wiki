@@ -1,6 +1,7 @@
 * [LLDP and CDP][1]  
   * link layer protocols
-  * LLDP (Link Layer Discovery Protocol)
+  * LLDP (Link Layer Discovery Protocol) 
+    * IEEE 802.1AB LLDP
   * CDP (Cisco Discovery Protocol)
   
 
