@@ -3,6 +3,10 @@
   * LLDP (Link Layer Discovery Protocol) 
     * IEEE 802.1AB LLDP
     * neighbor discovery protocol
+    * TLV
+      * type
+      * length
+      *  value 
   * CDP (Cisco Discovery Protocol)
     * device discovery protocol 
   
