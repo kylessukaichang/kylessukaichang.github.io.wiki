@@ -1,4 +1,8 @@
-* [Chapter 5 EIGRP][1]
+* LLDP and CDP[1]
+
+ 
+* [Chapter 5 EIGRP][1000]
   * EIGRP Packet Format
 
-[1]:<https://www.cisco.com/c/dam/en_us/training-events/le31/le46/cln/promo/share_the_wealth_contest/finalists/Yap_Chin_Hoong_bsci05_-_EIGRP.pdf>
+[1]:<https://www.cisco.com/assets/sol/sb/Switches_Emulators_v2_3_5_xx/help/250/index.html#page/tesla_250_olh%2Flldp_cdp.html%23>
+[1000]:<https://www.cisco.com/c/dam/en_us/training-events/le31/le46/cln/promo/share_the_wealth_contest/finalists/Yap_Chin_Hoong_bsci05_-_EIGRP.pdf>
