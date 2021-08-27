@@ -22,6 +22,17 @@
 * [國民年金到底該不該繳？過來人曝「悲慘經驗」：真的要三思][7]
 ## retirement
 * [勞保年金月領3萬不夠用，賣房投資金融股5%股息穩穩賺？專家3理由勸退休夫妻千萬別照做][6]  
+* [10 Things Retirees Should Do Away With][10]
+  * Debt  
+  * Life insurance policies you no longer need  
+  * Outdated documents  
+  * Cars you no longer need  
+  * Storage unit
+  * Your kids’ outgrown items
+  * Work clothes
+  * Spare sets of tableware
+  * Other heirlooms
+  * Old tangible media
 ## real estate
 * [月薪6萬，買得起多少錢的房子？一個簡單公式算給你看][9]
 
@@ -36,3 +47,4 @@
 [7]:<https://www.storm.mg/lifestyle/3872980?utm_source=webpush&utm_medium=post>
 [8]:<https://www.storm.mg/lifestyle/3672562?utm_source=webpush&utm_medium=post>
 [9]:<https://www.storm.mg/lifestyle/3152419?utm_source=webpush&utm_medium=post>
+[10]:<https://www.msn.com/en-us/money/personalfinance/10-things-retirees-should-do-away-with/ss-AANMtuO?ocid=chromentpnews#image=1>
