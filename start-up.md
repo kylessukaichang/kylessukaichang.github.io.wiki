@@ -11,7 +11,8 @@
 # Support
 [Microsoft for Startups][1]  
 [微軟新創加速器一年培育32團隊，創造5.3億商機！為何執行長說「不應追求獨角獸」？][2]  
-
+# Trend
+[新創募資案例湧現、資本市場逐漸開放，台灣軟體業10年榮景來了！][7]
 
 [1]:<https://startups.microsoft.com/>
 [2]:<https://www.bnext.com.tw/article/59535/microsoft-starup-ai-5g-iot>
@@ -19,3 +20,4 @@
 [4]:<https://www.amazon.com/Work-System-Mechanics-Working-Revised/dp/160832253X>
 [5]:<https://www.workthesystem.com/>
 [6]:<https://www.cnbc.com/2021/08/19/warren-buffett-inflation-best-businesses.html>
+[7]:<https://www.storm.mg/lifestyle/3901636?mode=whole>
