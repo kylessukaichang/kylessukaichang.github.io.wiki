@@ -78,7 +78,7 @@
  
 ### 1.11.d Encryption
  
-##1.12 Explain virtualization fundamentals (virtual machines)
+## 1.12 Explain virtualization fundamentals (virtual machines)
  
 ## 1.13 Describe switching concepts
  
