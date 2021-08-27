@@ -9,7 +9,10 @@
 * Inflation
   * [Warren Buffett says these businesses do the best during periods of high inflation][6]
 # Risk Management
-* [極端氣候與疫情恐成新常態　富邦金控：要學會與風險共存][8]
+* [極端氣候與疫情恐成新常態　富邦金控：要學會與風險共存][8]  
+  * 實體風險
+  * 轉型風險
+  * 責任風險
 # Support
 [Microsoft for Startups][1]  
 [微軟新創加速器一年培育32團隊，創造5.3億商機！為何執行長說「不應追求獨角獸」？][2]  
