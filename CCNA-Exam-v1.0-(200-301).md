@@ -114,8 +114,7 @@
  
 ## 2.4 Configure and verify (Layer 2/Layer 3) EtherChannel(LACP)
  
-## 2.5 Describe the need for and basic operations of Rapid PVST+ Spanning Tree Protocol and 
-identify basic operations
+## 2.5 Describe the need for and basic operations of Rapid PVST+ Spanning Tree Protocol and identify basic operations
  
 ### 2.5.a Root port, root bridge (primary/secondary), and other port names
  
