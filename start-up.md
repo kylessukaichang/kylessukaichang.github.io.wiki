@@ -9,6 +9,7 @@
 * Inflation
   * [Warren Buffett says these businesses do the best during periods of high inflation][6]
 # Risk Management
+* [氣候相關財務揭露(TCFD)」介紹][9]
 * [極端氣候與疫情恐成新常態　富邦金控：要學會與風險共存][8]  
   * 實體風險
   * 轉型風險
@@ -27,3 +28,4 @@
 [6]:<https://www.cnbc.com/2021/08/19/warren-buffett-inflation-best-businesses.html>
 [7]:<https://www.storm.mg/lifestyle/3901636?mode=whole>
 [8]:<https://www.storm.mg/lifestyle/3872658?mode=whole>
+[9]:<https://proj.ftis.org.tw/isdn/Message/MessageView/245?mid=47&page=1>
