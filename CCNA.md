@@ -2,6 +2,7 @@
   * link layer protocols
   * LLDP (Link Layer Discovery Protocol) 
     * IEEE 802.1AB LLDP
+    * neighbor discovery protocol
   * CDP (Cisco Discovery Protocol)
     * device discovery protocol 
   
