@@ -1,3 +1,4 @@
+# [CCNA Exam v1.0 (200-301)](https://learningnetwork.cisco.com/s/ccna-exam-topics)
 20%
  
 # 1.0 Network Fundamentals
