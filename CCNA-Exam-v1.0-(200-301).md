@@ -1,6 +1,6 @@
 20%
  
-1.0 Network Fundamentals
+#1.0 Network Fundamentals
  
 1.1 Explain the role and function of network components
  
@@ -8,38 +8,17 @@
  
 1.1.b L2 and L3 switches
  
-1.1.c
+1.1.c Next-generation firewalls and IPS
  
-Next
--gen
-eration 
-firewalls
- and 
-IPS
+1.1.d Access points
  
-1.1.d
+1.1.e Controllers(Cisco DNA Center and WLC)
  
-Access 
-points
+1.1.f Endpoints
  
-1.1.e
+1.1.g Servers
  
-Controllers
- (Cisco 
-DNA Center and WLC)
- 
-1.1.f
- 
-Endpoints
- 
-1.1.g
- 
-Servers
- 
- 
-1.2
- 
-Describe characteristics of network topology architectures
+1.2 Describe characteristics of network topology architectures
  
 1.2.a
  
