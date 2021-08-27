@@ -1,4 +1,6 @@
-* [LLDP and CDP][1]
+* [LLDP and CDP][1]  
+  * LLDP (Link Layer Discovery Protocol)
+  * CDP (Cisco Discovery Protocol)
   
 
  
