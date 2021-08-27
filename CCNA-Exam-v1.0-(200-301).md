@@ -1,20 +1,12 @@
 20%
  
-1.0 
-Network Fundamentals
+1.0 Network Fundamentals
  
-1.1
+1.1 Explain the role and function of network components
  
-Explain the role and function of network components
+1.1.a Routers
  
-1.1.a
- 
-Routers
- 
-1.1.b
- 
-L2 and L3 s
-witches
+1.1.b L2 and L3 switches
  
 1.1.c
  
