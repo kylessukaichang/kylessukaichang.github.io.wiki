@@ -1,4 +1,4 @@
-# [CCNA Exam v1.0 (200-301)](https://learningnetwork.cisco.com/s/ccna-exam-topics)  
+# [200-301 CCNA Exam Topics](https://learningnetwork.cisco.com/s/ccna-exam-topics)  
 
 20%
  
