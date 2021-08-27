@@ -1,5 +1,6 @@
 # Vision
-# [Foundation](start-up-foundation)
+# [Foundation](start-up-foundation) 
+# [Platform](start-up-platform)
 # Principle
 * Work the System
   * [Work the System: Home Page][3]
