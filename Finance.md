@@ -17,6 +17,7 @@
 ## financial behavior 
 * [讓花錢變困難，存錢才會容易！學會心理學家的3個秘訣，每月就能再多存3千][4]
 * [歷經9次破產，仍在30歲收入破億、財富自由！他親曝逆轉勝背後關鍵原因][2]  
+* [為何再精明的男人，都會栽在美女手裡？大學教授用一個實驗揭色欲最駭人真相][11]
 * [想財務自由，關鍵不是收入的高低！過來人用一個真實案例告訴你，這點沒想通賺再多都沒用][8]
 ## insurance
 * [國民年金到底該不該繳？過來人曝「悲慘經驗」：真的要三思][7]
@@ -48,3 +49,4 @@
 [8]:<https://www.storm.mg/lifestyle/3672562?utm_source=webpush&utm_medium=post>
 [9]:<https://www.storm.mg/lifestyle/3152419?utm_source=webpush&utm_medium=post>
 [10]:<https://www.msn.com/en-us/money/personalfinance/10-things-retirees-should-do-away-with/ss-AANMtuO?ocid=chromentpnews#image=1>
+[11]:<https://www.storm.mg/lifestyle/3055572?mode=whole>
