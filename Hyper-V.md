@@ -19,7 +19,11 @@
 |---|---|---|---|
 |External|Support|Support|Support|
 |Internal|Support|Support||
-|Private|Support|||
+|Private|Support|||  
+
+  * [How to configure Hyper-V virtual switch][11] 
+  * External
+
 
   
 
@@ -35,3 +39,4 @@
 [8]:<https://www.microsoft.com/en-us/download/details.aspx?id=7826>
 [9]:<https://docs.microsoft.com/zh-tw/windows-server/virtualization/virtualization>
 [10]:<https://docs.microsoft.com/en-us/windows-server/virtualization/hyper-v/get-started/create-a-virtual-switch-for-hyper-v-virtual-machines#:~:text=Create%20a%20virtual%20switch%20by%20using%20Hyper-V%20Manager,in%20the%20following%20table.%20...%20More%20items...%20>
+[11]:<https://www.veeam.com/blog/how-to-configure-hyper-v-virtual-switch.html>
