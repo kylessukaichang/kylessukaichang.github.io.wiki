@@ -14,9 +14,7 @@
   * [Create a virtual switch for Hyper-V virtual machines][10]  
     * Virtual Switch Manager.
       * Connection type    
-Column | Column
------- | ------
-Cell   | Cell  
+
   
 
 
