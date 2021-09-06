@@ -13,12 +13,14 @@
 * Virtual Switch
   * [Create a virtual switch for Hyper-V virtual machines][10]  
     * Virtual Switch Manager.
-      * Connection type  
+      * Connection type    
 ||Virtual Machines|Host|Physical Network|  
 |---|---|---|---|  
 |External|V|V|V|  
 |Internal|V|V||  
 |Private|V|||  
+  
+
 
 
 [1]:<https://www.netadmin.com.tw/netadmin/zh-tw/feature/85DC7EDD93F546AF81E8EBAEE18B8992?page=1>
