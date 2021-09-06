@@ -17,9 +17,9 @@
 
 ||Virtual Machines|Host|Physical Network|
 |---|---|---|---|
-|External||||
-|Internal||||
-|Private||||
+|External|Support|Support|Support|
+|Internal|Support|Support||
+|Private|Support|||
 
   
 
