@@ -18,6 +18,25 @@
             * 10 Units 
           * Create a Clustering Model with Azure Machine Learning designer
             * 49 min
-            * 10 Units
+            * 10 Units  
+        * Explore computer vision in Microsoft Azure
+          * Analyze images with the Computer Vision service
+            * 28 min
+            * 5 Units  
+          * Classify images with the Custom Vision service
+            * 37 min
+            * 6 Units  
+          * Detect objects in images with the Custom Vision service
+            * 39 min
+            * 5 Units  
+          * Detect and analyze faces with the Face service
+            * 24 min
+            * 5 Units  
+          * Read text with the Computer Vision service
+            * 24 min
+            * 5 Units 
+          * Analyze receipts with the Form Recognizer service
+            * 24 min
+            * 5 Units
 
 [1]:<https://docs.microsoft.com/en-us/learn/certifications/exams/ai-900?tab=tab-learning-paths>
