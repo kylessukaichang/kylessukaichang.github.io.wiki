@@ -7,7 +7,7 @@
 |---|---|---|
 |Get started with artificial intelligence on Azure|1|34 min|
 |Use visual tools to create machine learning models with Azure Machine Learning|4|3 hr 29 min|  
-|Explore computer vision in Microsoft Azure|6||  
+|Explore computer vision in Microsoft Azure|6|2 hr 56 min|  
 |Explore natural language processing|4||  
 |Explore conversational AI|1||
    
