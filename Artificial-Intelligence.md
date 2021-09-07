@@ -5,10 +5,10 @@
 
 |Title|Modules|Time Length|
 |---|---|---|
-|Get started with artificial intelligence on Azure|1|34 min|
-|Use visual tools to create machine learning models with Azure Machine Learning|4|3 hr 29 min|  
-|Explore computer vision in Microsoft Azure|6|2 hr 56 min|  
-|Explore natural language processing|4|2 hr 13 min|  
-|Explore conversational AI|1|29 min|
+|[Get started with artificial intelligence on Azure]|1|34 min|
+|[Use visual tools to create machine learning models with Azure Machine Learning]|4|3 hr 29 min|  
+|[Explore computer vision in Microsoft Azure]|6|2 hr 56 min|  
+|[Explore natural language processing]|4|2 hr 13 min|  
+|[Explore conversational AI]|1|29 min|
    
 [1]:<https://docs.microsoft.com/en-us/learn/certifications/exams/ai-900?tab=tab-learning-paths>
