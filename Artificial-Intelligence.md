@@ -37,6 +37,23 @@
             * 5 Units 
           * Analyze receipts with the Form Recognizer service
             * 24 min
+            * 5 Units  
+        * Explore natural language processing
+          * Analyze text with the Text Analytics service
+            * 36 min
             * 5 Units
+          * Recognize and synthesize speech
+            * 29 min
+            * 5 Units 
+          * Translate text and speech
+            * 29 min
+            * 5 Units 
+          * Create a language model with Language Understanding
+            * 39 min
+            * 5 Units  
+        * Explore conversational AI
+          * Build a bot with QnA Maker and Azure Bot Service
+            * 29 min
+            * 5 Units 
 
 [1]:<https://docs.microsoft.com/en-us/learn/certifications/exams/ai-900?tab=tab-learning-paths>
