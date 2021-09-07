@@ -9,6 +9,12 @@
         * Use visual tools to create machine learning models with Azure Machine Learning  
           * Use automated machine learning in Azure Machine Learning
             * 45 min 
-            * 9 Units
+            * 9 Units 
+          * Create a Regression Model with Azure Machine Learning designer
+            * 55 min
+            * 10 Units  
+          * Create a classification model with Azure Machine Learning designer
+            * 1 hr
+            * 10 Units
 
 [1]:<https://docs.microsoft.com/en-us/learn/certifications/exams/ai-900?tab=tab-learning-paths>
