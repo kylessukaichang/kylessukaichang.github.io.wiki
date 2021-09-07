@@ -3,7 +3,7 @@
     * [Free eBook: Using SQL Server 2016 for Data Science & Advanced Analytics][10]
   * Deep Learning
   * Machine Learning
-  * AI
+  * [AI](Artificial-Intelligence)
   * Data Analysis
 * Reference
   * [漫談機器學習入門][1]
