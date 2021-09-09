@@ -1,5 +1,7 @@
 * [Do Less, Get More: How to Work Smart and Live Life Your Way][1]
   * [你只要做好一件事就夠了：愈複雜的人生，愈需要用簡單來解題][2]
+* [Scarcity: Why having too little means so much][4]
+  * [][5]
 * [Poverty Studies][3]
 
 [1]:<https://www.amazon.com/Do-Less-Get-More-Smart-ebook/dp/B00P891CNW/ref=sr_1_1?dchild=1&keywords=Do+Less%2C+Get+More%3A+How+to+Work+Smart+and+Live+Life+Your+Way&qid=1629522061&sr=8-1>
