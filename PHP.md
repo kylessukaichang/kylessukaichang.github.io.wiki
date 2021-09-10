@@ -20,7 +20,8 @@
       * [October CMS 2 Stable Release is Live!][6]
         * [October CMS 2.1 - Stable Release][7] 
       * [How much does a Platform License cost?][11]
-        * The license is $9 per website which includes 1 year of updates. There are also yearly plans that offer unlimited licenses.
+        * The license is $9 per website which includes 1 year of updates. There are also yearly plans that offer unlimited licenses.  
+  * [GitScrum][12]
 
 [1]:<https://dzone.com/articles/8-awesome-php-web-scraping-libraries-and-tools>
 [2]:<https://www.parsehub.com/blog/web-scraping-vs-web-crawling/>
@@ -33,3 +34,4 @@
 [9]:<https://laravel.com/docs/8.x/releases#support-policy>
 [10]:<https://octobercms.com/support/article/rn-11>
 [11]:<https://octobercms.com/help/license/faqs>
+[12]:<https://github.com/gitscrum-ce>
