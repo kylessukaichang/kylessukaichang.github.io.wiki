@@ -21,7 +21,8 @@
         * [October CMS 2.1 - Stable Release][7] 
       * [How much does a Platform License cost?][11]
         * The license is $9 per website which includes 1 year of updates. There are also yearly plans that offer unlimited licenses.  
-  * [GitScrum][12]
+  * [GitScrum][12]  
+    * [How to Install GitScrum on Debian 10][13]
 
 [1]:<https://dzone.com/articles/8-awesome-php-web-scraping-libraries-and-tools>
 [2]:<https://www.parsehub.com/blog/web-scraping-vs-web-crawling/>
@@ -35,3 +36,4 @@
 [10]:<https://octobercms.com/support/article/rn-11>
 [11]:<https://octobercms.com/help/license/faqs>
 [12]:<https://github.com/gitscrum-ce>
+[13]:<https://www.howtoforge.com/how-to-install-gitscrum-on-debian-10/#:~:text=GitScrum%20is%20a%20free%20and%20open-source%20Laravel%20task,on%20tasks%20and%20sub-tasks%20you%20are%20working%20on.>
