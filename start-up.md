@@ -16,6 +16,9 @@
   * 實體風險
   * 轉型風險
   * 責任風險
+# Self-Management
+[Manage Your Energy, Not Your Time][12]  
+[要數據報告，部屬說「你自己查」！微軟CEO的覺醒：改變組織，領導者得先願意改][13]
 # Support
 [Microsoft for Startups][1]  
 [微軟新創加速器一年培育32團隊，創造5.3億商機！為何執行長說「不應追求獨角獸」？][2]  
@@ -33,3 +36,5 @@
 [9]:<https://proj.ftis.org.tw/isdn/Message/MessageView/245?mid=47&page=1>
 [10]:<https://tccip.ncdr.nat.gov.tw/>
 [11]:<https://csr.cw.com.tw/article/42101>
+[12]:<https://hbr.org/2007/10/manage-your-energy-not-your-time>
+[13]:<https://www.managertoday.com.tw/articles/view/63711>
