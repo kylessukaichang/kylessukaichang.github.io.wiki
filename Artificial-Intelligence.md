@@ -1,7 +1,8 @@
 * Microsoft
   * Azure
     * [Exam AI-900: Microsoft Azure AI Fundamentals][2]
-    * [AI Fundamentals][5]
+      * [AI Fundamentals][5]
+      * [Skills Measured][6]
   * [The AI development collection][3]
     * AI in Action: 5 Case Studies
     * A Developer’s Guide to Building AI-Driven Knowledge Mining Solutions
@@ -13,3 +14,4 @@
 [3]:<https://azure.microsoft.com/en-us/resources/ai-collection-host/?ocid=eml_pg223868_gdc_comm_az&mkt_tok=MTU3LUdRRS0zODIAAAF_YFcWxFpid8cIXgbcZRw1m2GmhhbqZ5Ixncm0aKUQnQ4VLUMSF15CX8RfrR8j3R1y5UZbpSqP-My6ghDFbJepf_823AuSI4ey4d8gGPeny0QFLDnlpA>
 [4]:<https://docs.microsoft.com/en-us/azure/?product=ai-machine-learning>
 [5]:<https://query.prod.cms.rt.microsoft.com/cms/api/am/binary/RE4ARlg>
+[6]:<https://query.prod.cms.rt.microsoft.com/cms/api/am/binary/RE4wAEF>
