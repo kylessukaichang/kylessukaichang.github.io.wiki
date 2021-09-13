@@ -1,7 +1,7 @@
 * Microsoft
   * Azure
     * [Exam AI-900: Microsoft Azure AI Fundamentals][2]
-      * [The journey to: Microsoft Certified AI Fundamentals][5]
+      * [The journey to: Microsoft Certified Azure AI Fundamentals][5]
       * [Skills Measured][6]
   * [The AI development collection][3]
     * AI in Action: 5 Case Studies
