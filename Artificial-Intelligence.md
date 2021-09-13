@@ -57,4 +57,4 @@
             * 5 Units 
 
 [1]:<https://docs.microsoft.com/en-us/learn/certifications/exams/ai-900?tab=tab-learning-paths>
-[2]:<Exam-AI-900:-Microsoft-Azure-AI-Fundamentals>
+[2]:<Exam-AI-900--Microsoft-Azure-AI-Fundamentals>
