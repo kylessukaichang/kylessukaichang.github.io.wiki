@@ -1,6 +1,6 @@
 * Microsoft
   * Azure
-    * Exam AI-900: Microsoft Azure AI Fundamentals
+    * [Exam AI-900: Microsoft Azure AI Fundamentals](Exam-AI-900:-Microsoft-Azure-AI-Fundamentals)
       * [Learning paths][1] to gain the skills needed to become certified  
         * Get started with artificial intelligence on Azure
           * Get started with AI on Azure
