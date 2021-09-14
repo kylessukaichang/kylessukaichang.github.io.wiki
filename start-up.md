@@ -25,6 +25,7 @@
 # Trend
 [新創募資案例湧現、資本市場逐漸開放，台灣軟體業10年榮景來了！][7]
 # [小規模營業人][14]
+# [Innovator][15]
 
 
 [1]:<https://startups.microsoft.com/>
@@ -41,3 +42,4 @@
 [12]:<https://hbr.org/2007/10/manage-your-energy-not-your-time>
 [13]:<https://www.managertoday.com.tw/articles/view/63711>
 [14]:<小規模營業人>
+[15]:<Innovator>
