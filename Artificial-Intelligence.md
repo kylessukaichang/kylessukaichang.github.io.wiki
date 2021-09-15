@@ -3,6 +3,7 @@
     * [Exam AI-900: Microsoft Azure AI Fundamentals][2]
       * [The journey to: Microsoft Certified Azure AI Fundamentals][5]
       * [Skills Measured][6]
+    * [ Microsoft Azure 虛擬培訓日：AI 基礎知識][7]
   * [The AI development collection][3]
     * AI in Action: 5 Case Studies
     * A Developer’s Guide to Building AI-Driven Knowledge Mining Solutions
@@ -15,3 +16,4 @@
 [4]:<https://docs.microsoft.com/en-us/azure/?product=ai-machine-learning>
 [5]:<https://query.prod.cms.rt.microsoft.com/cms/api/am/binary/RE4ARlg>
 [6]:<https://query.prod.cms.rt.microsoft.com/cms/api/am/binary/RE4wAEF>
+[7]:<Microsoft-Azure-虛擬培訓日：AI-基礎知識>
