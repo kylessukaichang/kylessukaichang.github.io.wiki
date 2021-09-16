@@ -3,11 +3,12 @@
   * Database
     * Create a Database
       * [Azure SQL Database][1]
+        * [SQL Server on VM][6]
       * [Azure Cosmos DB][2]
       * [Azure Database for MySQL][3]
       * [Azure Database for PostgreSQL][4]
-      * [Azure Database for Maria]
-      * [SQL Server on VM][6]
+      * [Azure Database for Maria][5]
+
 
 
 [1]:<https://docs.microsoft.com/en-us/azure/azure-sql/l>
