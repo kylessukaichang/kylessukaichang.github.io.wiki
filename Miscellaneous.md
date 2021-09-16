@@ -15,6 +15,7 @@
 * [聚焦邊緣市場　6U微型DC面世][10]  
 * [Power Consumption of PC Components in Watts][11]
 * [Internet Explorer](Internet-Explorer)
+* [12 things you can do with the Video Editor from Windows 10][12]
 
 
 [1]:<vim>
@@ -26,3 +27,4 @@
 [9]:<https://www.netadmin.com.tw/netadmin/zh-tw/trend/897CA5456F594299A4FD81C1DAA2F774>  
 [10]:<https://www.netadmin.com.tw/netadmin/zh-tw/market/6F341C61BC2D40DC9D0C62A5EB72458B>  
 [11]:<https://www.buildcomputers.net/power-consumption-of-pc-components.html>
+[12]:<https://www.digitalcitizen.life/video-editor-windows-10/>
