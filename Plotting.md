@@ -25,7 +25,7 @@
       * Fanless
 * AMD
   * Zen 3 microarchitecture
-    * Ryzen 5000
+    * Ryzen 9
       * Ryzen 9 
         * Ryzen 9 5950x
           * [AMD Ryzen 9 5950X 處理器實測 非 HEDT 平台的頂尖效能選擇][6]
