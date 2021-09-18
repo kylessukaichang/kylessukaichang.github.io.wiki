@@ -30,6 +30,7 @@
         * Ryzen 9 5950x
           * [][6]
           * [Best Motherboard For Ryzen 9 5950X in 2021 – That You Need!][7]
+            * [Pro WS X570-ACE][8]
 
 [1]:<https://simplynuc.com/11tnf-i5-full/>
 [2]:<https://simplynuc.com/11tnf-i7-full/>
@@ -38,3 +39,4 @@
 [5]:<https://simplynuc.com/11tnbi7-board-full/>
 [6]:<>
 [7]:<https://finalratings.com/best-motherboard-for-ryzen-9-5950x/>
+[8]:<https://www.asus.com/tw/Commercial-Servers-Workstations/Pro-WS-X570-ACE/specifications/>
