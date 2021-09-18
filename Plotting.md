@@ -24,7 +24,7 @@
       * 24/7 operation
       * Fanless
 * AMD
-  * Ryzen 3
+  * Zen 3 microarchitecture
     * Ryzen 5000
       * Ryzen 9 
         * Ryzen 9 5950x
