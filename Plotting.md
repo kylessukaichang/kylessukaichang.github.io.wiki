@@ -25,9 +25,9 @@
       * Fanless
 * AMD
   * Zen 3 microarchitecture
-    * Ryzen 9
-      * Ryzen 9 
-        * Ryzen 9 5950x
+    * Ryzen 9 family
+      * 5000 series
+        * AMD Ryzen 9 5950X
           * [AMD Ryzen 9 5950X 處理器實測 非 HEDT 平台的頂尖效能選擇][6]
           * [Best Motherboard For Ryzen 9 5950X in 2021 – That You Need!][7]
             * [Pro WS X570-ACE][8]
