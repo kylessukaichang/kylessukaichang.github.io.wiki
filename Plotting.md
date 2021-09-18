@@ -23,9 +23,18 @@
       * TPM 2.0
       * 24/7 operation
       * Fanless
+* AMD
+  * Ryzen 3
+    * Ryzen 5000
+      * Ryzen 9 
+        * Ryzen 9 5950x
+          * [][6]
+          * [Best Motherboard For Ryzen 9 5950X in 2021 – That You Need!][7]
 
 [1]:<https://simplynuc.com/11tnf-i5-full/>
 [2]:<https://simplynuc.com/11tnf-i7-full/>
 [3]:<https://www.sprinxle.com/spIq2.html>
 [4]:<https://www.youtube.com/watch?v=12qbuuy8jZE>
 [5]:<https://simplynuc.com/11tnbi7-board-full/>
+[6]:<>
+[7]:<https://finalratings.com/best-motherboard-for-ryzen-9-5950x/>
