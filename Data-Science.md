@@ -1,4 +1,6 @@
 * Topic
+  * Microsoft Azure 虛擬培訓日
+    * [資料基礎知識][11]
   * Data Science 
     * [Free eBook: Using SQL Server 2016 for Data Science & Advanced Analytics][10]
   * Deep Learning
@@ -22,3 +24,4 @@
 [5]:<https://www.manning.com/books/math-for-programmers>
 [6]:<https://www.ithome.com.tw/review/129577>
 [10]:<https://cloudblogs.microsoft.com/sqlserver/2016/10/19/free-ebook-using-sql-server-2016-for-data-science-advanced-analytics/>
+[11]:<Microsoft-Azure-虛擬培訓日-資料基礎知識>
