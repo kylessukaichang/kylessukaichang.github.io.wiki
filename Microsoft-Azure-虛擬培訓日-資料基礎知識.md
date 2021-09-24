@@ -1,3 +1,8 @@
+* Trainer
+  * [Orin Thomas][14]
+  * [Victor H. Vargas][15]
+  * [Sonia Cuff][16]
+  * [Thomas Maurer][17]
 * Resource
   * [混合式及多重雲端解決方案][1]
   * [適用於 Azure 的 Microsoft 雲端採用架構][2]
@@ -26,3 +31,7 @@
 [11]:<https://docs.microsoft.com/zh-tw/azure/azure-vmware/introduction>
 [12]:<https://docs.microsoft.com/zh-tw/azure/azure-vmware/configure-vmware-hcx>
 [13]:<https://docs.microsoft.com/zh-tw/windows-server/storage/storage-migration-service/overview>
+[14]:<https://www.linkedin.com/in/orin-thomas/>
+[15]:<https://www.linkedin.com/in/vicvarar/>
+[16]:<https://www.linkedin.com/in/soniacuff/>
+[17]:<https://www.linkedin.com/in/thomasmaurer2/>
