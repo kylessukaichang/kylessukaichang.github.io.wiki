@@ -3,6 +3,8 @@
   * [Victor H. Vargas][15]
   * [Sonia Cuff][16]
   * [Thomas Maurer][17]
+* MICROSOFT LEARN FOR AZURE
+  * [Microsoft Azure][18]
 * Resource
   * [混合式及多重雲端解決方案][1]
   * [適用於 Azure 的 Microsoft 雲端採用架構][2]
@@ -35,3 +37,4 @@
 [15]:<https://www.linkedin.com/in/vicvarar/>
 [16]:<https://www.linkedin.com/in/soniacuff/>
 [17]:<https://www.linkedin.com/in/thomasmaurer2/>
+[18]:<https://docs.microsoft.com/zh-tw/learn/azure/>
