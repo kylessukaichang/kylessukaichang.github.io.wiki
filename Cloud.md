@@ -18,4 +18,4 @@
 [4]:<https://docs.microsoft.com/en-us/azure/postgresql/>
 [5]:<https://docs.microsoft.com/en-us/azure/mariadb/>
 [6]:<https://docs.microsoft.com/en-us/azure/azure-sql/virtual-machines/windows/sql-server-on-azure-vm-iaas-what-is-overview#create-a-new-sql-vm>
-[7]:<Microsoft-Azure-虛擬培訓日:資料基礎知識>
+[7]:<Microsoft-Azure-虛擬培訓日-資料基礎知識>
