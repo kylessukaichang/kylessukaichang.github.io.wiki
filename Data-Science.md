@@ -1,6 +1,7 @@
 * Topic
   * Microsoft Azure 虛擬培訓日
-    * [移轉內部佈署基礎結構和資料][11]
+    * [移轉內部佈署基礎結構和資料][11]  
+    * [資料基礎知識][12]
   * Data Science 
     * [Free eBook: Using SQL Server 2016 for Data Science & Advanced Analytics][10]
   * Deep Learning
@@ -25,3 +26,4 @@
 [6]:<https://www.ithome.com.tw/review/129577>
 [10]:<https://cloudblogs.microsoft.com/sqlserver/2016/10/19/free-ebook-using-sql-server-2016-for-data-science-advanced-analytics/>
 [11]:<Microsoft-Azure-虛擬培訓日-移轉內部佈署基礎結構和資料>
+[12]:<Microsoft-Azure-虛擬培訓日-資料基礎知識>
