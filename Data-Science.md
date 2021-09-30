@@ -1,6 +1,6 @@
 * Topic
   * Microsoft Azure 虛擬培訓日
-    * [資料基礎知識][11]
+    * [移轉內部佈署基礎結構和資料][11]
   * Data Science 
     * [Free eBook: Using SQL Server 2016 for Data Science & Advanced Analytics][10]
   * Deep Learning
