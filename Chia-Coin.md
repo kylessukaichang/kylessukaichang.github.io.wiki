@@ -6,6 +6,10 @@
       * Bladebit  
         * Bladebit is a high-performance, RAM-only, k32-only plotter. It has high memory requirements: at least 416 GiB of RAM is required. Typically it is meant for high-end plotting setups. Bladebit is now an official part of Chia and it has been used successfully to produce petabytes worth of plots.
     * [New plotters that use DRAM to reduce or eliminate SSD writes][17]
+      * madMAx
+        * The madMAx plotter has been very popular, and 128GB of DRAM can reduce the writes to the SSD by 75%, while 256GB can eliminate it.
+      * Bladebit
+        * by Harold Brenes, is a complete rewrite of the Chia plotting software to perform the entire plot creation process in memory only. 
 * Pooling
   * [Pooling FAQ][6]  
   * [Pooling User Guide][9]
