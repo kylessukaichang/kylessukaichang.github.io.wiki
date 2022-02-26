@@ -1,6 +1,6 @@
 * Plotter
   * [Chia Plotting Basics][15]
-  * [][]
+    * [Alternative Plotters][16]
   * [][]
 * Pooling
   * [Pooling FAQ][6]  
@@ -55,4 +55,5 @@
 [12]:<https://www.coinbase.com/price/chia-network>
 [13]:<https://udn.com/news/story/7240/5560448>
 [14]:<https://www.lindo.com/index.php/ls-downloads>  
-[15]:<https://www.chia.net/2021/02/22/plotting-basics.html>
+[15]:<https://www.chia.net/2021/02/22/plotting-basics.html>  
+[16]:<https://github.com/Chia-Network/chia-blockchain/wiki/Alternative--Plotters>
