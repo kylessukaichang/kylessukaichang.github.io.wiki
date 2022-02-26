@@ -1,3 +1,7 @@
+* Plotter
+  * [Chia Plotting Basics][15]
+  * [][]
+  * [][]
 * Pooling
   * [Pooling FAQ][6]  
   * [Pooling User Guide][9]
@@ -50,4 +54,5 @@
 [11]:<https://news.cnyes.com/news/id/4684814>
 [12]:<https://www.coinbase.com/price/chia-network>
 [13]:<https://udn.com/news/story/7240/5560448>
-[14]:<https://www.lindo.com/index.php/ls-downloads>
+[14]:<https://www.lindo.com/index.php/ls-downloads>  
+[15]:<https://www.chia.net/2021/02/22/plotting-basics.html>
