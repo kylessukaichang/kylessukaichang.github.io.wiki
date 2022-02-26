@@ -1,6 +1,10 @@
 * Plotter
   * [Chia Plotting Basics][15]
     * [Alternative Plotters][16]
+      * madMAx
+        * The recommended configuration to start at is to set -r to the number of physical CPU cores in the system. The DRAM is set automatically determined by core count and bucket size, with less DRAM being used with larger buckets. The default of 256 is generally recommended for NVMe SSDs, although people can try different combinations to obtain the best plotting speeds.
+      * Bladebit  
+        * Bladebit is a high-performance, RAM-only, k32-only plotter. It has high memory requirements: at least 416 GiB of RAM is required. Typically it is meant for high-end plotting setups. Bladebit is now an official part of Chia and it has been used successfully to produce petabytes worth of plots.
     * [New plotters that use DRAM to reduce or eliminate SSD writes][17]
 * Pooling
   * [Pooling FAQ][6]  
