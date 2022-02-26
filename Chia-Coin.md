@@ -1,7 +1,7 @@
 * Plotter
   * [Chia Plotting Basics][15]
     * [Alternative Plotters][16]
-  * [][]
+    * [New plotters that use DRAM to reduce or eliminate SSD writes][17]
 * Pooling
   * [Pooling FAQ][6]  
   * [Pooling User Guide][9]
@@ -57,3 +57,4 @@
 [14]:<https://www.lindo.com/index.php/ls-downloads>  
 [15]:<https://www.chia.net/2021/02/22/plotting-basics.html>  
 [16]:<https://github.com/Chia-Network/chia-blockchain/wiki/Alternative--Plotters>
+[17]:<https://www.chia.net/2021/08/03/chia-and-ssd-endurance-big-progress-less-waste.html>
