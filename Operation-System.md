@@ -1,5 +1,6 @@
 * [Android](Android)
-* [Windows](Windows)	
+* [Windows](Windows)  
+  * [Terminology](Windows-Terminology)	
 * Internetwork Operation System
 * [Linux](Linux)
   * Kernel  
