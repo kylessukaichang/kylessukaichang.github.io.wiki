@@ -20,6 +20,8 @@
     * [vSphere Distributed Switch 架構][9]
 * vMotion 
   * [VMware vMotion運作架構及效能最佳建議][10]
+* Error
+  * [Error : Your host does not meet minimum requirements to run VMware workstation with hyper-v or device/credential guard enabled (76918)][11]
 
 [1]:<https://blog.csdn.net/blog_szhao/article/details/42553201>
 [2]:<https://www.vmware.com/support/ws55/doc/ws_learning_files_in_a_vm.html>  
@@ -31,3 +33,4 @@
 [8]:<https://www.nakivo.com/vmware-backup/vmware-distributed-switch-configuration/>
 [9]:<https://docs.vmware.com/tw/VMware-vSphere/7.0/com.vmware.vsphere.networking.doc/GUID-B15C6A13-797E-4BCB-B9D9-5CBC5A60C3A6.html> 
 [10]:<https://www.netadmin.com.tw/netadmin/zh-tw/feature/5AB72642A81640BAB3D0961D4B0F191F>
+[11]:<https://kb.vmware.com/s/article/76918>
