@@ -1,5 +1,7 @@
-* [KIOXIA BG4 Series Whitepaper][1]
+* [HMB in DRAM-less NVMe SSDs: Their usage and effects on performance][1]
+* [KIOXIA BG4 Series Whitepaper][2]
   * > The feature uses a portion of host memory to manage flash memory within an SSD, and delivers similar performance as SSDs with DRAM 
 when the feature is turned on.
 
-[1]:<https://business.kioxia.com/content/dam/kioxia/shared/business/ssd/doc/whitepaper-cSSD-BG4.pdf>
+[1]:<https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7051071/>
+[2]:<https://business.kioxia.com/content/dam/kioxia/shared/business/ssd/doc/whitepaper-cSSD-BG4.pdf>
