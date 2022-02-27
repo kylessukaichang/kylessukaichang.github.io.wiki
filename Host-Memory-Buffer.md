@@ -1,4 +1,5 @@
- The feature uses a portion of host memory to manage flash memory within an SSD, and delivers similar performance as SSDs with DRAM 
+* KIOXIA BG4 Series Whitepaper
+  * > The feature uses a portion of host memory to manage flash memory within an SSD, and delivers similar performance as SSDs with DRAM 
 when the feature is turned on.
 
 Reference:  
