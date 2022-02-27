@@ -7,8 +7,7 @@
   ## the recommended allocation unit size for SSD 
     * > the defaults: 4KB
     ### Default cluster size for NTFS
-        * 
-|Volume size(TB)|Default Cluster Size(KB)|
+        * |Volume size(TB)|Default Cluster Size(KB)|
 |--|--|
 |Under 16|4|
 |16-32|8|
