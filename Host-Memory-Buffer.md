@@ -5,5 +5,5 @@
 when the feature is turned on.
 
 [1]:<https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7051071/>
-[2]:<https://www.ni.com/zh-tw/support/documentation/supplemental/17/host-memory-buffer-overview.html#section-416772931>
+[2]:<https://www.ni.com/zh-tw/support/documentation/supplemental/17/host-memory-buffer-overview.html
 [3]:<https://business.kioxia.com/content/dam/kioxia/shared/business/ssd/doc/whitepaper-cSSD-BG4.pdf>
