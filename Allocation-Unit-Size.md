@@ -1,6 +1,6 @@
 # HDD  
 * [What allocation unit size should you use for SSD?][1]
-  * > 
+  * > Generally speaking, the smaller allocation unit size on the hard drive can help save storage space better. Although the larger allocation unit size can help save much time in reading data, it will waste some space.
 # SSD
 * [What allocation unit size should you use for SSD?][1]
 
