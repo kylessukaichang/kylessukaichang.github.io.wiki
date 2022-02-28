@@ -1,7 +1,11 @@
 * Synopsys
   * Express Yourself
     * Flashback to Basics Friday!
-      * [Bifurcation][1] 
+      * [Bifurcation][1]  
+* [Bifurcation][12]  
+  * Hard Strap
+  * Soft Strap
+  * Wait for BIOS
 * 電腦王
   * [2 個 PEX 8747 擴增成 7 條 PCIe 插槽，Asus 發表 WS X299 SAGE 主機板][2]
     * > PCIe（Peripheral Component Interconnect Express）之後，各介面卡與晶片組之間享有獨立的通道，不再與其它介面卡共享頻寬。因為如此，**處理器和晶片組所擁有的 PCIe 通道以及支援多少設備連結就相當重要**。
@@ -44,3 +48,4 @@
 [9]:<https://www.broadcom.com/products/pcie-switches-bridges/pcie-switches/pex8747>
 [10]:<https://docs.broadcom.com/doc/12351854>
 [11]:<https://www.intel.com/content/www/us/en/support/articles/000057440/intel-nuc.html>
+[12]:<https://www.xuehua.tw/a/5ec84f82dd5ce46178bb8833>
