@@ -23,6 +23,10 @@
       * >A backplane uses plug-in cards for storage and processing.
 * ASUS
   * [WS Series Motherboards][8]
+* Intel
+  * NUC
+    * Intel® NUC 9 Extreme/Pro Kits
+      * [Bifurcation on PCIe 3.0 x16 Intel® NUC 9 Extreme/Pro Kits][11]
     
     
   
@@ -36,3 +40,4 @@
 [8]:<https://www.asus.com/tw/Motherboards-Components/Motherboards/Workstation/filter?Series=Workstation>
 [9]:<https://www.broadcom.com/products/pcie-switches-bridges/pcie-switches/pex8747>
 [10]:<https://docs.broadcom.com/doc/12351854>
+[11]:<https://www.intel.com/content/www/us/en/support/articles/000057440/intel-nuc.html>
