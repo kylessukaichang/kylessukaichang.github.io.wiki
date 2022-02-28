@@ -3,7 +3,10 @@
 * [KIOXIA BG4 Series Whitepaper][3]
   * > The feature uses a portion of host memory to manage flash memory within an SSD, and delivers similar performance as SSDs with DRAM 
 when the feature is turned on.
+* ADATA
+  * [HMB(Host Memory Buffer) Techonology in DRAMless PCIe SSD][4]
 
 [1]:<https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7051071/>
 [2]:<https://www.ni.com/zh-tw/support/documentation/supplemental/17/host-memory-buffer-overview.html>
 [3]:<https://business.kioxia.com/content/dam/kioxia/shared/business/ssd/doc/whitepaper-cSSD-BG4.pdf>
+[4]:<https://industrial-ad.adata.com/storage/downloadfile/adata_industrial_the_implementation_tips_of_host_memory_buffer_20201208.pdf>
