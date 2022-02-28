@@ -26,7 +26,10 @@
 * Intel
   * NUC
     * Intel® NUC 9 Extreme/Pro Kits
-      * [Bifurcation on PCIe 3.0 x16 Intel® NUC 9 Extreme/Pro Kits][11]
+      * [Bifurcation on PCIe 3.0 x16 Intel® NUC 9 Extreme/Pro Kits][11]  
+        * >When a single PCIe 3.0 x16 add-in card is used in the PCIe 3.0 x16 slot, it can access the full PCIe 3.0 x16 bandwidth. 
+        * >When the M.2 slot, the PCIe x4 slot, or both are used, they get access to x4 lines.  
+        * >Additionally, the x16 slot is reduced to x8 when used in this way.
     
     
   
