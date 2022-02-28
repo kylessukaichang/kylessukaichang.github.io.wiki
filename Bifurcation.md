@@ -9,7 +9,7 @@
 * Broadcom
   * [PLX Techonology][3](On August 12, 2014, Broadcom Inc. (formerly Avago Technologies), acquired the company.)
     * [PCIe Switches][5]
-    * PEX 8747
+      * PEX 8747
 * ASUS
   * WS Series Motherboards
     
