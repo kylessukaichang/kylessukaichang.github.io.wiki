@@ -1,10 +1,14 @@
 * [Intel® Xeon® W Processors][1]
   * w-1300 series
     * [Product Brief][2]
+      * Max Dram: 128GB
   * w-2200 series
     * [Product Brief][3]
+      * Max Dram: 1TB
   * w-3300 series
     * [Product Brief][4]
+      * Max Dram: 4TB
+
 
 [1]:<https://www.intel.com/content/www/us/en/products/details/processors/xeon/w.html>
 [2]:<https://www.intel.com/content/dam/www/central-libraries/us/en/documents/intel-xeon-w1300-processors.pdf>
