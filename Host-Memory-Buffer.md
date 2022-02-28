@@ -9,6 +9,7 @@ when the feature is turned on.
   * [Advancements in DRAM-less SSDs][5]
 * GIGABYTE
   * [Host Memory Buffer][6]
+    * > Based on PCIe's Direct Memory Access
 
 [1]:<https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7051071/>
 [2]:<https://www.ni.com/zh-tw/support/documentation/supplemental/17/host-memory-buffer-overview.html>
