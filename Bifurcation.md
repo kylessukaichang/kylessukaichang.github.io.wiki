@@ -8,6 +8,7 @@
       * [Bifurcation][1]  
 * Broadcom
   * [PLX Techonology][3](On August 12, 2014, Broadcom Inc. (formerly Avago Technologies), acquired the company.)
+    * [PCIe Switches][5]
     * PEX 8747
 * ASUS
   * WS Series Motherboards
@@ -18,3 +19,4 @@
 [2]:<https://www.techbang.com/posts/55157-2-pex8747-amplified-into-7-pcie-slots-asus-published-ws-x299-sage-motherboard>
 [3]:<https://en.wikipedia.org/wiki/PLX_Technology>
 [4]:<https://www.pcmag.com/encyclopedia/term/hedt>
+[5]:<https://www.broadcom.com/products/pcie-switches-bridges/pcie-switches>
