@@ -10,6 +10,8 @@
   * [PLX Techonology][3](On August 12, 2014, Broadcom Inc. (formerly Avago Technologies), acquired the company.)
     * [PCIe Switches][5]
       * PEX 8747
+* EE|Times
+  * [PLX PCIe 3.0 switches PEX8712 PEX8748][6]
 * ASUS
   * WS Series Motherboards
     
@@ -20,3 +22,4 @@
 [3]:<https://en.wikipedia.org/wiki/PLX_Technology>
 [4]:<https://www.pcmag.com/encyclopedia/term/hedt>
 [5]:<https://www.broadcom.com/products/pcie-switches-bridges/pcie-switches>
+[6]:<https://www.eetimes.com/plx-pcie-3-0-switches-pex8712-pex8748/>
