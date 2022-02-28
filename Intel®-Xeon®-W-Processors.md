@@ -1,6 +1,12 @@
 * [Intel® Xeon® W Processors][1]
   * w-1300 series
+    * [Product Brief][2]
   * w-2200 series
+    * [Product Brief][3]
   * w-3300 series
+    * [Product Brief][4]
 
 [1]:<https://www.intel.com/content/www/us/en/products/details/processors/xeon/w.html>
+[2]:<https://www.intel.com/content/dam/www/central-libraries/us/en/documents/intel-xeon-w1300-processors.pdf>
+[3]:<https://www.intel.com/content/dam/www/public/us/en/documents/product-briefs/xeon-w-2200-processors-brief.pdf>
+[4]:<https://www.intel.com/content/dam/www/central-libraries/us/en/documents/xeon-w3300-processors-product-brief.pdf>
