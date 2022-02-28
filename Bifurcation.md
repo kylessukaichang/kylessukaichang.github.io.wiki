@@ -1,3 +1,6 @@
+* 電腦王
+  * [2 個 PEX 8747 擴增成 7 條 PCIe 插槽，Asus 發表 WS X299 SAGE 主機板][2]
+    * > PCIe（Peripheral Component Interconnect Express）之後，各介面卡與晶片組之間享有獨立的通道，不再與其它介面卡共享頻寬。因為如此，處理器和晶片組所擁有的 PCIe 通道以及支援多少設備連結就相當重要。
 * Synopsys
   * Express Yourself
     * Flashback to Basics Friday!
@@ -10,3 +13,4 @@
     
   
 [1]:<https://blogs.synopsys.com/expressyourself/2016/10/14/flashback-to-basics-friday-bifurcation/>
+[2]:<https://www.techbang.com/posts/55157-2-pex8747-amplified-into-7-pcie-slots-asus-published-ws-x299-sage-motherboard>
