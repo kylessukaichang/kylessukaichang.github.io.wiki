@@ -12,6 +12,14 @@
       * PEX 8747
 * EE|Times
   * [PLX PCIe 3.0 switches PEX8712 PEX8748][6]
+    * High-speed 
+    * Chip-to-chip
+    * [Backplane][7]
+      * >a group of electrical connectors in parallel with each other, so that each pin of each connector is linked to the same relative pin of all the other connectors, forming a computer bus. 
+      * >It is used as a backbone to connect several printed circuit boards together to make up a complete computer system. 
+      * >Backplanes commonly use a printed circuit board, but wire-wrapped backplanes have also been used in minicomputers and high-reliability applications.
+      * > A backplane is generally differentiated from a motherboard by the lack of on-board processing and storage elements. 
+      * >A backplane uses plug-in cards for storage and processing.
 * ASUS
   * WS Series Motherboards
     
@@ -23,3 +31,4 @@
 [4]:<https://www.pcmag.com/encyclopedia/term/hedt>
 [5]:<https://www.broadcom.com/products/pcie-switches-bridges/pcie-switches>
 [6]:<https://www.eetimes.com/plx-pcie-3-0-switches-pex8712-pex8748/>
+[7]:<https://en.wikipedia.org/wiki/Backplane>
