@@ -7,7 +7,10 @@
 * PLOS
   * PLOS One
     * [HMB in DRAM-less NVMe SSDs: Their usage and effects on performance][7]  
-
+      * Use of HMB in DRAM-less SSDs
+        * Use of HMB as a read cache
+        * Use of HMB as a write buffer
+        * Use of HMB as a mapping table cache
 * [KIOXIA BG4 Series Whitepaper][3]
   * > The feature uses a portion of host memory to manage flash memory within an SSD, and delivers similar performance as SSDs with DRAM 
 when the feature is turned on.
