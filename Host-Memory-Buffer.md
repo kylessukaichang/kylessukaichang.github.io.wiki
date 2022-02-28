@@ -4,7 +4,8 @@
   * > The feature uses a portion of host memory to manage flash memory within an SSD, and delivers similar performance as SSDs with DRAM 
 when the feature is turned on.
 * ADATA
-  * [HMB(Host Memory Buffer) Techonology in DRAMless PCIe SSD][4]
+  * whitepaper
+    * [HMB(Host Memory Buffer) Techonology in DRAMless PCIe SSD][4]
 
 [1]:<https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7051071/>
 [2]:<https://www.ni.com/zh-tw/support/documentation/supplemental/17/host-memory-buffer-overview.html>
