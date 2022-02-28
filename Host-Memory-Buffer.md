@@ -4,6 +4,10 @@
       * [HMB in DRAM-less NVMe SSDs: Their usage and effects on performance][1]
 * National Instruments
   * [Host Memory Buffer Overview][2]
+* PLOS
+  * PLOS One
+    * [HMB in DRAM-less NVMe SSDs: Their usage and effects on performance][7]  
+
 * [KIOXIA BG4 Series Whitepaper][3]
   * > The feature uses a portion of host memory to manage flash memory within an SSD, and delivers similar performance as SSDs with DRAM 
 when the feature is turned on.
@@ -22,3 +26,4 @@ when the feature is turned on.
 [4]:<https://industrial-ad.adata.com/storage/downloadfile/adata_industrial_the_implementation_tips_of_host_memory_buffer_20201208.pdf>
 [5]:<https://documents.westerndigital.com/content/dam/doc-library/en_us/assets/public/western-digital/collateral/tech-brief/tech-brief-advancements-in-dram-less-ssds.pdf>
 [6]:<https://www.gigabyte.com/FileUpload/TW/KeyFeature/1279/index.html>
+[7]:<https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0229645>
