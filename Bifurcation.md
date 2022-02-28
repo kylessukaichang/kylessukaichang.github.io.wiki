@@ -7,7 +7,7 @@
     * Flashback to Basics Friday!
       * [Bifurcation][1]  
 * Broadcom
-  * [PLX Techonology](On August 12, 2014, Broadcom Inc. (formerly Avago Technologies), acquired the company.)
+  * [PLX Techonology][3](On August 12, 2014, Broadcom Inc. (formerly Avago Technologies), acquired the company.)
     * PEX 8747
 * ASUS
   * WS Series Motherboards
