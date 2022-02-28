@@ -7,6 +7,7 @@ when the feature is turned on.
   * [HMB(Host Memory Buffer) Techonology in DRAMless PCIe SSD][4]
 * Western Digital
   * [Advancements in DRAM-less SSDs][5]
+    * > HMB, which was enabled through **NVMe 1.2 specifications**, allows SSDs to utilize some of the DRAM attached to the host, or central processing unit (CPU), through the PCIe connection instead of requiring DRAM to support an SSD.
 * GIGABYTE
   * [Host Memory Buffer][6]
     * > Based on PCIe's Direct Memory Access
