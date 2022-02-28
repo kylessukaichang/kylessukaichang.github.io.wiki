@@ -5,6 +5,7 @@
   * w-2200 series
     * [Product Brief][3]
       * Max Dram: 1TB
+    * [Intel Xeon W-2295 Review][5]
   * w-3300 series
     * [Product Brief][4]
       * Max Dram: 4TB
@@ -14,3 +15,4 @@
 [2]:<https://www.intel.com/content/dam/www/central-libraries/us/en/documents/intel-xeon-w1300-processors.pdf>
 [3]:<https://www.intel.com/content/dam/www/public/us/en/documents/product-briefs/xeon-w-2200-processors-brief.pdf>
 [4]:<https://www.intel.com/content/dam/www/central-libraries/us/en/documents/xeon-w3300-processors-product-brief.pdf>
+[5]:<https://www.pcmag.com/reviews/intel-xeon-w-2295>
