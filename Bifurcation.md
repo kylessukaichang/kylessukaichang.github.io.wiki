@@ -10,6 +10,7 @@
   * [PLX Techonology][3](On August 12, 2014, Broadcom Inc. (formerly Avago Technologies), acquired the company.)
     * [PCIe Switches][5]
       * [PEX 8747][9]
+        * [Product Overview][10]
 * EE|Times
   * [PLX PCIe 3.0 switches PEX8712 PEX8748][6]
     * High-speed 
@@ -34,3 +35,4 @@
 [7]:<https://en.wikipedia.org/wiki/Backplane>
 [8]:<https://www.asus.com/tw/Motherboards-Components/Motherboards/Workstation/filter?Series=Workstation>
 [9]:<https://www.broadcom.com/products/pcie-switches-bridges/pcie-switches/pex8747>
+[10]:<https://docs.broadcom.com/doc/12351854>
