@@ -11,7 +11,8 @@
     * > PCIe（Peripheral Component Interconnect Express）之後，各介面卡與晶片組之間享有獨立的通道，不再與其它介面卡共享頻寬。因為如此，**處理器和晶片組所擁有的 PCIe 通道以及支援多少設備連結就相當重要**。
     * > Intel 今年(按:2017年)推出能夠支援最多 44 條 PCIe 通道的 [HEDT][4] 平台，Asus 也就沒有必要使用 PEX 8747 晶片 
 * Broadcom
-  * [PLX Techonology][3](On August 12, 2014, Broadcom Inc. (formerly Avago Technologies), acquired the company.)
+  * [PLX Techonology][3] 
+    * > (On August 12, 2014, Broadcom Inc. (formerly Avago Technologies), acquired the company.)
     * [PCIe Switches][5]
       * [PEX 8747][9]
         * [Product Overview][10]
