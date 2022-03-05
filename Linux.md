@@ -4,6 +4,7 @@
   * Desktop Environment  
 * Multiboot
   * GRUB (GNU GRUB/GRand Unified Boot loader)
+    * GRUB. Conf
   * LILO
 * [The Linux Directory Structure, Explained][1]
 
