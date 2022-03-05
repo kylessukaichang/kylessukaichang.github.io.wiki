@@ -3,7 +3,7 @@
   * Window Manager  
   * Desktop Environment  
 * boot manager/boot loader  
-  * > A boot manager or boot loader is the intermediate piece of code that helps the hardware and firmware of your system load an operating system for you. 
+  * > A boot manager or boot loader is the intermediate piece of code that helps the hardware and firmware of your system load an operating system for you.[Learn Linux 101: Install a boot manager][5]   
   * GRUB (GNU GRUB/GRand Unified Boot loader)
     * GRUB. Conf
   * LILO
@@ -25,4 +25,5 @@
 [1]:<https://www.howtogeek.com/117435/htg-explains-the-linux-directory-structure-explained/>
 [2]:<https://askanydifference.com/difference-between-grub-and-lilo/>
 [3]:<http://www.unixlinux.online/unixlinux/unixzs/gyunix/201702/25635.html>
-[4]:<https://linux.vbird.org/linux_basic/centos7/0510osloader.php>
+[4]:<https://linux.vbird.org/linux_basic/centos7/0510osloader.php>  
+[5]:<https://developer.ibm.com/tutorials/l-lpic1-102-2/>
