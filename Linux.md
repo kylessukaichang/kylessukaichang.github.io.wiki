@@ -2,7 +2,8 @@
   * X Windows System  
   * Window Manager  
   * Desktop Environment  
-* Multiboot
+* Multiboot  
+  * [Difference Between GRUB and LILO (With Table)](https://askanydifference.com/difference-between-grub-and-lilo/)
   * GRUB (GNU GRUB/GRand Unified Boot loader)
     * GRUB. Conf
   * LILO
