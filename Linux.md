@@ -3,7 +3,7 @@
   * Window Manager  
   * Desktop Environment  
 * Multiboot
-  * GRUB
+  * GRUB (GNU GRUB/GRand Unified Boot loader)
   * LILO
 * [The Linux Directory Structure, Explained][1]
 
