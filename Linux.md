@@ -5,7 +5,7 @@
 * boot manager/boot loader  
   * [Learn Linux 101: Install a boot manager][5]  
     * > A boot manager or boot loader is the intermediate piece of code that helps the hardware and firmware of your system load an operating system for you.  
-  * GRUB (GNU GRUB/GRand Unified Boot loader)
+  * [GRUB][6] (GNU GRUB/GRand Unified Boot loader)
     * GRUB. Conf
   * LILO
   * GRUB and LILO 
@@ -28,3 +28,4 @@
 [3]:<http://www.unixlinux.online/unixlinux/unixzs/gyunix/201702/25635.html>
 [4]:<https://linux.vbird.org/linux_basic/centos7/0510osloader.php>  
 [5]:<https://developer.ibm.com/tutorials/l-lpic1-102-2/>
+[6]:<http://www.gnu.org/software/grub/>
