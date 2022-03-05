@@ -1,3 +1,7 @@
+* GUI
+  * X Windows System  
+  * Window Manager  
+  * Desktop Environment  
 * [The Linux Directory Structure, Explained][1]
 
 [Archive](Archive-Linux)
