@@ -2,7 +2,8 @@
   * X Windows System  
   * Window Manager  
   * Desktop Environment  
-* Multiboot  
+* boot manager/boot loader  
+  * > A boot manager or boot loader is the intermediate piece of code that helps the hardware and firmware of your system load an operating system for you. 
   * GRUB (GNU GRUB/GRand Unified Boot loader)
     * GRUB. Conf
   * LILO
