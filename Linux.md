@@ -2,6 +2,9 @@
   * X Windows System  
   * Window Manager  
   * Desktop Environment  
+* Multiboot
+  * GRUB
+  * LILO
 * [The Linux Directory Structure, Explained][1]
 
 [Archive](Archive-Linux)
